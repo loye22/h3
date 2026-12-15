@@ -1,0 +1,89 @@
+/* Variants, live stock (Shopify /products/{handle}.js) and the cart. */
+import { fold } from "./util.js";
+
+export const SHOP = "https://www.h3collection.ro";
+const norm = (s) => fold(s).replace(/[^a-z0-9]+/g, "");
+const COLOR_ALIAS = { bej: "beige" }; // Shopify says BEJ, the product sheet says beige
+const aliases = (c) => [c, COLOR_ALIAS[c], ...Object.keys(COLOR_ALIAS).filter((k) => COLOR_ALIAS[k] === c)].filter(Boolean);
+
+export const variantFor = (p, size, color) => p.variants.find((v) => v.size === size && v.color === color);
+
+/* ---------- live data ---------- */
+const live = new Map();
+
+async function fetchProduct(handle) {
+  // 1) straight from the shop, 2) through server.py's same-origin proxy (no CORS), 3) give up: static data stays
+  for (const url of [`${SHOP}/products/${handle}.js`, `/api/product/${handle}`]) {
+    try {
+      const r = await fetch(url, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(6000) });
+      if (r.ok) return await r.json();
+    } catch { /* blocked, offline or timed out: try the next source */ }
+  }
+  return null;
+}
+
+/** id -> Variant ID, option1/option2 -> Size/Color (order read from the option names), available -> stock. */
+function mergeLive(p, js) {
+  const names = (js.options || []).map((o) => norm(typeof o === "string" ? o : o.name));
+  const sizeAt = Math.max(0, names.findIndex((n) => /^(size|marime|marimea)$/.test(n)));
+  const opt = (v, i) => norm(v[`option${i + 1}`]);
+  const bySku = new Map(js.variants.filter((v) => v.sku).map((v) => [norm(v.sku), v]));
+  const byOpts = new Map(js.variants.map((v) => [`${opt(v, sizeAt)}|${opt(v, 1 - sizeAt)}`, v]));
+  for (const v of p.variants) {
+    const color = norm(v.color), size = norm(v.size);
+    const m = bySku.get(norm(v.sku)) || aliases(color).map((c) => byOpts.get(`${size}|${c}`)).find(Boolean);
+    if (!m) continue;
+    v.id = String(m.id);
+    v.available = !!m.available;
+    v.cart = `${SHOP}/cart/${m.id}:1`;
+    v.checkout = `${SHOP}/cart/${m.id}:1?checkout`;
+  }
+}
+
+/** Resolves true when live data was merged into p.variants (cached per product). */
+export function loadLive(p) {
+  if (!live.has(p.handle)) {
+    live.set(p.handle, fetchProduct(p.handle).then((js) => { if (js?.variants) mergeLive(p, js); return !!js?.variants; }));
+  }
+  return live.get(p.handle);
+}
+
+/** What the buy area should show for the current choice. */
+export function buyState(p, size, color) {
+  const all = p.sizes.map((z) => variantFor(p, z, color));
+  if (all.length && all.every((v) => v?.available === false)) return { kind: "out" };
+  if (!size) return { kind: "pick" };
+  const v = variantFor(p, size, color);
+  if (v?.available === false) return { kind: "out", variant: v };
+  if (v?.id && v.available === true) return { kind: "ready", variant: v };
+  return { kind: "store", variant: v }; // stock not known yet: send the shopper to the product page
+}
+
+/* ---------- cart (kept in the browser; checkout happens on Shopify via a cart permalink) ---------- */
+const KEY = "h3-cart-v1";
+const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
+let lines = read();
+const listeners = new Set();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(lines)); } catch { /* private mode */ } listeners.forEach((f) => f()); };
+
+export const cart = {
+  get lines() { return lines; },
+  get count() { return lines.reduce((n, l) => n + l.qty, 0); },
+  subscribe: (f) => (listeners.add(f), () => listeners.delete(f)),
+  add(p, v, img) {
+    const line = lines.find((l) => l.id === v.id);
+    if (line) line.qty = Math.min(9, line.qty + 1);
+    else lines.push({ id: v.id, handle: p.handle, title: p.title, size: v.size, color: v.color, qty: 1, img });
+    save();
+  },
+  setQty(id, qty) { const l = lines.find((x) => x.id === id); if (l) { l.qty = Math.max(1, Math.min(9, qty)); save(); } },
+  remove(id) {
+    const at = lines.findIndex((l) => l.id === id);
+    if (at < 0) return () => {};
+    const [line] = lines.splice(at, 1);
+    save();
+    return () => { lines.splice(Math.min(at, lines.length), 0, line); save(); }; // undo
+  },
+  /** one permalink for the whole cart: /cart/ID:QTY,ID:QTY[?checkout] */
+  link(checkout = false) { return `${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}${checkout ? "?checkout" : ""}`; },
+};

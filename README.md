@@ -1,0 +1,56 @@
+# H3 Collection – velar-h3
+
+Storefront built on the original H3 design (CSS, logo and fonts are unchanged), driven by your product data.
+
+## Run
+- Windows: double-click `start-windows.bat`
+- Mac/Linux: `start-mac-linux.command` (or `python3 server.py`)
+- Opens at http://localhost:8000 (a server is needed because paths start with `/`). If that port is taken it uses the next one and prints the address.
+- **Check you see this version:** the footer ends with `v2026.12.15-3`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
+- On start the server also fetches the Shopify variant ids in the background (needs internet) so the cart works.
+
+## Sections
+1. **Noua colecție** – hanging rail with only the closet pieces that have 3D files (drag / tap).
+   Tap the centred piece (or a video card) to open the 360° viewer (drag, or Față / Lateral / Spate),
+   colour, size and **Cumpără acum**.
+2. **Pe model** – same carousel as the original "Ținute": tap a model to bring it to the front and see its
+   piece, with colour/size and checkout. The chips underneath mark every product as having a model photo (✓) or not (–).
+3. **Video** – autoplays (muted) while visible; tap a video to jump to that product.
+
+## Header, filter, sound, cart
+- **Header (as in the original):** Toată colecția / Jachete / Cămăși / Pantaloni on the left (filters the hanger rail), Caută and Coș (with item count) on the right. On phones the menu button opens the same list.
+- **Which piece is in which category:** decided from the product name (`jache`, `camas`, `pantalon`). Sets contain several pieces, so
+  `data/categories.json` lists them by hand (handle -> categories). Edit it, then run `python tools/build.py --media ...`.
+- **Sound:** a soft wooden click each time a hanger passes while you drag, scroll sideways or use the arrow keys. The bars icon next to the filters mutes it (remembered).
+- **Cart:** "Adaugă în coș" keeps the items in the browser and the Coș panel builds one Shopify link for all of them
+  (`/cart/ID:QTY,ID:QTY` and `...?checkout`). "Cumpără acum" goes straight to checkout for that variant.
+
+## Stock and variants
+When a product is opened the site reads `https://www.h3collection.ro/products/{handle}.js` (id = Variant ID, option1/option2 = Size/Color,
+available = stock). Match order: SKU, then Size + Color (BEJ = beige). Only `available: true` can be added to the cart; otherwise it shows **Stoc epuizat**.
+If the shop blocks the browser request (CORS), `server.py` fetches it for the browser (`/api/product/{handle}`).
+On plain static hosting without `server.py`, bake the same data in with `python tools/enrich_checkout.py` + `python tools/build.py`.
+
+## Folder layout
+```
+data/      products.csv (source), categories.json (sets -> categories), checkout_links.csv (generated)
+tools/     build.py (CSV + media -> site), enrich_checkout.py (Shopify variant links)
+site/      index.html, css/, fonts/, assets/, media/ (generated), data/products.json (generated)
+site/js/   app.js (entry, product view, Pe model, video), rail.js (hanger rail), chrome.js (header, search, cart panel, menu),
+           shop.js (variants, live stock, cart), sound.js, util.js
+server.py  local server (+ stock proxy)
+```
+
+## Update workflow
+1. `python tools/enrich_checkout.py` – creates `data/checkout_links.csv`
+   (Handle, Title, Size, Color, SKU, Variant ID, Available, Cart Link, Checkout Link).
+   Matching is by SKU first, then Size + Color (case-insensitive); failed products are skipped.
+2. `python tools/build.py --media path/to/H3_Imgs` (needs `pip install pillow` and ffmpeg) – regenerates
+   `site/data/products.json` and the optimised WebP/MP4 in `site/media/`.
+
+Until step 1 is run, "Cumpără acum" opens the product page; afterwards it opens the exact variant checkout.
+
+## Adding media
+Put a folder named after the product code (e.g. `H112/`) in the media folder:
+`<color>_f|s|b.png` (front/side/back per colour), or `front|side|back.png`, or `top_*`/`botom_*` for sets,
+`model.png` (human model photo; a `ChatGPT Image…png` is used if there is no model.png), `v.mp4` (video).

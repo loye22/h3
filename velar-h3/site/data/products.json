@@ -1,0 +1,5539 @@
+{
+ "products": [
+  {
+   "handle": "pantalon-h3001",
+   "title": "Pantaloni H112",
+   "code": "H112",
+   "url": "https://www.h3collection.ro/products/pantalon-h3001",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige"
+    },
+    {
+     "key": "white",
+     "label": "White"
+    },
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H112XSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H112XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H112XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H112SBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H112SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H112SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H112MBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H112MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H112MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H112LBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H112LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H112LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H112XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H112XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H112XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H1122XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H1122XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1122XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": "Beige",
+     "color": "beige",
+     "side": "media/H112/bej_side.webp",
+     "front": "media/H112/bej_front.webp",
+     "back": "media/H112/bej_back.webp"
+    },
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H112/black_front.webp",
+     "back": "media/H112/black_back.webp",
+     "side": "media/H112/black_side.webp"
+    },
+    {
+     "label": "White",
+     "color": "white",
+     "side": "media/H112/white_side.webp",
+     "back": "media/H112/white_back.webp",
+     "front": "media/H112/white_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H112/model.webp",
+    "w": 349,
+    "h": 1176
+   },
+   "video": "media/H112/v.mp4",
+   "poster": "media/H112/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
+  },
+  {
+   "handle": "compleu-h3002",
+   "title": "Compleu H32",
+   "code": "H32",
+   "url": "https://www.h3collection.ro/products/compleu-h3002",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H32XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H32S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H32M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H32L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H32XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H322XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H32/black_front.webp",
+     "back": "media/H32/black_back.webp",
+     "side": "media/H32/black_side.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H32/model.webp",
+    "w": 350,
+    "h": 1241
+   },
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_48_20_AM.png?v=1791893330"
+  },
+  {
+   "handle": "pantaloni-albi-cu-buzunare-loose-si-siret-h3003",
+   "title": "Pantaloni cu buzunare loose si siret H107",
+   "code": "H107",
+   "url": "https://www.h3collection.ro/products/pantaloni-albi-cu-buzunare-loose-si-siret-h3003",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "white",
+     "label": "White"
+    },
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H107XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H107XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H107SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H107SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H107MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H107MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H107LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H107LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H107XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H107XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H1072XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1072XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H107/black_front.webp",
+     "back": "media/H107/black_back.webp",
+     "side": "media/H107/black_side.webp"
+    },
+    {
+     "label": "White",
+     "color": "white",
+     "side": "media/H107/white_side.webp",
+     "back": "media/H107/white_back.webp",
+     "front": "media/H107/white_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H107/model.webp",
+    "w": 517,
+    "h": 1186
+   },
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_2.jpg?v=1791893268"
+  },
+  {
+   "handle": "pantalon-h3006",
+   "title": "Pantaloni H108",
+   "code": "H108",
+   "url": "https://www.h3collection.ro/products/pantalon-h3006",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H108XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H108S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H108M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H108L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H108XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1082XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": null,
+     "color": null,
+     "front": "media/H108/__front.webp",
+     "side": "media/H108/__side.webp",
+     "back": "media/H108/__back.webp"
+    }
+   ],
+   "photo": null,
+   "video": "media/H108/v.mp4",
+   "poster": "media/H108/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_4.jpg?v=1791893226"
+  },
+  {
+   "handle": "pantaloni-casual-h3010",
+   "title": "Pantaloni Casual H102",
+   "code": "H102",
+   "url": "https://www.h3collection.ro/products/pantaloni-casual-h3010",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H102XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H102S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H102M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H102L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H102XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1022XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H102/black_front.webp",
+     "back": "media/H102/black_back.webp",
+     "side": "media/H102/black_side.webp"
+    }
+   ],
+   "photo": null,
+   "video": "media/H102/v.mp4",
+   "poster": "media/H102/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Tailored_Black_Trousers_on_Stone_Pavement.png?v=1791968147"
+  },
+  {
+   "handle": "compleu-h30093",
+   "title": "THE NEVOR SET H93",
+   "code": "H93",
+   "url": "https://www.h3collection.ro/products/compleu-h30093",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H93XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H93S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H93M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H93L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H93XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H932XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": "Jos",
+     "color": null,
+     "side": "media/H93/botom_side.webp",
+     "back": "media/H93/botom_back.webp",
+     "front": "media/H93/botom_front.webp"
+    },
+    {
+     "label": "Sus",
+     "color": null,
+     "side": "media/H93/top_side.webp",
+     "back": "media/H93/top_back.webp",
+     "front": "media/H93/top_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H93/model.webp",
+    "w": 437,
+    "h": 1300
+   },
+   "video": "media/H93/v.mp4",
+   "poster": "media/H93/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000cc147243a6da23e4cca6e814.png?v=1791893155"
+  },
+  {
+   "handle": "compleu-h37",
+   "title": "THE VORTEX SHADOW SET  H37",
+   "code": "H37",
+   "url": "https://www.h3collection.ro/products/compleu-h37",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H37XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H37S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H37M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H37L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H37XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H372XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": "Jos",
+     "color": null,
+     "side": "media/H37/botom_side.webp",
+     "back": "media/H37/botom_back.webp",
+     "front": "media/H37/botom_front.webp"
+    },
+    {
+     "label": "Sus",
+     "color": null,
+     "side": "media/H37/top_side.webp",
+     "back": "media/H37/top_back.webp",
+     "front": "media/H37/top_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H37/model.webp",
+    "w": 416,
+    "h": 1185
+   },
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000152872439b33146d86064ee3.png?v=1791892950"
+  },
+  {
+   "handle": "compleu-h38",
+   "title": "Compleu H38",
+   "code": "H38",
+   "url": "https://www.h3collection.ro/products/compleu-h38",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "white",
+     "label": "White"
+    },
+    {
+     "key": "beige",
+     "label": "Beige"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H38XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H38SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H38MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H38LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H38XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H382XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H38XSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H38SBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H38MBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H38LBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H38XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H382XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H38XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H38SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H38MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H38LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H38XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H382XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H38XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H38SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H38MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H38LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H38XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H382XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [
+    {
+     "label": null,
+     "color": null,
+     "front": "media/H38/__front.webp",
+     "side": "media/H38/__side.webp",
+     "back": "media/H38/__back.webp"
+    }
+   ],
+   "photo": null,
+   "video": "media/H38/v.mp4",
+   "poster": "media/H38/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932"
+  },
+  {
+   "handle": "compleu-h3005",
+   "title": "THE AURELIAN LINEN SET H98",
+   "code": "H98",
+   "url": "https://www.h3collection.ro/products/compleu-h3005",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige"
+    },
+    {
+     "key": "white",
+     "label": "White"
+    },
+    {
+     "key": "dark-beige",
+     "label": "Dark beige"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H98XSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H98SBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H98MBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H98LBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H98XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H982XLSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H98XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H98SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H98MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H98LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H98XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H982XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "dark-beige",
+     "sku": "H98XSBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "dark-beige",
+     "sku": "H98SBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "dark-beige",
+     "sku": "H98MBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "dark-beige",
+     "sku": "H98LBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "dark-beige",
+     "sku": "H98XLBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "dark-beige",
+     "sku": "H982XLBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000013a4720abeecdf74430c265c_1.png?v=1793700290"
+  },
+  {
+   "handle": "pantaloni-h300106",
+   "title": "Pantaloni H106",
+   "code": "H106",
+   "url": "https://www.h3collection.ro/products/pantaloni-h300106",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    },
+    {
+     "key": "white",
+     "label": "White"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H106XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H106SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H106MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H106LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H106XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1062XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H106XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H106SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H106MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H106LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H106XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H1062XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.24_PM_1.jpg?v=1791893122"
+  },
+  {
+   "handle": "compleu-h33",
+   "title": "Compleu H33",
+   "code": "H33",
+   "url": "https://www.h3collection.ro/products/compleu-h33",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H33XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H33S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H33M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H33L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H33XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H332XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_33_35_AM.png?v=1790667308"
+  },
+  {
+   "handle": "compleu-h34",
+   "title": "Compleu H34",
+   "code": "H34",
+   "url": "https://www.h3collection.ro/products/compleu-h34",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "gray",
+     "label": "Gray"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "navy",
+     "label": "Navy"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H34XSG",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H34SG",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H34MG",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H34LG",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H34XLG",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H342XLG",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H34XSN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H34SN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H34MN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H34LN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H34XLN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H342XLN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H34XSB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H34SB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H34MB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H34LB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H34XLB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H342XLB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032"
+  },
+  {
+   "handle": "compleu-h39-cardigan-si-pantaloni",
+   "title": "THE NOCTRA FLOW SET H39",
+   "code": "H39",
+   "url": "https://www.h3collection.ro/products/compleu-h39-cardigan-si-pantaloni",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H39XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H39S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H39M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H39L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H39XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H392XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Modern_Black_Ensemble_in_a_Sunlit_Courtyard.png?v=1793262317"
+  },
+  {
+   "handle": "compleu-din-piele-ecologica-h41",
+   "title": "THE NOCTRA SIGNATURE SET H41",
+   "code": "H41",
+   "url": "https://www.h3collection.ro/products/compleu-din-piele-ecologica-h41",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H41XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H41S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H41M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H41L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H41XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H412XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000339c720a94404c800fe409f4_1.png?v=1791892802"
+  },
+  {
+   "handle": "camasa-h42",
+   "title": "THE ZENKO SHIRT H42",
+   "code": "H42",
+   "url": "https://www.h3collection.ro/products/camasa-h42",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H42XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H42S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H42M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H42L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H42XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H422XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000e09c724390e96d9e5eff402a.png?v=1791892676"
+  },
+  {
+   "handle": "compleu-h43",
+   "title": "THE TRIAD COLLECTION H43",
+   "code": "H43",
+   "url": "https://www.h3collection.ro/products/compleu-h43",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "white",
+     "label": "White"
+    },
+    {
+     "key": "black",
+     "label": "Black"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H43XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H43S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H43M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H43L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H43XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H432XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H43XSBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H43SBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H43MBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H43LBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H43XLBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H432XLBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H43XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H43SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H43MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H43LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H43XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H432XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_37.png?v=1791892552"
+  },
+  {
+   "handle": "compleu-h44",
+   "title": "THE BRAVOIRE SET H44",
+   "code": "H44",
+   "url": "https://www.h3collection.ro/products/compleu-h44",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "brown",
+     "label": "Brown"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "brown",
+     "sku": "H44XSMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "brown",
+     "sku": "H44SMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "brown",
+     "sku": "H44MMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "brown",
+     "sku": "H44LMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "brown",
+     "sku": "H44XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "brown",
+     "sku": "H442XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H44xsNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H44sNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H44mNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H44LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H44XlNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H442xlNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000f7607246810398b675c66a3a.png?v=1791892537"
+  },
+  {
+   "handle": "compleu-h45",
+   "title": "THE VENTO SET H45",
+   "code": "H45",
+   "url": "https://www.h3collection.ro/products/compleu-h45",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige"
+    },
+    {
+     "key": "black",
+     "label": "Black"
+    },
+    {
+     "key": "burgundy",
+     "label": "Burgundy"
+    },
+    {
+     "key": "green",
+     "label": "Green"
+    },
+    {
+     "key": "navy",
+     "label": "Navy"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H45XSBEIGE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H45SBEIGE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H45MBEIGE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H45LBEIGE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H45XLBEIGE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H452XLBEIGE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H45XSBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H45SBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H45MBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H45LBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H45XLBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H452XLBLACK",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "burgundy",
+     "sku": "H45XSBurgundy",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "burgundy",
+     "sku": "H45SBurgundy",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "burgundy",
+     "sku": "H45MBurgundy",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "burgundy",
+     "sku": "H45LBurgundy",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "burgundy",
+     "sku": "H45XLBurgundy",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "burgundy",
+     "sku": "H452XLBurgundy",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H45XSverde",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H45Sverde",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H45mverde",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H45Lverde",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H45XLverde",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H452XLverde",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H45XSBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H45SBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H45MBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H45LBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H45XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H452XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H45XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H45SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H45MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H45LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H45XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H452XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000037347246b591a31b487dd369.png?v=1791892400"
+  },
+  {
+   "handle": "camasa-din-suede-h46",
+   "title": "THE VELTOR SHIRT H46",
+   "code": "H46",
+   "url": "https://www.h3collection.ro/products/camasa-din-suede-h46",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H46XS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H46S",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H46M",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H46L",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H46XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H462XL",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_16_2026_09_35_54_AM.png?v=1791892284"
+  },
+  {
+   "handle": "compleu-h47",
+   "title": "THE URBAN FLEX SET H47",
+   "code": "H47",
+   "url": "https://www.h3collection.ro/products/compleu-h47",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "brown",
+     "label": "Brown"
+    },
+    {
+     "key": "ivory",
+     "label": "Ivory"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "brown",
+     "sku": "H47XSMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "brown",
+     "sku": "H47SMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "brown",
+     "sku": "H47MMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "brown",
+     "sku": "H47LMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "brown",
+     "sku": "H47XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "brown",
+     "sku": "H472XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "ivory",
+     "sku": "H47XSIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "ivory",
+     "sku": "H47SIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "ivory",
+     "sku": "H47MIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "ivory",
+     "sku": "H47LIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "ivory",
+     "sku": "H47XLIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "ivory",
+     "sku": "H472XLIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H47XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H47SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H47MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H47LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H47XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H472XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H47XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H47SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H47MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H47LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H47XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H472XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d38c71f4aa1d97b3e1efeb4b_1.png?v=1791892183"
+  },
+  {
+   "handle": "compleu-h48",
+   "title": "THE ARCTIC FLOW SET H48",
+   "code": "H48",
+   "url": "https://www.h3collection.ro/products/compleu-h48",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "ivory",
+     "label": "Ivory"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "green",
+     "label": "Green"
+    },
+    {
+     "key": "blue",
+     "label": "Blue"
+    },
+    {
+     "key": "mint",
+     "label": "Mint"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "ivory",
+     "sku": "H48XSIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "ivory",
+     "sku": "H48SIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "ivory",
+     "sku": "H48MIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "ivory",
+     "sku": "H48LIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "ivory",
+     "sku": "H48XLIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "ivory",
+     "sku": "H482XLIVOIRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H48XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H48SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H48MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H48LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H48XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H482XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H48XSVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H48SVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H48MVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H48LVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H48XLVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H482XLVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "blue",
+     "sku": "H48XSALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "blue",
+     "sku": "H48SALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "blue",
+     "sku": "H48MALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "blue",
+     "sku": "H48LALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "blue",
+     "sku": "H48XLALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "blue",
+     "sku": "H482XLALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "mint",
+     "sku": "H48XSMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "mint",
+     "sku": "H48SMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "mint",
+     "sku": "H48MMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "mint",
+     "sku": "H48LMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "mint",
+     "sku": "H48XLMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "mint",
+     "sku": "H482XLMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000022f0720ab8c392039decde91_1.png?v=1791892134"
+  },
+  {
+   "handle": "compleu-h49",
+   "title": "THE SPECTRUM COLLECTION H49",
+   "code": "H49",
+   "url": "https://www.h3collection.ro/products/compleu-h49",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "navy",
+     "label": "Navy"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "white",
+     "label": "White"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H49XSBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H49SBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H49MBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H49LBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H49XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H492XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H49XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H49SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H49MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H49LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H49XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H492XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H49XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H49SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H49MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H49LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H49XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H492XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H49XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H49SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H49MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H49LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H49XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H492XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_41.png?v=1791891943"
+  },
+  {
+   "handle": "compleu-trening-h50",
+   "title": "THE POWER MOVE SET H50",
+   "code": "H50",
+   "url": "https://www.h3collection.ro/products/compleu-trening-h50",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "mint",
+     "label": "Mint"
+    },
+    {
+     "key": "green",
+     "label": "Green"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "blue",
+     "label": "Blue"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "mint",
+     "sku": "H50XSMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "mint",
+     "sku": "H50SMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "mint",
+     "sku": "H50MMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "mint",
+     "sku": "H50LMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "mint",
+     "sku": "H50XLMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "mint",
+     "sku": "H502XLMENTA",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H50XSVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H50SVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H50MVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H50LVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H50XLVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H502XLVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H50XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H50SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H50MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H50LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H50XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H502XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "blue",
+     "sku": "H50XSALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "blue",
+     "sku": "H50SALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "blue",
+     "sku": "H50MALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "blue",
+     "sku": "H50LALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "blue",
+     "sku": "H50XLALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "blue",
+     "sku": "H502XLALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_24_59_AM.png?v=1791891930"
+  },
+  {
+   "handle": "compleu-h52-1",
+   "title": "THE ELVANO SET H52",
+   "code": "H52",
+   "url": "https://www.h3collection.ro/products/compleu-h52-1",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "green",
+     "label": "Green"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    },
+    {
+     "key": "navy",
+     "label": "Navy"
+    },
+    {
+     "key": "beige",
+     "label": "Beige"
+    },
+    {
+     "key": "mustar",
+     "label": "Mustar"
+    },
+    {
+     "key": "maro",
+     "label": "Maro"
+    },
+    {
+     "key": "bej-deschis",
+     "label": "Bej deschis"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H52XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H52SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H52MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H52LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H52XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H522XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H52XSVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H52SVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H52MVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H52LVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H52XLVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H522XLVERDE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H52XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H52SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H52MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H52LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H52XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H522XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H52XSBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H52SBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H52MBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H52LBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H52XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H522XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H52XSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H52SBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H52MBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H52LBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H52XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H522XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "mustar",
+     "sku": "H52XSMUSTAR",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "mustar",
+     "sku": "H52SMUSTAR",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "mustar",
+     "sku": "H52MMUSTAR",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "mustar",
+     "sku": "H52LMUSTAR",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "mustar",
+     "sku": "H52XLMUSTAR",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "mustar",
+     "sku": "H522XLMUSTAR",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "maro",
+     "sku": "H52XSMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "maro",
+     "sku": "H52SMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "maro",
+     "sku": "H52MMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "maro",
+     "sku": "H52LMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "maro",
+     "sku": "H52XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "maro",
+     "sku": "H522XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "bej-deschis",
+     "sku": "H52XSBEJDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "bej-deschis",
+     "sku": "H52SBEJDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "bej-deschis",
+     "sku": "H52MBEJDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "bej-deschis",
+     "sku": "H52LBEJDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "bej-deschis",
+     "sku": "H52XLBEJDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "bej-deschis",
+     "sku": "H522XLBEJDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000091f472438d5e275aa3d03d79.png?v=1791891915"
+  },
+  {
+   "handle": "jacheta-h55",
+   "title": "Jacheta H55",
+   "code": "H55",
+   "url": "https://www.h3collection.ro/products/jacheta-h55",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "carouri-maro",
+     "label": "Carouri maro"
+    },
+    {
+     "key": "carouri-negre",
+     "label": "Carouri negre"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "carouri-maro",
+     "sku": "H55XSCAROURIMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "carouri-maro",
+     "sku": "H55SCAROURIMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "carouri-maro",
+     "sku": "H55MCAROURIMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "carouri-maro",
+     "sku": "H55LCAROURIMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "carouri-maro",
+     "sku": "H55XLCAROURIMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-maro",
+     "sku": "H552XLCAROURIMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "carouri-negre",
+     "sku": "H55XSCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "carouri-negre",
+     "sku": "H55SCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "carouri-negre",
+     "sku": "H55MCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "carouri-negre",
+     "sku": "H55LCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "carouri-negre",
+     "sku": "H55XLCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-negre",
+     "sku": "H552XLCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852"
+  },
+  {
+   "handle": "compleu-h58",
+   "title": "THE PURE MOTION SET H58",
+   "code": "H58",
+   "url": "https://www.h3collection.ro/products/compleu-h58",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige"
+    },
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    },
+    {
+     "key": "brown",
+     "label": "Brown"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H58XSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H58SBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H58MBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H58LBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H58XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H582XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H58XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H58SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H58MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H58LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H58XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H582XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H58XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H58SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H58MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H58LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H58XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H582XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "brown",
+     "sku": "H58XSMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "brown",
+     "sku": "H58SMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "brown",
+     "sku": "H58MMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "brown",
+     "sku": "H58LMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "brown",
+     "sku": "H58XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "brown",
+     "sku": "H582XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d6dc720aa90e3bbc392903b8_1.png?v=1791891814"
+  },
+  {
+   "handle": "compleu-h61",
+   "title": "Compleu H61",
+   "code": "H61",
+   "url": "https://www.h3collection.ro/products/compleu-h61",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black"
+    },
+    {
+     "key": "white",
+     "label": "White"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H61XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H61SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H61MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H61LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H61XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H612XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H61XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H61SALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H61MALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H61LALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H61XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H612XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM_1.jpg?v=1791891773"
+  },
+  {
+   "handle": "pantaloni-h204",
+   "title": "Pantaloni H204",
+   "code": "H204",
+   "url": "https://www.h3collection.ro/products/pantaloni-h204",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "bleumarin",
+     "label": "Bleumarin"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "bleumarin",
+     "sku": "H204XSBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "bleumarin",
+     "sku": "H204SBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "bleumarin",
+     "sku": "H204MBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "bleumarin",
+     "sku": "H204LBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "bleumarin",
+     "sku": "H204XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "bleumarin",
+     "sku": "H2042XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H204XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H204SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H204MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H204LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H204XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H2042XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-07-01at22.05.58_1.jpg?v=1782932876"
+  },
+  {
+   "handle": "compleu-h90",
+   "title": "Compleu H90",
+   "code": "H90",
+   "url": "https://www.h3collection.ro/products/compleu-h90",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "bleumarin",
+     "label": "Bleumarin"
+    },
+    {
+     "key": "gri-inchis",
+     "label": "Gri inchis"
+    },
+    {
+     "key": "olive",
+     "label": "Olive"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "bleumarin",
+     "sku": "H90XSBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gri-inchis",
+     "sku": "H90XSGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "olive",
+     "sku": "H90XSOLIVE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "bleumarin",
+     "sku": "H90SBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gri-inchis",
+     "sku": "H90SGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "olive",
+     "sku": "H90SOLIVE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "bleumarin",
+     "sku": "H90MBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gri-inchis",
+     "sku": "H90MGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "olive",
+     "sku": "H90MOLIVE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "bleumarin",
+     "sku": "H90LBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gri-inchis",
+     "sku": "H90LGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "olive",
+     "sku": "H90LOLIVE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "bleumarin",
+     "sku": "H90XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gri-inchis",
+     "sku": "H90XLGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "olive",
+     "sku": "H90XLOLIVE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "bleumarin",
+     "sku": "H902XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gri-inchis",
+     "sku": "H902XLGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "olive",
+     "sku": "H902XLOLIVE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-19at14.42.18.jpg?v=1792479767"
+  },
+  {
+   "handle": "trening-h95",
+   "title": "Trening H95",
+   "code": "H95",
+   "url": "https://www.h3collection.ro/products/trening-h95",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru"
+    },
+    {
+     "key": "bleumarin",
+     "label": "Bleumarin"
+    },
+    {
+     "key": "blue",
+     "label": "Blue"
+    },
+    {
+     "key": "gri-inchis",
+     "label": "Gri inchis"
+    },
+    {
+     "key": "gri-deschis",
+     "label": "Gri deschis"
+    },
+    {
+     "key": "verde-inchis",
+     "label": "Verde inchis"
+    },
+    {
+     "key": "albastru",
+     "label": "Albastru"
+    },
+    {
+     "key": "gri-melanj",
+     "label": "Gri melanj"
+    },
+    {
+     "key": "maro",
+     "label": "Maro"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H95XSNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "bleumarin",
+     "sku": "H95XSBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "blue",
+     "sku": "H95XSBLUE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gri-inchis",
+     "sku": "H95XSGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gri-deschis",
+     "sku": "H95XSGRIDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "verde-inchis",
+     "sku": "H95XSVERDEINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "albastru",
+     "sku": "H95XSALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gri-melanj",
+     "sku": "H95XSGRIMELANJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "maro",
+     "sku": "H95XSMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H95SNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "bleumarin",
+     "sku": "H95SBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "blue",
+     "sku": "H95SBLUE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gri-inchis",
+     "sku": "H95SGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gri-deschis",
+     "sku": "H95SGRideschis",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "verde-inchis",
+     "sku": "H95SVERDEINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "albastru",
+     "sku": "H95SALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gri-melanj",
+     "sku": "H95SGRIMELANJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "maro",
+     "sku": "H95SMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H95MNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "bleumarin",
+     "sku": "H95MBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "blue",
+     "sku": "H95MBLUE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gri-inchis",
+     "sku": "H95MGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gri-deschis",
+     "sku": "H95MGRIDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "verde-inchis",
+     "sku": "H95MVERDEINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "albastru",
+     "sku": "H95MALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gri-melanj",
+     "sku": "H95MGRIMELANJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "maro",
+     "sku": "H95MMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H95LNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "bleumarin",
+     "sku": "H95LBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "blue",
+     "sku": "H95LBLUE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gri-inchis",
+     "sku": "H95LGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gri-deschis",
+     "sku": "H95LGRIDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "verde-inchis",
+     "sku": "H95LVERDEINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "albastru",
+     "sku": "H95LALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gri-melanj",
+     "sku": "H95LGRIMELANJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "maro",
+     "sku": "H95LMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H95XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "bleumarin",
+     "sku": "H95XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "blue",
+     "sku": "H95XLBLUE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gri-inchis",
+     "sku": "H95XLGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gri-deschis",
+     "sku": "H95xLGRIDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "verde-inchis",
+     "sku": "H95XLVERDEINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "albastru",
+     "sku": "H95XLALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gri-melanj",
+     "sku": "H95XLGRIMELANJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "maro",
+     "sku": "H95XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H952XLNEGRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "bleumarin",
+     "sku": "H952XLBLEUMARIN",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "blue",
+     "sku": "H952XLBLUE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gri-inchis",
+     "sku": "H952XLGRIINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gri-deschis",
+     "sku": "H952XLGRIDESCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "verde-inchis",
+     "sku": "H952XLVERDEINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "albastru",
+     "sku": "H952XLALBASTRU",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gri-melanj",
+     "sku": "H952XLGRIMELANJ",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "maro",
+     "sku": "H952XLMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_3.jpg?v=1793274313"
+  },
+  {
+   "handle": "jacheta-h91",
+   "title": "Jacheta H91",
+   "code": "H91",
+   "url": "https://www.h3collection.ro/products/jacheta-h91",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "carouri-rosii",
+     "label": "Carouri rosii"
+    },
+    {
+     "key": "carouri-galbene",
+     "label": "Carouri galbene"
+    },
+    {
+     "key": "carouri-negre",
+     "label": "Carouri negre"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "carouri-rosii",
+     "sku": "H91XSCAROURIROSII",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "carouri-galbene",
+     "sku": "H91XSCAROURIGALBENE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "carouri-negre",
+     "sku": "H91XSCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "carouri-rosii",
+     "sku": "H91SCAROURIROSII",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "carouri-galbene",
+     "sku": "H91SCAROURIGALBENE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "carouri-negre",
+     "sku": "H91SCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "carouri-rosii",
+     "sku": "H91MCAROURIROSII",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "carouri-galbene",
+     "sku": "H91MCAROURIGALBENE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "carouri-negre",
+     "sku": "H91MCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "carouri-rosii",
+     "sku": "H91LCAROURIROSII",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "carouri-galbene",
+     "sku": "H91LCAROURIGALBENE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "carouri-negre",
+     "sku": "H91LCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "carouri-rosii",
+     "sku": "H91XLCAROURIROSII",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "carouri-galbene",
+     "sku": "H91XLCAROURIGALBENE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "carouri-negre",
+     "sku": "H91XLCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-rosii",
+     "sku": "H912XLCAROURIROSII",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-galbene",
+     "sku": "H912XLCAROURIGALBENE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-negre",
+     "sku": "H912XLCAROURINEGRE",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-11-03at15.10.57_1.jpg?v=1793723216"
+  },
+  {
+   "handle": "jacheta-h92",
+   "title": "Jacheta H92",
+   "code": "H92",
+   "url": "https://www.h3collection.ro/products/jacheta-h92",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "maro",
+     "label": "Maro"
+    },
+    {
+     "key": "gray",
+     "label": "Gray"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "maro",
+     "sku": "H92XSMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H92XSGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "maro",
+     "sku": "H92SMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H92SGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "maro",
+     "sku": "H92MMARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H92MGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "maro",
+     "sku": "H92LARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H92LGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "maro",
+     "sku": "H92XLARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H92XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "maro",
+     "sku": "H922XLARO",
+     "id": null,
+     "available": null,
+     "checkout": null
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H922XLGRI",
+     "id": null,
+     "available": null,
+     "checkout": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h92maro_1.jpg?v=1794489596"
+  }
+ ]
+}

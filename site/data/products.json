@@ -1,0 +1,6236 @@
+{
+ "products": [
+  {
+   "handle": "pantalon-h3001",
+   "title": "Pantaloni H112",
+   "code": "H112",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/pantalon-h3001",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
+    },
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.21_PM.jpg?v=1791893405"
+    },
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.21_PM_1.jpg?v=1791893422"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H112XSBEJ",
+     "id": "55173502468444",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173502468444:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173502468444:1"
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H112XSALB",
+     "id": "55239606993244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239606993244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239606993244:1"
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H112XSNEGRU",
+     "id": "55239607026012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607026012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607026012:1"
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H112SBEJ",
+     "id": "55173502501212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173502501212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173502501212:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H112SALB",
+     "id": "55239607058780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607058780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607058780:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H112SNEGRU",
+     "id": "55239607091548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607091548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607091548:1"
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H112MBEJ",
+     "id": "55173502533980",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173502533980:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173502533980:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H112MALB",
+     "id": "55239607124316",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607124316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607124316:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H112MNEGRU",
+     "id": "55239607157084",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607157084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607157084:1"
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H112LBEJ",
+     "id": "55173502566748",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173502566748:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173502566748:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H112LALB",
+     "id": "55239607189852",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55239607189852:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607189852:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H112LNEGRU",
+     "id": "55239607222620",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607222620:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607222620:1"
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H112XLBEJ",
+     "id": "55173502599516",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173502599516:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173502599516:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H112XLALB",
+     "id": "55239607255388",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607255388:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607255388:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H112XLNEGRU",
+     "id": "55239607288156",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607288156:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607288156:1"
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H1122XLBEJ",
+     "id": "55173502632284",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173502632284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173502632284:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H1122XLALB",
+     "id": "55239607320924",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55239607320924:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607320924:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1122XLNEGRU",
+     "id": "55239607353692",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55239607353692:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55239607353692:1"
+    }
+   ],
+   "models": [
+    {
+     "label": "Beige",
+     "color": "beige",
+     "side": "media/H112/bej_side.webp",
+     "front": "media/H112/bej_front.webp",
+     "back": "media/H112/bej_back.webp"
+    },
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H112/black_front.webp",
+     "back": "media/H112/black_back.webp",
+     "side": "media/H112/black_side.webp"
+    },
+    {
+     "label": "White",
+     "color": "white",
+     "side": "media/H112/white_side.webp",
+     "back": "media/H112/white_back.webp",
+     "front": "media/H112/white_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H112/model.webp",
+    "w": 349,
+    "h": 1176
+   },
+   "video": "media/H112/v.mp4",
+   "poster": "media/H112/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
+  },
+  {
+   "handle": "compleu-h3002",
+   "title": "Compleu H32",
+   "code": "H32",
+   "categories": [
+    "camasi",
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/compleu-h3002",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_48_20_AM.png?v=1791893330"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H32XS",
+     "id": "55173538349404",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173538349404:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173538349404:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H32S",
+     "id": "55173538382172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173538382172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173538382172:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H32M",
+     "id": "55173538414940",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173538414940:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173538414940:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H32L",
+     "id": "55173538447708",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173538447708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173538447708:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H32XL",
+     "id": "55173538480476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173538480476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173538480476:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H322XL",
+     "id": "55173538513244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173538513244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173538513244:1"
+    }
+   ],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H32/black_front.webp",
+     "back": "media/H32/black_back.webp",
+     "side": "media/H32/black_side.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H32/model.webp",
+    "w": 350,
+    "h": 1241
+   },
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_48_20_AM.png?v=1791893330"
+  },
+  {
+   "handle": "pantaloni-albi-cu-buzunare-loose-si-siret-h3003",
+   "title": "Pantaloni cu buzunare loose si siret H107",
+   "code": "H107",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/pantaloni-albi-cu-buzunare-loose-si-siret-h3003",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_2.jpg?v=1791893268"
+    },
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM.jpg?v=1791893286"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H107XSALB",
+     "id": "55173553750364",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173553750364:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173553750364:1"
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H107XSNEGRU",
+     "id": "55302601408860",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302601408860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302601408860:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H107SALB",
+     "id": "55173553783132",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173553783132:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173553783132:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H107SNEGRU",
+     "id": "55302601441628",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302601441628:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302601441628:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H107MALB",
+     "id": "55173553815900",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55173553815900:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173553815900:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H107MNEGRU",
+     "id": "55302601474396",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55302601474396:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302601474396:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H107LALB",
+     "id": "55173553848668",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173553848668:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173553848668:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H107LNEGRU",
+     "id": "55302601507164",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302601507164:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302601507164:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H107XLALB",
+     "id": "55173553881436",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173553881436:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173553881436:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H107XLNEGRU",
+     "id": "55302601539932",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55302601539932:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302601539932:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H1072XLALB",
+     "id": "55173553914204",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55173553914204:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173553914204:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1072XLNEGRU",
+     "id": "55302601572700",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302601572700:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302601572700:1"
+    }
+   ],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H107/black_front.webp",
+     "back": "media/H107/black_back.webp",
+     "side": "media/H107/black_side.webp"
+    },
+    {
+     "label": "White",
+     "color": "white",
+     "side": "media/H107/white_side.webp",
+     "back": "media/H107/white_back.webp",
+     "front": "media/H107/white_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H107/model.webp",
+    "w": 517,
+    "h": 1186
+   },
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_2.jpg?v=1791893268"
+  },
+  {
+   "handle": "pantalon-h3006",
+   "title": "Pantaloni H108",
+   "code": "H108",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/pantalon-h3006",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_4.jpg?v=1791893226"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H108XS",
+     "id": "55173735514460",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173735514460:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173735514460:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H108S",
+     "id": "55173735547228",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173735547228:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173735547228:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H108M",
+     "id": "55173735579996",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173735579996:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173735579996:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H108L",
+     "id": "55173735612764",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173735612764:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173735612764:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H108XL",
+     "id": "55173735645532",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173735645532:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173735645532:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1082XL",
+     "id": "55173735678300",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173735678300:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173735678300:1"
+    }
+   ],
+   "models": [
+    {
+     "label": null,
+     "color": null,
+     "front": "media/H108/__front.webp",
+     "side": "media/H108/__side.webp",
+     "back": "media/H108/__back.webp"
+    }
+   ],
+   "photo": null,
+   "video": "media/H108/v.mp4",
+   "poster": "media/H108/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_4.jpg?v=1791893226"
+  },
+  {
+   "handle": "pantaloni-casual-h3010",
+   "title": "Pantaloni Casual H102",
+   "code": "H102",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/pantaloni-casual-h3010",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Tailored_Black_Trousers_on_Stone_Pavement.png?v=1791968147"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H102XS",
+     "id": "55173868388700",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173868388700:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173868388700:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H102S",
+     "id": "55173868421468",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173868421468:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173868421468:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H102M",
+     "id": "55173868454236",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173868454236:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173868454236:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H102L",
+     "id": "55173868487004",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173868487004:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173868487004:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H102XL",
+     "id": "55173868519772",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173868519772:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173868519772:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1022XL",
+     "id": "55173868552540",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55173868552540:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55173868552540:1"
+    }
+   ],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H102/black_front.webp",
+     "back": "media/H102/black_back.webp",
+     "side": "media/H102/black_side.webp"
+    }
+   ],
+   "photo": null,
+   "video": "media/H102/v.mp4",
+   "poster": "media/H102/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Tailored_Black_Trousers_on_Stone_Pavement.png?v=1791968147"
+  },
+  {
+   "handle": "compleu-h30093",
+   "title": "THE NEVOR SET H93",
+   "code": "H93",
+   "categories": [
+    "jachete",
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/compleu-h30093",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000cc147243a6da23e4cca6e814.png?v=1791893155"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H93XS",
+     "id": "55303584743772",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55303584743772:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55303584743772:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H93S",
+     "id": "55303584776540",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55303584776540:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55303584776540:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H93M",
+     "id": "55303584809308",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55303584809308:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55303584809308:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H93L",
+     "id": "55303584842076",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55303584842076:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55303584842076:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H93XL",
+     "id": "55303584874844",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55303584874844:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55303584874844:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H932XL",
+     "id": "55303584907612",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55303584907612:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55303584907612:1"
+    }
+   ],
+   "models": [
+    {
+     "label": "Jos",
+     "color": null,
+     "side": "media/H93/botom_side.webp",
+     "back": "media/H93/botom_back.webp",
+     "front": "media/H93/botom_front.webp"
+    },
+    {
+     "label": "Sus",
+     "color": null,
+     "side": "media/H93/top_side.webp",
+     "back": "media/H93/top_back.webp",
+     "front": "media/H93/top_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H93/model.webp",
+    "w": 437,
+    "h": 1300
+   },
+   "video": "media/H93/v.mp4",
+   "poster": "media/H93/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000cc147243a6da23e4cca6e814.png?v=1791893155"
+  },
+  {
+   "handle": "compleu-h37",
+   "title": "THE VORTEX SHADOW SET  H37",
+   "code": "H37",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/compleu-h37",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000152872439b33146d86064ee3.png?v=1791892950"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H37XS",
+     "id": "55464231567708",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55464231567708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55464231567708:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H37S",
+     "id": "55464231600476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55464231600476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55464231600476:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H37M",
+     "id": "55464231633244",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55464231633244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55464231633244:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H37L",
+     "id": "55464231666012",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55464231666012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55464231666012:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H37XL",
+     "id": "55464231698780",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55464231698780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55464231698780:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H372XL",
+     "id": "55464231731548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55464231731548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55464231731548:1"
+    }
+   ],
+   "models": [
+    {
+     "label": "Jos",
+     "color": null,
+     "side": "media/H37/botom_side.webp",
+     "back": "media/H37/botom_back.webp",
+     "front": "media/H37/botom_front.webp"
+    },
+    {
+     "label": "Sus",
+     "color": null,
+     "side": "media/H37/top_side.webp",
+     "back": "media/H37/top_back.webp",
+     "front": "media/H37/top_front.webp"
+    }
+   ],
+   "photo": {
+    "src": "media/H37/model.webp",
+    "w": 416,
+    "h": 1185
+   },
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000152872439b33146d86064ee3.png?v=1791892950"
+  },
+  {
+   "handle": "compleu-h38",
+   "title": "Compleu H38",
+   "code": "H38",
+   "categories": [
+    "jachete",
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/compleu-h38",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/20250922111304_jpg.jpg?v=1791892978"
+    },
+    {
+     "key": "beige",
+     "label": "Beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.26_PM_1.jpg?v=1791892957"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.26_PM.jpg?v=1791893005"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H38XSALB",
+     "id": "55534556414300",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556414300:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556414300:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H38SALB",
+     "id": "55534556447068",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556447068:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556447068:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H38MALB",
+     "id": "55534556479836",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556479836:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556479836:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H38LALB",
+     "id": "55534556512604",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556512604:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556512604:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H38XLALB",
+     "id": "55534556545372",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556545372:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556545372:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H382XLALB",
+     "id": "55534556578140",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556578140:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556578140:1"
+    },
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H38XSBEJ",
+     "id": "55534556610908",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556610908:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556610908:1"
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H38SBEJ",
+     "id": "55534556643676",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556643676:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556643676:1"
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H38MBEJ",
+     "id": "55534556676444",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556676444:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556676444:1"
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H38LBEJ",
+     "id": "55534556709212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556709212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556709212:1"
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H38XLBEJ",
+     "id": "55534556741980",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556741980:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556741980:1"
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H382XLBEJ",
+     "id": "55534556774748",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556774748:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556774748:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H38XSGRI",
+     "id": "55534556807516",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556807516:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556807516:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H38SGRI",
+     "id": "55534556840284",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556840284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556840284:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H38MGRI",
+     "id": "55534556873052",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55534556873052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556873052:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H38LGRI",
+     "id": "55534556905820",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55534556905820:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556905820:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H38XLGRI",
+     "id": "55534556938588",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55534556938588:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556938588:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H382XLGRI",
+     "id": "55534556971356",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55534556971356:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55534556971356:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H38XSNEGRU",
+     "id": "55721968271708",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55721968271708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55721968271708:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H38SNEGRU",
+     "id": "55721968304476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55721968304476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55721968304476:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H38MNEGRU",
+     "id": "55721968337244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55721968337244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55721968337244:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H38LNEGRU",
+     "id": "55721968370012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55721968370012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55721968370012:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H38XLNEGRU",
+     "id": "55721968402780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55721968402780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55721968402780:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H382XLNEGRU",
+     "id": "55721968435548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55721968435548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55721968435548:1"
+    }
+   ],
+   "models": [
+    {
+     "label": null,
+     "color": null,
+     "front": "media/H38/__front.webp",
+     "side": "media/H38/__side.webp",
+     "back": "media/H38/__back.webp"
+    }
+   ],
+   "photo": null,
+   "video": "media/H38/v.mp4",
+   "poster": "media/H38/poster.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932"
+  },
+  {
+   "handle": "compleu-h3005",
+   "title": "THE AURELIAN LINEN SET H98",
+   "code": "H98",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h3005",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000006954720a88018daf40ada5b8_1.png?v=1776200251"
+    },
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000013a4720abeecdf74430c265c_1.png?v=1793700290"
+    },
+    {
+     "key": "dark-beige",
+     "label": "Dark beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-08-15_at_11.45.56.jpg?v=1786917157"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H98XSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H98SBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H98MBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H98LBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H98XLBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H982XLSBEJ",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H98XSALB",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H98SALB",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H98MALB",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H98LALB",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H98XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H982XLALB",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "XS",
+     "color": "dark-beige",
+     "sku": "H98XSBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "S",
+     "color": "dark-beige",
+     "sku": "H98SBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "M",
+     "color": "dark-beige",
+     "sku": "H98MBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "L",
+     "color": "dark-beige",
+     "sku": "H98LBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "XL",
+     "color": "dark-beige",
+     "sku": "H98XLBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    },
+    {
+     "size": "2XL",
+     "color": "dark-beige",
+     "sku": "H982XLBEJINCHIS",
+     "id": null,
+     "available": null,
+     "checkout": null,
+     "cart": null
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000013a4720abeecdf74430c265c_1.png?v=1793700290"
+  },
+  {
+   "handle": "pantaloni-h300106",
+   "title": "Pantaloni H106",
+   "code": "H106",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/pantaloni-h300106",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.24_PM_1.jpg?v=1791893122"
+    },
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.24_PM_2.jpg?v=1791893140"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H106XSNEGRU",
+     "id": "55302649413980",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649413980:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649413980:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H106SNEGRU",
+     "id": "55302649446748",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55302649446748:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649446748:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H106MNEGRU",
+     "id": "55302649479516",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649479516:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649479516:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H106LNEGRU",
+     "id": "55302649512284",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649512284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649512284:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H106XLNEGRU",
+     "id": "55302649545052",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649545052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649545052:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H1062XLNEGRU",
+     "id": "55302649577820",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649577820:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649577820:1"
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H106XSALB",
+     "id": "55302649217372",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649217372:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649217372:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H106SALB",
+     "id": "55302649250140",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649250140:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649250140:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H106MALB",
+     "id": "55302649282908",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649282908:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649282908:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H106LALB",
+     "id": "55302649315676",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649315676:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649315676:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H106XLALB",
+     "id": "55302649348444",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649348444:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649348444:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H1062XLALB",
+     "id": "55302649381212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55302649381212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55302649381212:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.24_PM_1.jpg?v=1791893122"
+  },
+  {
+   "handle": "compleu-h33",
+   "title": "Compleu H33",
+   "code": "H33",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h33",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_33_35_AM.png?v=1790667308"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H33XS",
+     "id": "55457799045468",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55457799045468:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55457799045468:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H33S",
+     "id": "55457799078236",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55457799078236:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55457799078236:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H33M",
+     "id": "55457799111004",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55457799111004:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55457799111004:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H33L",
+     "id": "55457799143772",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55457799143772:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55457799143772:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H33XL",
+     "id": "55457799176540",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55457799176540:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55457799176540:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H332XL",
+     "id": "55457799209308",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55457799209308:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55457799209308:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_33_35_AM.png?v=1790667308"
+  },
+  {
+   "handle": "compleu-h34",
+   "title": "Compleu H34",
+   "code": "H34",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h34",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_58_13_AM.png?v=1791893052"
+    },
+    {
+     "key": "navy",
+     "label": "Navy",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_59_35_AM.png?v=1791893074"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H34XSG",
+     "id": "55463987347804",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987347804:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987347804:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H34SG",
+     "id": "55463987380572",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987380572:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987380572:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H34MG",
+     "id": "55463987413340",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987413340:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987413340:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H34LG",
+     "id": "55463987446108",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987446108:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987446108:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H34XLG",
+     "id": "55463987478876",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987478876:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987478876:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H342XLG",
+     "id": "55463987511644",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987511644:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987511644:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H34XSN",
+     "id": "55463987544412",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987544412:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987544412:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H34SN",
+     "id": "55463987577180",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987577180:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987577180:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H34MN",
+     "id": "55463987609948",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987609948:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987609948:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H34LN",
+     "id": "55463987642716",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987642716:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987642716:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H34XLN",
+     "id": "55463987675484",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987675484:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987675484:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H342XLN",
+     "id": "55463987708252",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987708252:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987708252:1"
+    },
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H34XSB",
+     "id": "55463987741020",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987741020:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987741020:1"
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H34SB",
+     "id": "55463987773788",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987773788:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987773788:1"
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H34MB",
+     "id": "55463987806556",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987806556:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987806556:1"
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H34LB",
+     "id": "55463987839324",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55463987839324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987839324:1"
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H34XLB",
+     "id": "55463987872092",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987872092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987872092:1"
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H342XLB",
+     "id": "55463987904860",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55463987904860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55463987904860:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032"
+  },
+  {
+   "handle": "compleu-h39-cardigan-si-pantaloni",
+   "title": "THE NOCTRA FLOW SET H39",
+   "code": "H39",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/compleu-h39-cardigan-si-pantaloni",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Modern_Black_Ensemble_in_a_Sunlit_Courtyard.png?v=1793262317"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H39XS",
+     "id": "55606193488220",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55606193488220:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55606193488220:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H39S",
+     "id": "55606193520988",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55606193520988:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55606193520988:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H39M",
+     "id": "55606193553756",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55606193553756:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55606193553756:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H39L",
+     "id": "55606193586524",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55606193586524:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55606193586524:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H39XL",
+     "id": "55606193619292",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55606193619292:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55606193619292:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H392XL",
+     "id": "55606193652060",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55606193652060:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55606193652060:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Modern_Black_Ensemble_in_a_Sunlit_Courtyard.png?v=1793262317"
+  },
+  {
+   "handle": "compleu-din-piele-ecologica-h41",
+   "title": "THE NOCTRA SIGNATURE SET H41",
+   "code": "H41",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-din-piele-ecologica-h41",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000339c720a94404c800fe409f4_1.png?v=1791892802"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H41XS",
+     "id": "55789356581212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789356581212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789356581212:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H41S",
+     "id": "55789356613980",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789356613980:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789356613980:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H41M",
+     "id": "55789356646748",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789356646748:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789356646748:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H41L",
+     "id": "55789356679516",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55789356679516:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789356679516:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H41XL",
+     "id": "55789356712284",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55789356712284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789356712284:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H412XL",
+     "id": "55789356745052",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789356745052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789356745052:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000339c720a94404c800fe409f4_1.png?v=1791892802"
+  },
+  {
+   "handle": "camasa-h42",
+   "title": "THE ZENKO SHIRT H42",
+   "code": "H42",
+   "categories": [
+    "camasi"
+   ],
+   "url": "https://www.h3collection.ro/products/camasa-h42",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000e09c724390e96d9e5eff402a.png?v=1791892676"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H42XS",
+     "id": "55789363888476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789363888476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789363888476:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H42S",
+     "id": "55789363921244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789363921244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789363921244:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H42M",
+     "id": "55789363954012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789363954012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789363954012:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H42L",
+     "id": "55789363986780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789363986780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789363986780:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H42XL",
+     "id": "55789364019548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789364019548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789364019548:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H422XL",
+     "id": "55789364052316",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789364052316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789364052316:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000e09c724390e96d9e5eff402a.png?v=1791892676"
+  },
+  {
+   "handle": "compleu-h43",
+   "title": "THE TRIAD COLLECTION H43",
+   "code": "H43",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h43",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_38.png?v=1791892623"
+    },
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_39.png?v=1791892662"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_37.png?v=1791892552"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H43XS",
+     "id": "55789379354972",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789379354972:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789379354972:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H43S",
+     "id": "55789379387740",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789379387740:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789379387740:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H43M",
+     "id": "55789379420508",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789379420508:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789379420508:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H43L",
+     "id": "55789379453276",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789379453276:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789379453276:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H43XL",
+     "id": "55789379486044",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789379486044:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789379486044:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H432XL",
+     "id": "55789379518812",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55789379518812:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55789379518812:1"
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H43XSBLACK",
+     "id": "55819760042332",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55819760042332:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55819760042332:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H43SBLACK",
+     "id": "55819760075100",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55819760075100:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55819760075100:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H43MBLACK",
+     "id": "55819760107868",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55819760107868:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55819760107868:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H43LBLACK",
+     "id": "55819760140636",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55819760140636:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55819760140636:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H43XLBLACK",
+     "id": "55819760173404",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55819760173404:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55819760173404:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H432XLBLACK",
+     "id": "55819760206172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55819760206172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55819760206172:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H43XSGRI",
+     "id": "55938292351324",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55938292351324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55938292351324:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H43SGRI",
+     "id": "55938292384092",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55938292384092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55938292384092:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H43MGRI",
+     "id": "55938292416860",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55938292416860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55938292416860:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H43LGRI",
+     "id": "55938292449628",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55938292449628:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55938292449628:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H43XLGRI",
+     "id": "55938292482396",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55938292482396:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55938292482396:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H432XLGRI",
+     "id": "55938292515164",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55938292515164:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55938292515164:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_37.png?v=1791892552"
+  },
+  {
+   "handle": "compleu-h44",
+   "title": "THE BRAVOIRE SET H44",
+   "code": "H44",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h44",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "brown",
+     "label": "Brown",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000fe547243a7b16470601e02bd.png?v=1791892603"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000f7607246810398b675c66a3a.png?v=1791892537"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "brown",
+     "sku": "H44XSMARO",
+     "id": "55849712189788",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849712189788:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849712189788:1"
+    },
+    {
+     "size": "S",
+     "color": "brown",
+     "sku": "H44SMARO",
+     "id": "55849712222556",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849712222556:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849712222556:1"
+    },
+    {
+     "size": "M",
+     "color": "brown",
+     "sku": "H44MMARO",
+     "id": "55849712255324",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849712255324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849712255324:1"
+    },
+    {
+     "size": "L",
+     "color": "brown",
+     "sku": "H44LMARO",
+     "id": "55849712288092",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849712288092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849712288092:1"
+    },
+    {
+     "size": "XL",
+     "color": "brown",
+     "sku": "H44XLMARO",
+     "id": "55849712320860",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849712320860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849712320860:1"
+    },
+    {
+     "size": "2XL",
+     "color": "brown",
+     "sku": "H442XLMARO",
+     "id": "55849712353628",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849712353628:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849712353628:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H44xsNEGRU",
+     "id": "56132480237916",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56132480237916:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56132480237916:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H44sNEGRU",
+     "id": "56132480270684",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56132480270684:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56132480270684:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H44mNEGRU",
+     "id": "56132480303452",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56132480303452:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56132480303452:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H44LNEGRU",
+     "id": "56132480336220",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56132480336220:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56132480336220:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H44XlNEGRU",
+     "id": "56132480368988",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56132480368988:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56132480368988:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H442xlNEGRU",
+     "id": "56132480401756",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56132480401756:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56132480401756:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000f7607246810398b675c66a3a.png?v=1791892537"
+  },
+  {
+   "handle": "compleu-h45",
+   "title": "THE VENTO SET H45",
+   "code": "H45",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h45",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h45.png?v=1791892582"
+    },
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000aa907243a48e3e669f5c2c00.png?v=1791892502"
+    },
+    {
+     "key": "burgundy",
+     "label": "Burgundy",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000003c3872439377b9b873928369.png?v=1791892457"
+    },
+    {
+     "key": "green",
+     "label": "Green",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000037347246b591a31b487dd369.png?v=1791892400"
+    },
+    {
+     "key": "navy",
+     "label": "Navy",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000b83872468d2c61de5bbc8a67.png?v=1791892521"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-09-18_at_13.38.41.jpg?v=1791892563"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H45XSBEIGE",
+     "id": "55849771598172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849771598172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771598172:1"
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H45SBEIGE",
+     "id": "55849771630940",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771630940:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771630940:1"
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H45MBEIGE",
+     "id": "55849771663708",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771663708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771663708:1"
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H45LBEIGE",
+     "id": "55849771696476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849771696476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771696476:1"
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H45XLBEIGE",
+     "id": "55849771729244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849771729244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771729244:1"
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H452XLBEIGE",
+     "id": "55849771762012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849771762012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771762012:1"
+    },
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H45XSBLACK",
+     "id": "55849771794780",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771794780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771794780:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H45SBLACK",
+     "id": "55849771827548",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771827548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771827548:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H45MBLACK",
+     "id": "55849771860316",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771860316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771860316:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H45LBLACK",
+     "id": "55849771893084",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771893084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771893084:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H45XLBLACK",
+     "id": "55849771925852",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771925852:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771925852:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H452XLBLACK",
+     "id": "55849771958620",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771958620:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771958620:1"
+    },
+    {
+     "size": "XS",
+     "color": "burgundy",
+     "sku": "H45XSBurgundy",
+     "id": "55849771991388",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849771991388:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849771991388:1"
+    },
+    {
+     "size": "S",
+     "color": "burgundy",
+     "sku": "H45SBurgundy",
+     "id": "55849772024156",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849772024156:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849772024156:1"
+    },
+    {
+     "size": "M",
+     "color": "burgundy",
+     "sku": "H45MBurgundy",
+     "id": "55849772056924",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849772056924:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849772056924:1"
+    },
+    {
+     "size": "L",
+     "color": "burgundy",
+     "sku": "H45LBurgundy",
+     "id": "55849772089692",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849772089692:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849772089692:1"
+    },
+    {
+     "size": "XL",
+     "color": "burgundy",
+     "sku": "H45XLBurgundy",
+     "id": "55849772122460",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/55849772122460:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849772122460:1"
+    },
+    {
+     "size": "2XL",
+     "color": "burgundy",
+     "sku": "H452XLBurgundy",
+     "id": "55849772155228",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/55849772155228:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/55849772155228:1"
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H45XSverde",
+     "id": "56002611183964",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611183964:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611183964:1"
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H45Sverde",
+     "id": "56002611216732",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611216732:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611216732:1"
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H45mverde",
+     "id": "56002611249500",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611249500:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611249500:1"
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H45Lverde",
+     "id": "56002611282268",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002611282268:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611282268:1"
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H45XLverde",
+     "id": "56002611315036",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611315036:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611315036:1"
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H452XLverde",
+     "id": "56002611347804",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611347804:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611347804:1"
+    },
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H45XSBLEUMARIN",
+     "id": "56002611380572",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611380572:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611380572:1"
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H45SBLEUMARIN",
+     "id": "56002611413340",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002611413340:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611413340:1"
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H45MBLEUMARIN",
+     "id": "56002611446108",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002611446108:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611446108:1"
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H45LBLEUMARIN",
+     "id": "56002611478876",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002611478876:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611478876:1"
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H45XLBLEUMARIN",
+     "id": "56002611511644",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002611511644:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611511644:1"
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H452XLBLEUMARIN",
+     "id": "56002611544412",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002611544412:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002611544412:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H45XSGRI",
+     "id": "56002651816284",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002651816284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002651816284:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H45SGRI",
+     "id": "56002651849052",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002651849052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002651849052:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H45MGRI",
+     "id": "56002651881820",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002651881820:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002651881820:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H45LGRI",
+     "id": "56002651914588",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56002651914588:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002651914588:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H45XLGRI",
+     "id": "56002651947356",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002651947356:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002651947356:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H452XLGRI",
+     "id": "56002651980124",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002651980124:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002651980124:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000037347246b591a31b487dd369.png?v=1791892400"
+  },
+  {
+   "handle": "camasa-din-suede-h46",
+   "title": "THE VELTOR SHIRT H46",
+   "code": "H46",
+   "categories": [
+    "camasi"
+   ],
+   "url": "https://www.h3collection.ro/products/camasa-din-suede-h46",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_16_2026_09_35_54_AM.png?v=1791892284"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H46XS",
+     "id": "56002689171804",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002689171804:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002689171804:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H46S",
+     "id": "56002689204572",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002689204572:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002689204572:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H46M",
+     "id": "56002689237340",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002689237340:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002689237340:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H46L",
+     "id": "56002689270108",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002689270108:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002689270108:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H46XL",
+     "id": "56002689302876",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002689302876:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002689302876:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H462XL",
+     "id": "56002689335644",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56002689335644:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56002689335644:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_16_2026_09_35_54_AM.png?v=1791892284"
+  },
+  {
+   "handle": "compleu-h47",
+   "title": "THE URBAN FLEX SET H47",
+   "code": "H47",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h47",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "brown",
+     "label": "Brown",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000006d8872068180d4ae55aa8601_1.png?v=1791892236"
+    },
+    {
+     "key": "ivory",
+     "label": "Ivory",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000aff8720da7e11ce36a651a63_1.png?v=1791892210"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000009554720c96371cf619278c65_1.png?v=1791892262"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d38c71f4aa1d97b3e1efeb4b_1.png?v=1791892183"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "brown",
+     "sku": "H47XSMARO",
+     "id": "56028297363804",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297363804:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297363804:1"
+    },
+    {
+     "size": "S",
+     "color": "brown",
+     "sku": "H47SMARO",
+     "id": "56028297396572",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297396572:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297396572:1"
+    },
+    {
+     "size": "M",
+     "color": "brown",
+     "sku": "H47MMARO",
+     "id": "56028297429340",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297429340:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297429340:1"
+    },
+    {
+     "size": "L",
+     "color": "brown",
+     "sku": "H47LMARO",
+     "id": "56028297462108",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028297462108:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297462108:1"
+    },
+    {
+     "size": "XL",
+     "color": "brown",
+     "sku": "H47XLMARO",
+     "id": "56028297494876",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028297494876:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297494876:1"
+    },
+    {
+     "size": "2XL",
+     "color": "brown",
+     "sku": "H472XLMARO",
+     "id": "56028297527644",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028297527644:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297527644:1"
+    },
+    {
+     "size": "XS",
+     "color": "ivory",
+     "sku": "H47XSIVOIRE",
+     "id": "56028297560412",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297560412:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297560412:1"
+    },
+    {
+     "size": "S",
+     "color": "ivory",
+     "sku": "H47SIVOIRE",
+     "id": "56028297593180",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297593180:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297593180:1"
+    },
+    {
+     "size": "M",
+     "color": "ivory",
+     "sku": "H47MIVOIRE",
+     "id": "56028297625948",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297625948:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297625948:1"
+    },
+    {
+     "size": "L",
+     "color": "ivory",
+     "sku": "H47LIVOIRE",
+     "id": "56028297658716",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297658716:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297658716:1"
+    },
+    {
+     "size": "XL",
+     "color": "ivory",
+     "sku": "H47XLIVOIRE",
+     "id": "56028297691484",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297691484:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297691484:1"
+    },
+    {
+     "size": "2XL",
+     "color": "ivory",
+     "sku": "H472XLIVOIRE",
+     "id": "56028297724252",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297724252:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297724252:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H47XSGRI",
+     "id": "56028297757020",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297757020:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297757020:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H47SGRI",
+     "id": "56028297789788",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297789788:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297789788:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H47MGRI",
+     "id": "56028297822556",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028297822556:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297822556:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H47LGRI",
+     "id": "56028297855324",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028297855324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297855324:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H47XLGRI",
+     "id": "56028297888092",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028297888092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297888092:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H472XLGRI",
+     "id": "56028297920860",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297920860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297920860:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H47XSNEGRU",
+     "id": "56028297953628",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297953628:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297953628:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H47SNEGRU",
+     "id": "56028297986396",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028297986396:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028297986396:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H47MNEGRU",
+     "id": "56028298019164",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028298019164:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028298019164:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H47LNEGRU",
+     "id": "56028298051932",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028298051932:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028298051932:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H47XLNEGRU",
+     "id": "56028298084700",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028298084700:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028298084700:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H472XLNEGRU",
+     "id": "56028298117468",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028298117468:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028298117468:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d38c71f4aa1d97b3e1efeb4b_1.png?v=1791892183"
+  },
+  {
+   "handle": "compleu-h48",
+   "title": "THE ARCTIC FLOW SET H48",
+   "code": "H48",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h48",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "ivory",
+     "label": "Ivory",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000022f0720ab8c392039decde91_1.png?v=1791892134"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000c6d472088da478856b5a1ecb_1.png?v=1791892163"
+    },
+    {
+     "key": "green",
+     "label": "Green",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d9f871fd82cf0b0dcb6b492e_1.png?v=1791892195"
+    },
+    {
+     "key": "blue",
+     "label": "Blue",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000b58c7209b877dba330f23e8b_1.png?v=1791892223"
+    },
+    {
+     "key": "mint",
+     "label": "Mint",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000a4b87243baf05ef221360b43_1.png?v=1791892250"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "ivory",
+     "sku": "H48XSIVOIRE",
+     "id": "56028336521564",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028336521564:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336521564:1"
+    },
+    {
+     "size": "S",
+     "color": "ivory",
+     "sku": "H48SIVOIRE",
+     "id": "56028336554332",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336554332:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336554332:1"
+    },
+    {
+     "size": "M",
+     "color": "ivory",
+     "sku": "H48MIVOIRE",
+     "id": "56028336587100",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336587100:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336587100:1"
+    },
+    {
+     "size": "L",
+     "color": "ivory",
+     "sku": "H48LIVOIRE",
+     "id": "56028336619868",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028336619868:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336619868:1"
+    },
+    {
+     "size": "XL",
+     "color": "ivory",
+     "sku": "H48XLIVOIRE",
+     "id": "56028336652636",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336652636:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336652636:1"
+    },
+    {
+     "size": "2XL",
+     "color": "ivory",
+     "sku": "H482XLIVOIRE",
+     "id": "56028336685404",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336685404:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336685404:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H48XSNEGRU",
+     "id": "56028336718172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336718172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336718172:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H48SNEGRU",
+     "id": "56028336750940",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336750940:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336750940:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H48MNEGRU",
+     "id": "56028336783708",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028336783708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336783708:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H48LNEGRU",
+     "id": "56028336816476",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028336816476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336816476:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H48XLNEGRU",
+     "id": "56028336849244",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028336849244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336849244:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H482XLNEGRU",
+     "id": "56028336882012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336882012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336882012:1"
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H48XSVERDE",
+     "id": "56028336914780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336914780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336914780:1"
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H48SVERDE",
+     "id": "56028336947548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336947548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336947548:1"
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H48MVERDE",
+     "id": "56028336980316",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028336980316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028336980316:1"
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H48LVERDE",
+     "id": "56028337013084",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337013084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337013084:1"
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H48XLVERDE",
+     "id": "56028337045852",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337045852:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337045852:1"
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H482XLVERDE",
+     "id": "56028337078620",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028337078620:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337078620:1"
+    },
+    {
+     "size": "XS",
+     "color": "blue",
+     "sku": "H48XSALBASTRU",
+     "id": "56028337111388",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028337111388:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337111388:1"
+    },
+    {
+     "size": "S",
+     "color": "blue",
+     "sku": "H48SALBASTRU",
+     "id": "56028337144156",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028337144156:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337144156:1"
+    },
+    {
+     "size": "M",
+     "color": "blue",
+     "sku": "H48MALBASTRU",
+     "id": "56028337176924",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028337176924:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337176924:1"
+    },
+    {
+     "size": "L",
+     "color": "blue",
+     "sku": "H48LALBASTRU",
+     "id": "56028337209692",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337209692:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337209692:1"
+    },
+    {
+     "size": "XL",
+     "color": "blue",
+     "sku": "H48XLALBASTRU",
+     "id": "56028337242460",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337242460:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337242460:1"
+    },
+    {
+     "size": "2XL",
+     "color": "blue",
+     "sku": "H482XLALBASTRU",
+     "id": "56028337275228",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337275228:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337275228:1"
+    },
+    {
+     "size": "XS",
+     "color": "mint",
+     "sku": "H48XSMENTA",
+     "id": "56028337307996",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337307996:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337307996:1"
+    },
+    {
+     "size": "S",
+     "color": "mint",
+     "sku": "H48SMENTA",
+     "id": "56028337340764",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337340764:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337340764:1"
+    },
+    {
+     "size": "M",
+     "color": "mint",
+     "sku": "H48MMENTA",
+     "id": "56028337373532",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337373532:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337373532:1"
+    },
+    {
+     "size": "L",
+     "color": "mint",
+     "sku": "H48LMENTA",
+     "id": "56028337406300",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337406300:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337406300:1"
+    },
+    {
+     "size": "XL",
+     "color": "mint",
+     "sku": "H48XLMENTA",
+     "id": "56028337439068",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56028337439068:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337439068:1"
+    },
+    {
+     "size": "2XL",
+     "color": "mint",
+     "sku": "H482XLMENTA",
+     "id": "56028337471836",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56028337471836:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56028337471836:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000022f0720ab8c392039decde91_1.png?v=1791892134"
+  },
+  {
+   "handle": "compleu-h49",
+   "title": "THE SPECTRUM COLLECTION H49",
+   "code": "H49",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h49",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "navy",
+     "label": "Navy",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h48.jpg?v=1791892121"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_42.png?v=1791892076"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_40.png?v=1791892100"
+    },
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_41.png?v=1791891943"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H49XSBLEUMARIN",
+     "id": "56463583379804",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583379804:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583379804:1"
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H49SBLEUMARIN",
+     "id": "56463583510876",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583510876:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583510876:1"
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H49MBLEUMARIN",
+     "id": "56463583641948",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583641948:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583641948:1"
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H49LBLEUMARIN",
+     "id": "56463583773020",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583773020:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583773020:1"
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H49XLBLEUMARIN",
+     "id": "56463583904092",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583904092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583904092:1"
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H492XLBLEUMARIN",
+     "id": "56463584035164",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463584035164:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463584035164:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H49XSGRI",
+     "id": "56463583412572",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583412572:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583412572:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H49SGRI",
+     "id": "56463583543644",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583543644:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583543644:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H49MGRI",
+     "id": "56463583674716",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583674716:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583674716:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H49LGRI",
+     "id": "56463583805788",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583805788:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583805788:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H49XLGRI",
+     "id": "56463583936860",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583936860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583936860:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H492XLGRI",
+     "id": "56463584067932",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463584067932:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463584067932:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H49XSNEGRU",
+     "id": "56463583445340",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583445340:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583445340:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H49SNEGRU",
+     "id": "56463583576412",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583576412:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583576412:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H49MNEGRU",
+     "id": "56463583707484",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583707484:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583707484:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H49LNEGRU",
+     "id": "56463583838556",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583838556:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583838556:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H49XLNEGRU",
+     "id": "56463583969628",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583969628:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583969628:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H492XLNEGRU",
+     "id": "56463584100700",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463584100700:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463584100700:1"
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H49XSALB",
+     "id": "56463583478108",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583478108:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583478108:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H49SALB",
+     "id": "56463583609180",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583609180:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583609180:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H49MALB",
+     "id": "56463583740252",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463583740252:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583740252:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H49LALB",
+     "id": "56463583871324",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56463583871324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463583871324:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H49XLALB",
+     "id": "56463584002396",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463584002396:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463584002396:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H492XLALB",
+     "id": "56463584133468",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56463584133468:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56463584133468:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_41.png?v=1791891943"
+  },
+  {
+   "handle": "compleu-trening-h50",
+   "title": "THE POWER MOVE SET H50",
+   "code": "H50",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-trening-h50",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "mint",
+     "label": "Mint",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_24_59_AM.png?v=1791891930"
+    },
+    {
+     "key": "green",
+     "label": "Green",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_26_11_AM.png?v=1791891977"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_29_06_AM.png?v=1791892003"
+    },
+    {
+     "key": "blue",
+     "label": "Blue",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_30_11_AM.png?v=1791892036"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "mint",
+     "sku": "H50XSMENTA",
+     "id": "56472430510428",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472430510428:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430510428:1"
+    },
+    {
+     "size": "S",
+     "color": "mint",
+     "sku": "H50SMENTA",
+     "id": "56472430543196",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430543196:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430543196:1"
+    },
+    {
+     "size": "M",
+     "color": "mint",
+     "sku": "H50MMENTA",
+     "id": "56472430575964",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430575964:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430575964:1"
+    },
+    {
+     "size": "L",
+     "color": "mint",
+     "sku": "H50LMENTA",
+     "id": "56472430608732",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430608732:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430608732:1"
+    },
+    {
+     "size": "XL",
+     "color": "mint",
+     "sku": "H50XLMENTA",
+     "id": "56472430641500",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472430641500:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430641500:1"
+    },
+    {
+     "size": "2XL",
+     "color": "mint",
+     "sku": "H502XLMENTA",
+     "id": "56472430674268",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430674268:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430674268:1"
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H50XSVERDE",
+     "id": "56472430707036",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472430707036:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430707036:1"
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H50SVERDE",
+     "id": "56472430739804",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472430739804:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430739804:1"
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H50MVERDE",
+     "id": "56472430772572",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430772572:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430772572:1"
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H50LVERDE",
+     "id": "56472430805340",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430805340:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430805340:1"
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H50XLVERDE",
+     "id": "56472430838108",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430838108:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430838108:1"
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H502XLVERDE",
+     "id": "56472430870876",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472430870876:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430870876:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H50XSNEGRU",
+     "id": "56472430903644",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472430903644:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430903644:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H50SNEGRU",
+     "id": "56472430936412",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430936412:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430936412:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H50MNEGRU",
+     "id": "56472430969180",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472430969180:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472430969180:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H50LNEGRU",
+     "id": "56472431001948",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472431001948:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431001948:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H50XLNEGRU",
+     "id": "56472431034716",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472431034716:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431034716:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H502XLNEGRU",
+     "id": "56472431067484",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472431067484:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431067484:1"
+    },
+    {
+     "size": "XS",
+     "color": "blue",
+     "sku": "H50XSALBASTRU",
+     "id": "56472431100252",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472431100252:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431100252:1"
+    },
+    {
+     "size": "S",
+     "color": "blue",
+     "sku": "H50SALBASTRU",
+     "id": "56472431133020",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472431133020:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431133020:1"
+    },
+    {
+     "size": "M",
+     "color": "blue",
+     "sku": "H50MALBASTRU",
+     "id": "56472431165788",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472431165788:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431165788:1"
+    },
+    {
+     "size": "L",
+     "color": "blue",
+     "sku": "H50LALBASTRU",
+     "id": "56472431198556",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472431198556:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431198556:1"
+    },
+    {
+     "size": "XL",
+     "color": "blue",
+     "sku": "H50XLALBASTRU",
+     "id": "56472431231324",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56472431231324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431231324:1"
+    },
+    {
+     "size": "2XL",
+     "color": "blue",
+     "sku": "H502XLALBASTRU",
+     "id": "56472431264092",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56472431264092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56472431264092:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_24_59_AM.png?v=1791891930"
+  },
+  {
+   "handle": "compleu-h52-1",
+   "title": "THE ELVANO SET H52",
+   "code": "H52",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h52-1",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000008047243b417fbdd9eaabcd4.png?v=1791891964"
+    },
+    {
+     "key": "green",
+     "label": "Green",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_23_2026_03_16_16_PM.png?v=1791892047"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000f8ec7243a81a7870fd42d37f.png?v=1791891989"
+    },
+    {
+     "key": "navy",
+     "label": "Navy",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000091f472438d5e275aa3d03d79.png?v=1791891915"
+    },
+    {
+     "key": "beige",
+     "label": "Beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_23_2026_01_53_41_PM.png?v=1791892020"
+    },
+    {
+     "key": "mustar",
+     "label": "Mustar",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_23_2026_01_59_37_PM.png?v=1791892087"
+    },
+    {
+     "key": "maro",
+     "label": "Maro",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-11-24_at_10.59.00.jpg?v=1795510901"
+    },
+    {
+     "key": "bej-deschis",
+     "label": "Bej deschis",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-11-24_at_10.59.57.jpg?v=1795510901"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H52XSNEGRU",
+     "id": "56479740232028",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740232028:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740232028:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H52SNEGRU",
+     "id": "56479740264796",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740264796:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740264796:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H52MNEGRU",
+     "id": "56479740297564",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740297564:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740297564:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H52LNEGRU",
+     "id": "56479740330332",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740330332:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740330332:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H52XLNEGRU",
+     "id": "56479740363100",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740363100:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740363100:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H522XLNEGRU",
+     "id": "56479740395868",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740395868:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740395868:1"
+    },
+    {
+     "size": "XS",
+     "color": "green",
+     "sku": "H52XSVERDE",
+     "id": "56479740428636",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740428636:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740428636:1"
+    },
+    {
+     "size": "S",
+     "color": "green",
+     "sku": "H52SVERDE",
+     "id": "56479740461404",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740461404:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740461404:1"
+    },
+    {
+     "size": "M",
+     "color": "green",
+     "sku": "H52MVERDE",
+     "id": "56479740494172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740494172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740494172:1"
+    },
+    {
+     "size": "L",
+     "color": "green",
+     "sku": "H52LVERDE",
+     "id": "56479740526940",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740526940:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740526940:1"
+    },
+    {
+     "size": "XL",
+     "color": "green",
+     "sku": "H52XLVERDE",
+     "id": "56479740559708",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740559708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740559708:1"
+    },
+    {
+     "size": "2XL",
+     "color": "green",
+     "sku": "H522XLVERDE",
+     "id": "56479740592476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740592476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740592476:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H52XSGRI",
+     "id": "56479740625244",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56479740625244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740625244:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H52SGRI",
+     "id": "56479740658012",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56479740658012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740658012:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H52MGRI",
+     "id": "56479740690780",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56479740690780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740690780:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H52LGRI",
+     "id": "56479740723548",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56479740723548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740723548:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H52XLGRI",
+     "id": "56479740756316",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56479740756316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740756316:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H522XLGRI",
+     "id": "56479740789084",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56479740789084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740789084:1"
+    },
+    {
+     "size": "XS",
+     "color": "navy",
+     "sku": "H52XSBLEUMARIN",
+     "id": "56479740821852",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740821852:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740821852:1"
+    },
+    {
+     "size": "S",
+     "color": "navy",
+     "sku": "H52SBLEUMARIN",
+     "id": "56479740854620",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740854620:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740854620:1"
+    },
+    {
+     "size": "M",
+     "color": "navy",
+     "sku": "H52MBLEUMARIN",
+     "id": "56479740887388",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740887388:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740887388:1"
+    },
+    {
+     "size": "L",
+     "color": "navy",
+     "sku": "H52LBLEUMARIN",
+     "id": "56479740920156",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740920156:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740920156:1"
+    },
+    {
+     "size": "XL",
+     "color": "navy",
+     "sku": "H52XLBLEUMARIN",
+     "id": "56479740952924",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740952924:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740952924:1"
+    },
+    {
+     "size": "2XL",
+     "color": "navy",
+     "sku": "H522XLBLEUMARIN",
+     "id": "56479740985692",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56479740985692:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56479740985692:1"
+    },
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H52XSBEJ",
+     "id": "59249436033372",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59249436033372:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59249436033372:1"
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H52SBEJ",
+     "id": "59249436066140",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59249436066140:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59249436066140:1"
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H52MBEJ",
+     "id": "59249436098908",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59249436098908:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59249436098908:1"
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H52LBEJ",
+     "id": "59249436131676",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59249436131676:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59249436131676:1"
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H52XLBEJ",
+     "id": "59249436164444",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59249436164444:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59249436164444:1"
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H522XLBEJ",
+     "id": "59249436197212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59249436197212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59249436197212:1"
+    },
+    {
+     "size": "XS",
+     "color": "mustar",
+     "sku": "H52XSMUSTAR",
+     "id": "59250076451164",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59250076451164:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59250076451164:1"
+    },
+    {
+     "size": "S",
+     "color": "mustar",
+     "sku": "H52SMUSTAR",
+     "id": "59250076483932",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59250076483932:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59250076483932:1"
+    },
+    {
+     "size": "M",
+     "color": "mustar",
+     "sku": "H52MMUSTAR",
+     "id": "59250076516700",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59250076516700:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59250076516700:1"
+    },
+    {
+     "size": "L",
+     "color": "mustar",
+     "sku": "H52LMUSTAR",
+     "id": "59250076549468",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59250076549468:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59250076549468:1"
+    },
+    {
+     "size": "XL",
+     "color": "mustar",
+     "sku": "H52XLMUSTAR",
+     "id": "59250076582236",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59250076582236:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59250076582236:1"
+    },
+    {
+     "size": "2XL",
+     "color": "mustar",
+     "sku": "H522XLMUSTAR",
+     "id": "59250076615004",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59250076615004:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59250076615004:1"
+    },
+    {
+     "size": "XS",
+     "color": "maro",
+     "sku": "H52XSMARO",
+     "id": "60026555892060",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026555892060:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026555892060:1"
+    },
+    {
+     "size": "S",
+     "color": "maro",
+     "sku": "H52SMARO",
+     "id": "60026555924828",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026555924828:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026555924828:1"
+    },
+    {
+     "size": "M",
+     "color": "maro",
+     "sku": "H52MMARO",
+     "id": "60026555957596",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026555957596:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026555957596:1"
+    },
+    {
+     "size": "L",
+     "color": "maro",
+     "sku": "H52LMARO",
+     "id": "60026555990364",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026555990364:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026555990364:1"
+    },
+    {
+     "size": "XL",
+     "color": "maro",
+     "sku": "H52XLMARO",
+     "id": "60026556023132",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556023132:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556023132:1"
+    },
+    {
+     "size": "2XL",
+     "color": "maro",
+     "sku": "H522XLMARO",
+     "id": "60026556055900",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556055900:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556055900:1"
+    },
+    {
+     "size": "XS",
+     "color": "bej-deschis",
+     "sku": "H52XSBEJDESCHIS",
+     "id": "60026556088668",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556088668:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556088668:1"
+    },
+    {
+     "size": "S",
+     "color": "bej-deschis",
+     "sku": "H52SBEJDESCHIS",
+     "id": "60026556121436",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556121436:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556121436:1"
+    },
+    {
+     "size": "M",
+     "color": "bej-deschis",
+     "sku": "H52MBEJDESCHIS",
+     "id": "60026556154204",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556154204:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556154204:1"
+    },
+    {
+     "size": "L",
+     "color": "bej-deschis",
+     "sku": "H52LBEJDESCHIS",
+     "id": "60026556186972",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556186972:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556186972:1"
+    },
+    {
+     "size": "XL",
+     "color": "bej-deschis",
+     "sku": "H52XLBEJDESCHIS",
+     "id": "60026556219740",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556219740:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556219740:1"
+    },
+    {
+     "size": "2XL",
+     "color": "bej-deschis",
+     "sku": "H522XLBEJDESCHIS",
+     "id": "60026556252508",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/60026556252508:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/60026556252508:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000091f472438d5e275aa3d03d79.png?v=1791891915"
+  },
+  {
+   "handle": "jacheta-h55",
+   "title": "Jacheta H55",
+   "code": "H55",
+   "categories": [
+    "jachete"
+   ],
+   "url": "https://www.h3collection.ro/products/jacheta-h55",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "carouri-maro",
+     "label": "Carouri maro",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852"
+    },
+    {
+     "key": "carouri-negre",
+     "label": "Carouri negre",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_28_2026_03_06_37_PM.png?v=1790597236"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "carouri-maro",
+     "sku": "H55XSCAROURIMARO",
+     "id": "56760993481052",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56760993481052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56760993481052:1"
+    },
+    {
+     "size": "S",
+     "color": "carouri-maro",
+     "sku": "H55SCAROURIMARO",
+     "id": "59301598363996",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301598363996:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301598363996:1"
+    },
+    {
+     "size": "M",
+     "color": "carouri-maro",
+     "sku": "H55MCAROURIMARO",
+     "id": "59301598396764",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301598396764:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301598396764:1"
+    },
+    {
+     "size": "L",
+     "color": "carouri-maro",
+     "sku": "H55LCAROURIMARO",
+     "id": "59301598429532",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301598429532:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301598429532:1"
+    },
+    {
+     "size": "XL",
+     "color": "carouri-maro",
+     "sku": "H55XLCAROURIMARO",
+     "id": "59301598462300",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59301598462300:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301598462300:1"
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-maro",
+     "sku": "H552XLCAROURIMARO",
+     "id": "59301598495068",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301598495068:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301598495068:1"
+    },
+    {
+     "size": "XS",
+     "color": "carouri-negre",
+     "sku": "H55XSCAROURINEGRE",
+     "id": "59301608030556",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301608030556:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301608030556:1"
+    },
+    {
+     "size": "S",
+     "color": "carouri-negre",
+     "sku": "H55SCAROURINEGRE",
+     "id": "59301608063324",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301608063324:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301608063324:1"
+    },
+    {
+     "size": "M",
+     "color": "carouri-negre",
+     "sku": "H55MCAROURINEGRE",
+     "id": "59301608096092",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301608096092:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301608096092:1"
+    },
+    {
+     "size": "L",
+     "color": "carouri-negre",
+     "sku": "H55LCAROURINEGRE",
+     "id": "59301608128860",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301608128860:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301608128860:1"
+    },
+    {
+     "size": "XL",
+     "color": "carouri-negre",
+     "sku": "H55XLCAROURINEGRE",
+     "id": "59301608161628",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301608161628:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301608161628:1"
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-negre",
+     "sku": "H552XLCAROURINEGRE",
+     "id": "59301608194396",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59301608194396:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59301608194396:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852"
+  },
+  {
+   "handle": "compleu-h58",
+   "title": "THE PURE MOTION SET H58",
+   "code": "H58",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h58",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "beige",
+     "label": "Beige",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d6dc720aa90e3bbc392903b8_1.png?v=1791891814"
+    },
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000003bcc72439e6a0e3fe2dc85bc_1.png?v=1791891843"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000002c14720aa69a00c81bfb9dad_1.png?v=1791891867"
+    },
+    {
+     "key": "brown",
+     "label": "Brown",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_000000007698720ab1c73f876998332d_1.png?v=1791891828"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "beige",
+     "sku": "H58XSBEJ",
+     "id": "56845780156764",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780156764:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780156764:1"
+    },
+    {
+     "size": "S",
+     "color": "beige",
+     "sku": "H58SBEJ",
+     "id": "56845780189532",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780189532:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780189532:1"
+    },
+    {
+     "size": "M",
+     "color": "beige",
+     "sku": "H58MBEJ",
+     "id": "56845780222300",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780222300:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780222300:1"
+    },
+    {
+     "size": "L",
+     "color": "beige",
+     "sku": "H58LBEJ",
+     "id": "56845780255068",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780255068:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780255068:1"
+    },
+    {
+     "size": "XL",
+     "color": "beige",
+     "sku": "H58XLBEJ",
+     "id": "56845780287836",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780287836:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780287836:1"
+    },
+    {
+     "size": "2XL",
+     "color": "beige",
+     "sku": "H582XLBEJ",
+     "id": "56845780320604",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780320604:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780320604:1"
+    },
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H58XSNEGRU",
+     "id": "56845780353372",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780353372:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780353372:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H58SNEGRU",
+     "id": "56845780386140",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780386140:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780386140:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H58MNEGRU",
+     "id": "56845780418908",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780418908:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780418908:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H58LNEGRU",
+     "id": "56845780451676",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780451676:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780451676:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H58XLNEGRU",
+     "id": "56845780484444",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780484444:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780484444:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H582XLNEGRU",
+     "id": "56845780517212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780517212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780517212:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H58XSGRI",
+     "id": "56845780549980",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780549980:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780549980:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H58SGRI",
+     "id": "56845780582748",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780582748:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780582748:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H58MGRI",
+     "id": "56845780615516",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780615516:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780615516:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H58LGRI",
+     "id": "56845780648284",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780648284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780648284:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H58XLGRI",
+     "id": "56845780681052",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780681052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780681052:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H582XLGRI",
+     "id": "56845780713820",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780713820:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780713820:1"
+    },
+    {
+     "size": "XS",
+     "color": "brown",
+     "sku": "H58XSMARO",
+     "id": "56845780746588",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780746588:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780746588:1"
+    },
+    {
+     "size": "S",
+     "color": "brown",
+     "sku": "H58SMARO",
+     "id": "56845780779356",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780779356:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780779356:1"
+    },
+    {
+     "size": "M",
+     "color": "brown",
+     "sku": "H58MMARO",
+     "id": "56845780812124",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780812124:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780812124:1"
+    },
+    {
+     "size": "L",
+     "color": "brown",
+     "sku": "H58LMARO",
+     "id": "56845780844892",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780844892:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780844892:1"
+    },
+    {
+     "size": "XL",
+     "color": "brown",
+     "sku": "H58XLMARO",
+     "id": "56845780877660",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/56845780877660:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780877660:1"
+    },
+    {
+     "size": "2XL",
+     "color": "brown",
+     "sku": "H582XLMARO",
+     "id": "56845780910428",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/56845780910428:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/56845780910428:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d6dc720aa90e3bbc392903b8_1.png?v=1791891814"
+  },
+  {
+   "handle": "compleu-h61",
+   "title": "Compleu H61",
+   "code": "H61",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h61",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "black",
+     "label": "Black",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM.jpg?v=1779889542"
+    },
+    {
+     "key": "white",
+     "label": "White",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM_1.jpg?v=1791891773"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "black",
+     "sku": "H61XSNEGRU",
+     "id": "57652047937884",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652047937884:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652047937884:1"
+    },
+    {
+     "size": "S",
+     "color": "black",
+     "sku": "H61SNEGRU",
+     "id": "57652047970652",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652047970652:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652047970652:1"
+    },
+    {
+     "size": "M",
+     "color": "black",
+     "sku": "H61MNEGRU",
+     "id": "57652048003420",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048003420:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048003420:1"
+    },
+    {
+     "size": "L",
+     "color": "black",
+     "sku": "H61LNEGRU",
+     "id": "57652048036188",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048036188:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048036188:1"
+    },
+    {
+     "size": "XL",
+     "color": "black",
+     "sku": "H61XLNEGRU",
+     "id": "57652048068956",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048068956:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048068956:1"
+    },
+    {
+     "size": "2XL",
+     "color": "black",
+     "sku": "H612XLNEGRU",
+     "id": "57652048101724",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048101724:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048101724:1"
+    },
+    {
+     "size": "XS",
+     "color": "white",
+     "sku": "H61XSALB",
+     "id": "57652048134492",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048134492:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048134492:1"
+    },
+    {
+     "size": "S",
+     "color": "white",
+     "sku": "H61SALB",
+     "id": "57652048167260",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048167260:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048167260:1"
+    },
+    {
+     "size": "M",
+     "color": "white",
+     "sku": "H61MALB",
+     "id": "57652048200028",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048200028:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048200028:1"
+    },
+    {
+     "size": "L",
+     "color": "white",
+     "sku": "H61LALB",
+     "id": "57652048232796",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048232796:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048232796:1"
+    },
+    {
+     "size": "XL",
+     "color": "white",
+     "sku": "H61XLALB",
+     "id": "57652048265564",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048265564:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048265564:1"
+    },
+    {
+     "size": "2XL",
+     "color": "white",
+     "sku": "H612XLALB",
+     "id": "57652048298332",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/57652048298332:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/57652048298332:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM_1.jpg?v=1791891773"
+  },
+  {
+   "handle": "pantaloni-h204",
+   "title": "Pantaloni H204",
+   "code": "H204",
+   "categories": [
+    "pantaloni"
+   ],
+   "url": "https://www.h3collection.ro/products/pantaloni-h204",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "bleumarin",
+     "label": "Bleumarin",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-07-01at22.05.58_1.jpg?v=1782932876"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-07-01at22.05.58.jpg?v=1791891716"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "bleumarin",
+     "sku": "H204XSBLEUMARIN",
+     "id": "58172922986844",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172922986844:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172922986844:1"
+    },
+    {
+     "size": "S",
+     "color": "bleumarin",
+     "sku": "H204SBLEUMARIN",
+     "id": "58172923019612",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172923019612:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172923019612:1"
+    },
+    {
+     "size": "M",
+     "color": "bleumarin",
+     "sku": "H204MBLEUMARIN",
+     "id": "58172923052380",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172923052380:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172923052380:1"
+    },
+    {
+     "size": "L",
+     "color": "bleumarin",
+     "sku": "H204LBLEUMARIN",
+     "id": "58172923085148",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172923085148:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172923085148:1"
+    },
+    {
+     "size": "XL",
+     "color": "bleumarin",
+     "sku": "H204XLBLEUMARIN",
+     "id": "58172923117916",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172923117916:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172923117916:1"
+    },
+    {
+     "size": "2XL",
+     "color": "bleumarin",
+     "sku": "H2042XLBLEUMARIN",
+     "id": "58172923150684",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172923150684:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172923150684:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H204XSGRI",
+     "id": "58172924625244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172924625244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172924625244:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H204SGRI",
+     "id": "58172924658012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172924658012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172924658012:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H204MGRI",
+     "id": "58172924690780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172924690780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172924690780:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H204LGRI",
+     "id": "58172924723548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172924723548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172924723548:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H204XLGRI",
+     "id": "58172924756316",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172924756316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172924756316:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H2042XLGRI",
+     "id": "58172924789084",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/58172924789084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/58172924789084:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-07-01at22.05.58_1.jpg?v=1782932876"
+  },
+  {
+   "handle": "compleu-h90",
+   "title": "Compleu H90",
+   "code": "H90",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/compleu-h90",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "bleumarin",
+     "label": "Bleumarin",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-19at14.42.18.jpg?v=1792479767"
+    },
+    {
+     "key": "gri-inchis",
+     "label": "Gri inchis",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-10-19_at_14.42.17.jpg?v=1792479786"
+    },
+    {
+     "key": "olive",
+     "label": "Olive",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-19at14.42.17_1.jpg?v=1792479801"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "bleumarin",
+     "sku": "H90XSBLEUMARIN",
+     "id": "59589091623260",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091623260:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091623260:1"
+    },
+    {
+     "size": "XS",
+     "color": "gri-inchis",
+     "sku": "H90XSGRIINCHIS",
+     "id": "59589091656028",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091656028:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091656028:1"
+    },
+    {
+     "size": "XS",
+     "color": "olive",
+     "sku": "H90XSOLIVE",
+     "id": "59589107450204",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589107450204:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589107450204:1"
+    },
+    {
+     "size": "S",
+     "color": "bleumarin",
+     "sku": "H90SBLEUMARIN",
+     "id": "59589091721564",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091721564:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091721564:1"
+    },
+    {
+     "size": "S",
+     "color": "gri-inchis",
+     "sku": "H90SGRIINCHIS",
+     "id": "59589091754332",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091754332:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091754332:1"
+    },
+    {
+     "size": "S",
+     "color": "olive",
+     "sku": "H90SOLIVE",
+     "id": "59589107482972",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589107482972:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589107482972:1"
+    },
+    {
+     "size": "M",
+     "color": "bleumarin",
+     "sku": "H90MBLEUMARIN",
+     "id": "59589091819868",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091819868:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091819868:1"
+    },
+    {
+     "size": "M",
+     "color": "gri-inchis",
+     "sku": "H90MGRIINCHIS",
+     "id": "59589091852636",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091852636:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091852636:1"
+    },
+    {
+     "size": "M",
+     "color": "olive",
+     "sku": "H90MOLIVE",
+     "id": "59589107515740",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589107515740:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589107515740:1"
+    },
+    {
+     "size": "L",
+     "color": "bleumarin",
+     "sku": "H90LBLEUMARIN",
+     "id": "59589091918172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091918172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091918172:1"
+    },
+    {
+     "size": "L",
+     "color": "gri-inchis",
+     "sku": "H90LGRIINCHIS",
+     "id": "59589091950940",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589091950940:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589091950940:1"
+    },
+    {
+     "size": "L",
+     "color": "olive",
+     "sku": "H90LOLIVE",
+     "id": "59589107548508",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589107548508:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589107548508:1"
+    },
+    {
+     "size": "XL",
+     "color": "bleumarin",
+     "sku": "H90XLBLEUMARIN",
+     "id": "59589092016476",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589092016476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589092016476:1"
+    },
+    {
+     "size": "XL",
+     "color": "gri-inchis",
+     "sku": "H90XLGRIINCHIS",
+     "id": "59589092049244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589092049244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589092049244:1"
+    },
+    {
+     "size": "XL",
+     "color": "olive",
+     "sku": "H90XLOLIVE",
+     "id": "59589107581276",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589107581276:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589107581276:1"
+    },
+    {
+     "size": "2XL",
+     "color": "bleumarin",
+     "sku": "H902XLBLEUMARIN",
+     "id": "59589092114780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589092114780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589092114780:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gri-inchis",
+     "sku": "H902XLGRIINCHIS",
+     "id": "59589092147548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589092147548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589092147548:1"
+    },
+    {
+     "size": "2XL",
+     "color": "olive",
+     "sku": "H902XLOLIVE",
+     "id": "59589107614044",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59589107614044:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59589107614044:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-19at14.42.18.jpg?v=1792479767"
+  },
+  {
+   "handle": "trening-h95",
+   "title": "Trening H95",
+   "code": "H95",
+   "categories": [],
+   "url": "https://www.h3collection.ro/products/trening-h95",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "negru",
+     "label": "Negru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_3.jpg?v=1793274313"
+    },
+    {
+     "key": "bleumarin",
+     "label": "Bleumarin",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_1.jpg?v=1793272570"
+    },
+    {
+     "key": "blue",
+     "label": "Blue",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.01_1.jpg?v=1793272570"
+    },
+    {
+     "key": "gri-inchis",
+     "label": "Gri inchis",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_2.jpg?v=1793272570"
+    },
+    {
+     "key": "gri-deschis",
+     "label": "Gri deschis",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-10-29_at_13.15.32.jpg?v=1793272656"
+    },
+    {
+     "key": "verde-inchis",
+     "label": "Verde inchis",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-11-13_at_12.20.05.jpg?v=1794565277"
+    },
+    {
+     "key": "albastru",
+     "label": "Albastru",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-10-29_at_13.01.01.jpg?v=1793272632"
+    },
+    {
+     "key": "gri-melanj",
+     "label": "Gri melanj",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-10-29_at_13.22.15.jpg?v=1793273026"
+    },
+    {
+     "key": "maro",
+     "label": "Maro",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02.jpg?v=1793272570"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "negru",
+     "sku": "H95XSNEGRU",
+     "id": "59683537322332",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537322332:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537322332:1"
+    },
+    {
+     "size": "XS",
+     "color": "bleumarin",
+     "sku": "H95XSBLEUMARIN",
+     "id": "59683537355100",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537355100:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537355100:1"
+    },
+    {
+     "size": "XS",
+     "color": "blue",
+     "sku": "H95XSBLUE",
+     "id": "59683537387868",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537387868:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537387868:1"
+    },
+    {
+     "size": "XS",
+     "color": "gri-inchis",
+     "sku": "H95XSGRIINCHIS",
+     "id": "59683537420636",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537420636:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537420636:1"
+    },
+    {
+     "size": "XS",
+     "color": "gri-deschis",
+     "sku": "H95XSGRIDESCHIS",
+     "id": "59683537453404",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537453404:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537453404:1"
+    },
+    {
+     "size": "XS",
+     "color": "verde-inchis",
+     "sku": "H95XSVERDEINCHIS",
+     "id": "59683537486172",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537486172:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537486172:1"
+    },
+    {
+     "size": "XS",
+     "color": "albastru",
+     "sku": "H95XSALBASTRU",
+     "id": "59683537518940",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537518940:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537518940:1"
+    },
+    {
+     "size": "XS",
+     "color": "gri-melanj",
+     "sku": "H95XSGRIMELANJ",
+     "id": "59683537551708",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537551708:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537551708:1"
+    },
+    {
+     "size": "XS",
+     "color": "maro",
+     "sku": "H95XSMARO",
+     "id": "59683537584476",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59683537584476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537584476:1"
+    },
+    {
+     "size": "S",
+     "color": "negru",
+     "sku": "H95SNEGRU",
+     "id": "59683537617244",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537617244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537617244:1"
+    },
+    {
+     "size": "S",
+     "color": "bleumarin",
+     "sku": "H95SBLEUMARIN",
+     "id": "59683537650012",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537650012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537650012:1"
+    },
+    {
+     "size": "S",
+     "color": "blue",
+     "sku": "H95SBLUE",
+     "id": "59683537682780",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537682780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537682780:1"
+    },
+    {
+     "size": "S",
+     "color": "gri-inchis",
+     "sku": "H95SGRIINCHIS",
+     "id": "59683537715548",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537715548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537715548:1"
+    },
+    {
+     "size": "S",
+     "color": "gri-deschis",
+     "sku": "H95SGRideschis",
+     "id": "59683537748316",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537748316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537748316:1"
+    },
+    {
+     "size": "S",
+     "color": "verde-inchis",
+     "sku": "H95SVERDEINCHIS",
+     "id": "59683537781084",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537781084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537781084:1"
+    },
+    {
+     "size": "S",
+     "color": "albastru",
+     "sku": "H95SALBASTRU",
+     "id": "59683537813852",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537813852:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537813852:1"
+    },
+    {
+     "size": "S",
+     "color": "gri-melanj",
+     "sku": "H95SGRIMELANJ",
+     "id": "59683537846620",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537846620:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537846620:1"
+    },
+    {
+     "size": "S",
+     "color": "maro",
+     "sku": "H95SMARO",
+     "id": "59683537879388",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537879388:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537879388:1"
+    },
+    {
+     "size": "M",
+     "color": "negru",
+     "sku": "H95MNEGRU",
+     "id": "59683537912156",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537912156:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537912156:1"
+    },
+    {
+     "size": "M",
+     "color": "bleumarin",
+     "sku": "H95MBLEUMARIN",
+     "id": "59683537944924",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537944924:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537944924:1"
+    },
+    {
+     "size": "M",
+     "color": "blue",
+     "sku": "H95MBLUE",
+     "id": "59683537977692",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683537977692:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683537977692:1"
+    },
+    {
+     "size": "M",
+     "color": "gri-inchis",
+     "sku": "H95MGRIINCHIS",
+     "id": "59683538010460",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538010460:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538010460:1"
+    },
+    {
+     "size": "M",
+     "color": "gri-deschis",
+     "sku": "H95MGRIDESCHIS",
+     "id": "59683538043228",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538043228:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538043228:1"
+    },
+    {
+     "size": "M",
+     "color": "verde-inchis",
+     "sku": "H95MVERDEINCHIS",
+     "id": "59683538075996",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538075996:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538075996:1"
+    },
+    {
+     "size": "M",
+     "color": "albastru",
+     "sku": "H95MALBASTRU",
+     "id": "59683538108764",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538108764:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538108764:1"
+    },
+    {
+     "size": "M",
+     "color": "gri-melanj",
+     "sku": "H95MGRIMELANJ",
+     "id": "59683538141532",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538141532:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538141532:1"
+    },
+    {
+     "size": "M",
+     "color": "maro",
+     "sku": "H95MMARO",
+     "id": "59683538174300",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538174300:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538174300:1"
+    },
+    {
+     "size": "L",
+     "color": "negru",
+     "sku": "H95LNEGRU",
+     "id": "59683538207068",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538207068:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538207068:1"
+    },
+    {
+     "size": "L",
+     "color": "bleumarin",
+     "sku": "H95LBLEUMARIN",
+     "id": "59683538239836",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538239836:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538239836:1"
+    },
+    {
+     "size": "L",
+     "color": "blue",
+     "sku": "H95LBLUE",
+     "id": "59683538272604",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538272604:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538272604:1"
+    },
+    {
+     "size": "L",
+     "color": "gri-inchis",
+     "sku": "H95LGRIINCHIS",
+     "id": "59683538305372",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538305372:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538305372:1"
+    },
+    {
+     "size": "L",
+     "color": "gri-deschis",
+     "sku": "H95LGRIDESCHIS",
+     "id": "59683538338140",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538338140:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538338140:1"
+    },
+    {
+     "size": "L",
+     "color": "verde-inchis",
+     "sku": "H95LVERDEINCHIS",
+     "id": "59683538370908",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538370908:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538370908:1"
+    },
+    {
+     "size": "L",
+     "color": "albastru",
+     "sku": "H95LALBASTRU",
+     "id": "59683538403676",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538403676:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538403676:1"
+    },
+    {
+     "size": "L",
+     "color": "gri-melanj",
+     "sku": "H95LGRIMELANJ",
+     "id": "59683538436444",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538436444:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538436444:1"
+    },
+    {
+     "size": "L",
+     "color": "maro",
+     "sku": "H95LMARO",
+     "id": "59683538469212",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538469212:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538469212:1"
+    },
+    {
+     "size": "XL",
+     "color": "negru",
+     "sku": "H95XLNEGRU",
+     "id": "59683538501980",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538501980:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538501980:1"
+    },
+    {
+     "size": "XL",
+     "color": "bleumarin",
+     "sku": "H95XLBLEUMARIN",
+     "id": "59683538534748",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538534748:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538534748:1"
+    },
+    {
+     "size": "XL",
+     "color": "blue",
+     "sku": "H95XLBLUE",
+     "id": "59683538567516",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538567516:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538567516:1"
+    },
+    {
+     "size": "XL",
+     "color": "gri-inchis",
+     "sku": "H95XLGRIINCHIS",
+     "id": "59683538600284",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538600284:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538600284:1"
+    },
+    {
+     "size": "XL",
+     "color": "gri-deschis",
+     "sku": "H95xLGRIDESCHIS",
+     "id": "59683538633052",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538633052:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538633052:1"
+    },
+    {
+     "size": "XL",
+     "color": "verde-inchis",
+     "sku": "H95XLVERDEINCHIS",
+     "id": "59683538665820",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538665820:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538665820:1"
+    },
+    {
+     "size": "XL",
+     "color": "albastru",
+     "sku": "H95XLALBASTRU",
+     "id": "59683538698588",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538698588:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538698588:1"
+    },
+    {
+     "size": "XL",
+     "color": "gri-melanj",
+     "sku": "H95XLGRIMELANJ",
+     "id": "59683538731356",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538731356:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538731356:1"
+    },
+    {
+     "size": "XL",
+     "color": "maro",
+     "sku": "H95XLMARO",
+     "id": "59683538764124",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59683538764124:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538764124:1"
+    },
+    {
+     "size": "2XL",
+     "color": "negru",
+     "sku": "H952XLNEGRU",
+     "id": "59683538796892",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538796892:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538796892:1"
+    },
+    {
+     "size": "2XL",
+     "color": "bleumarin",
+     "sku": "H952XLBLEUMARIN",
+     "id": "59683538829660",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538829660:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538829660:1"
+    },
+    {
+     "size": "2XL",
+     "color": "blue",
+     "sku": "H952XLBLUE",
+     "id": "59683538862428",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538862428:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538862428:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gri-inchis",
+     "sku": "H952XLGRIINCHIS",
+     "id": "59683538895196",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538895196:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538895196:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gri-deschis",
+     "sku": "H952XLGRIDESCHIS",
+     "id": "59683538927964",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538927964:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538927964:1"
+    },
+    {
+     "size": "2XL",
+     "color": "verde-inchis",
+     "sku": "H952XLVERDEINCHIS",
+     "id": "59683538960732",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538960732:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538960732:1"
+    },
+    {
+     "size": "2XL",
+     "color": "albastru",
+     "sku": "H952XLALBASTRU",
+     "id": "59683538993500",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683538993500:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683538993500:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gri-melanj",
+     "sku": "H952XLGRIMELANJ",
+     "id": "59683539026268",
+     "available": true,
+     "checkout": "https://www.h3collection.ro/cart/59683539026268:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683539026268:1"
+    },
+    {
+     "size": "2XL",
+     "color": "maro",
+     "sku": "H952XLMARO",
+     "id": "59683539059036",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59683539059036:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59683539059036:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_3.jpg?v=1793274313"
+  },
+  {
+   "handle": "jacheta-h91",
+   "title": "Jacheta H91",
+   "code": "H91",
+   "categories": [
+    "jachete"
+   ],
+   "url": "https://www.h3collection.ro/products/jacheta-h91",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "carouri-rosii",
+     "label": "Carouri rosii",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-11-03_at_15.12.28_1.jpg?v=1793723242"
+    },
+    {
+     "key": "carouri-galbene",
+     "label": "Carouri galbene",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-11-03at15.10.57_1.jpg?v=1793723216"
+    },
+    {
+     "key": "carouri-negre",
+     "label": "Carouri negre",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-11-03_at_15.08.29_1.jpg?v=1793713253"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "carouri-rosii",
+     "sku": "H91XSCAROURIROSII",
+     "id": "59745475527004",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475527004:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475527004:1"
+    },
+    {
+     "size": "XS",
+     "color": "carouri-galbene",
+     "sku": "H91XSCAROURIGALBENE",
+     "id": "59745475559772",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475559772:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475559772:1"
+    },
+    {
+     "size": "XS",
+     "color": "carouri-negre",
+     "sku": "H91XSCAROURINEGRE",
+     "id": "59745475592540",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475592540:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475592540:1"
+    },
+    {
+     "size": "S",
+     "color": "carouri-rosii",
+     "sku": "H91SCAROURIROSII",
+     "id": "59745475625308",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475625308:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475625308:1"
+    },
+    {
+     "size": "S",
+     "color": "carouri-galbene",
+     "sku": "H91SCAROURIGALBENE",
+     "id": "59745475658076",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475658076:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475658076:1"
+    },
+    {
+     "size": "S",
+     "color": "carouri-negre",
+     "sku": "H91SCAROURINEGRE",
+     "id": "59745475690844",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475690844:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475690844:1"
+    },
+    {
+     "size": "M",
+     "color": "carouri-rosii",
+     "sku": "H91MCAROURIROSII",
+     "id": "59745475723612",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475723612:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475723612:1"
+    },
+    {
+     "size": "M",
+     "color": "carouri-galbene",
+     "sku": "H91MCAROURIGALBENE",
+     "id": "59745475756380",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475756380:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475756380:1"
+    },
+    {
+     "size": "M",
+     "color": "carouri-negre",
+     "sku": "H91MCAROURINEGRE",
+     "id": "59745475789148",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475789148:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475789148:1"
+    },
+    {
+     "size": "L",
+     "color": "carouri-rosii",
+     "sku": "H91LCAROURIROSII",
+     "id": "59745475821916",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475821916:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475821916:1"
+    },
+    {
+     "size": "L",
+     "color": "carouri-galbene",
+     "sku": "H91LCAROURIGALBENE",
+     "id": "59745475854684",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475854684:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475854684:1"
+    },
+    {
+     "size": "L",
+     "color": "carouri-negre",
+     "sku": "H91LCAROURINEGRE",
+     "id": "59745475887452",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475887452:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475887452:1"
+    },
+    {
+     "size": "XL",
+     "color": "carouri-rosii",
+     "sku": "H91XLCAROURIROSII",
+     "id": "59745475920220",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475920220:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475920220:1"
+    },
+    {
+     "size": "XL",
+     "color": "carouri-galbene",
+     "sku": "H91XLCAROURIGALBENE",
+     "id": "59745475952988",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475952988:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475952988:1"
+    },
+    {
+     "size": "XL",
+     "color": "carouri-negre",
+     "sku": "H91XLCAROURINEGRE",
+     "id": "59745475985756",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745475985756:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745475985756:1"
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-rosii",
+     "sku": "H912XLCAROURIROSII",
+     "id": "59745476018524",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745476018524:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745476018524:1"
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-galbene",
+     "sku": "H912XLCAROURIGALBENE",
+     "id": "59745476051292",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745476051292:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745476051292:1"
+    },
+    {
+     "size": "2XL",
+     "color": "carouri-negre",
+     "sku": "H912XLCAROURINEGRE",
+     "id": "59745476084060",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59745476084060:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59745476084060:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-11-03at15.10.57_1.jpg?v=1793723216"
+  },
+  {
+   "handle": "jacheta-h92",
+   "title": "Jacheta H92",
+   "code": "H92",
+   "categories": [
+    "jachete"
+   ],
+   "url": "https://www.h3collection.ro/products/jacheta-h92",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "colors": [
+    {
+     "key": "maro",
+     "label": "Maro",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h92maro_1.jpg?v=1794489596"
+    },
+    {
+     "key": "gray",
+     "label": "Gray",
+     "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h92gri.jpg?v=1794489189"
+    }
+   ],
+   "variants": [
+    {
+     "size": "XS",
+     "color": "maro",
+     "sku": "H92XSMARO",
+     "id": "59865748144476",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748144476:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748144476:1"
+    },
+    {
+     "size": "XS",
+     "color": "gray",
+     "sku": "H92XSGRI",
+     "id": "59865748177244",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748177244:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748177244:1"
+    },
+    {
+     "size": "S",
+     "color": "maro",
+     "sku": "H92SMARO",
+     "id": "59865748210012",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748210012:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748210012:1"
+    },
+    {
+     "size": "S",
+     "color": "gray",
+     "sku": "H92SGRI",
+     "id": "59865748242780",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748242780:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748242780:1"
+    },
+    {
+     "size": "M",
+     "color": "maro",
+     "sku": "H92MMARO",
+     "id": "59865748275548",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748275548:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748275548:1"
+    },
+    {
+     "size": "M",
+     "color": "gray",
+     "sku": "H92MGRI",
+     "id": "59865748308316",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748308316:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748308316:1"
+    },
+    {
+     "size": "L",
+     "color": "maro",
+     "sku": "H92LARO",
+     "id": "59865748341084",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748341084:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748341084:1"
+    },
+    {
+     "size": "L",
+     "color": "gray",
+     "sku": "H92LGRI",
+     "id": "59865748373852",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748373852:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748373852:1"
+    },
+    {
+     "size": "XL",
+     "color": "maro",
+     "sku": "H92XLARO",
+     "id": "59865748406620",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748406620:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748406620:1"
+    },
+    {
+     "size": "XL",
+     "color": "gray",
+     "sku": "H92XLGRI",
+     "id": "59865748439388",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748439388:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748439388:1"
+    },
+    {
+     "size": "2XL",
+     "color": "maro",
+     "sku": "H922XLARO",
+     "id": "59865748472156",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748472156:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748472156:1"
+    },
+    {
+     "size": "2XL",
+     "color": "gray",
+     "sku": "H922XLGRI",
+     "id": "59865748504924",
+     "available": false,
+     "checkout": "https://www.h3collection.ro/cart/59865748504924:1?checkout",
+     "cart": "https://www.h3collection.ro/cart/59865748504924:1"
+    }
+   ],
+   "models": [],
+   "photo": null,
+   "video": null,
+   "poster": null,
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h92maro_1.jpg?v=1794489596"
+  }
+ ]
+}

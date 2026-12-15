@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ro" class="XdQqGG_variable _4r5Ioq_variable">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>H3 Collection · Noua colecție</title>
+<meta name="description" content="H3 Collection: piese în 3D, poze pe model și video, cu cumpărare directă.">
+<link rel="preload" href="/assets/logo.webp" as="image">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/app.js" defer></script>
+</head>
+<body>
+<div class="h3">
+  <header class="sh-head">
+    <nav class="sh-nav" aria-label="Meniu">
+      <a href="#colectie">Colecția 3D</a><a href="#pe-model">Pe model</a><a href="#video">Video</a>
+    </nav>
+    <div class="sh-logo">
+      <a href="/" class="h3-logo" aria-label="H3 Collection"><img src="/assets/logo.webp" alt="" width="289" height="160"></a>
+    </div>
+  </header>
+
+  <main class="sh-main">
+    <section class="dl-rail" id="colectie" aria-label="Noua colecție">
+      <div class="dl-rail-head"><h1>Noua colecție</h1></div>
+      <div class="dl-stage" id="stage" tabindex="0" role="listbox" aria-label="Glisează și atinge o piesă" data-cursor="drag">
+        <div class="dl-bar" aria-hidden="true"></div><span class="dl-floor" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <div class="pd-overlay" id="detaliu" role="dialog" aria-modal="true" aria-label="Produs" hidden>
+      <button type="button" class="pd-close" aria-label="Închide">✕</button>
+      <section class="pd" id="pd"></section>
+    </div>
+
+    <section class="lk sh-reveal" id="pe-model" aria-roledescription="carousel" aria-label="Pe model">
+      <div class="lk-head"><h2>Pe model</h2><p id="lk-note"></p></div>
+      <div class="lk-stage">
+        <div class="lk-fan-wrap">
+          <div class="lk-fan" id="lk-fan"></div>
+          <div class="lk-nav"><button type="button" aria-label="Anterior" id="lk-prev">‹</button><span aria-live="polite" id="lk-count"></span><button type="button" aria-label="Următor" id="lk-next">›</button></div>
+        </div>
+        <div class="lk-side"><div class="lk-wheel" style="--tall:2.925" id="lk-wheel"></div></div>
+      </div>
+      <div class="lk-index" id="lk-index" aria-label="Poză pe model, pe produs"></div>
+    </section>
+
+    <section class="sh-worn sh-reveal" id="video" aria-label="Video">
+      <div class="sh-section-head">
+        <div><h2>Video</h2><p>Vezi cum cad piesele în mișcare.</p></div>
+        <div class="sh-row-arrows"><button type="button" aria-label="Anterior" data-row="videos" data-dir="-1">‹</button><button type="button" aria-label="Următor" data-row="videos" data-dir="1">›</button></div>
+      </div>
+      <div class="sh-worn-row" id="videos"></div>
+    </section>
+
+    <section class="sh-promises sh-reveal" aria-label="Promisiuni">
+      <div><b>XS–2XL</b><span>Mărimi</span></div>
+      <div><b>2–12 zile</b><span>Livrare, zile lucrătoare</span></div>
+      <div><b>Shopify</b><span>Plată securizată</span></div>
+    </section>
+  </main>
+
+  <footer class="sh-foot">
+    <div class="sh-foot-logo"><a href="/" class="h3-logo" aria-label="H3 Collection"><img src="/assets/logo.webp" alt="" width="289" height="160"></a></div>
+    <nav aria-label="Meniu"><a href="#colectie">Colecția 3D</a><a href="#pe-model">Pe model</a><a href="#video">Video</a></nav>
+    <p>H3 Collection · plata se face în magazinul H3, prin Shopify</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* Header behaviour in the original design: category filter, search, cart panel, mobile menu, sound toggle. */
+import { $, $$, esc, fold, reduceMotion } from "./util.js";
+import { cart } from "./shop.js";
+
+export const CATEGORIES = [
+  { id: "jachete", label: "Jachete" },
+  { id: "camasi", label: "Cămăși" },
+  { id: "pantaloni", label: "Pantaloni" },
+];
+const labelOf = (id) => CATEGORIES.find((c) => c.id === id)?.label;
+const art = (p) => p.models[0]?.front || p.photo?.src || p.image || "";
+
+export function initChrome({ products, onCategory, openProduct, sound }) {
+  let cat = "all";
+  const in3d = (id) => products.filter((p) => p.models.length && (id === "all" || p.categories.includes(id)));
+
+  /* ---------- overlays (same markup/classes as the original) ---------- */
+  function mount(cls, html, { leaving = false, onClose } = {}) {
+    const el = document.createElement("div");
+    el.className = `sh-overlay ${cls}`;
+    el.setAttribute("role", "dialog");
+    el.setAttribute("aria-modal", "true");
+    el.innerHTML = html;
+    ($(".h3") || document.body).append(el); // inside .h3: the theme variables live there
+    document.documentElement.style.overflow = "hidden";
+    const close = () => {
+      if (el.dataset.closing) return;
+      el.dataset.closing = "1";
+      onClose?.();
+      const done = () => { el.remove(); if (!$(".sh-overlay")) document.documentElement.style.overflow = ""; };
+      if (leaving && !reduceMotion) { el.classList.add("sh-leaving"); setTimeout(done, 260); } else done();
+    };
+    el.addEventListener("pointerdown", (e) => { if (e.target === el) close(); });
+    el.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); close(); } });
+    return { el, close };
+  }
+
+  /* ---------- categories ---------- */
+  function markCategory() {
+    $$("[data-cat]").forEach((b) => (b.dataset.cat === cat ? b.setAttribute("aria-current", "true") : b.removeAttribute("aria-current")));
+  }
+  function setCategory(id, { scroll = true } = {}) {
+    cat = id;
+    markCategory();
+    onCategory(id);
+    if (scroll) $("#colectie").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  }
+  $$("[data-cat]").forEach((b) => b.addEventListener("click", () => {
+    // in the numbered index a second click on the active category goes back to everything
+    setCategory(b.closest(".dl-index") && b.dataset.cat === cat ? "all" : b.dataset.cat);
+  }));
+  markCategory();
+
+  /* ---------- cart badge ---------- */
+  const badge = $(".sh-count"), bagBtn = $(".sh-bag-btn");
+  let shown = cart.count;
+  const paintCount = () => {
+    const n = cart.count;
+    badge.textContent = n;
+    bagBtn.setAttribute("aria-label", `Coșul tău${n ? `, ${n}` : ""}`);
+    badge.classList.toggle("sh-count-on", n > 0);
+    if (n > shown) { badge.classList.remove("sh-count-on"); void badge.offsetWidth; badge.classList.add("sh-count-on"); } // pop
+    shown = n;
+  };
+  cart.subscribe(paintCount);
+  paintCount();
+
+  /* ---------- cart panel ---------- */
+  function openBag() {
+    if ($(".sh-bag")) return;
+    let undo = null, timer = 0, unsub = () => {};
+    const { el, close } = mount("sh-bag", `<aside class="sh-bag-panel"></aside>`, { leaving: true, onClose: () => { unsub(); clearTimeout(timer); } });
+    const panel = $(".sh-bag-panel", el);
+
+    const paint = () => {
+      const rows = cart.lines;
+      const lines = rows.map((l) => `<li>
+        <button type="button" class="sh-line-art" data-open="${esc(l.handle)}" aria-label="${esc(l.title)}">${l.img ? `<img src="${esc(l.img)}" alt="">` : ""}</button>
+        <div class="sh-line-text"><b>${esc(l.title)}</b><small>${esc(l.size)} · ${esc(l.color)}</small>
+          <div class="sh-qty" role="group" aria-label="Cantitate">
+            <button type="button" data-q="${esc(l.id)}" data-d="-1" aria-label="−1"${l.qty <= 1 ? " disabled" : ""}>−</button><output aria-live="polite">${l.qty}</output>
+            <button type="button" data-q="${esc(l.id)}" data-d="1" aria-label="+1"${l.qty >= 9 ? " disabled" : ""}>+</button></div></div>
+        <div class="sh-line-end"><button type="button" class="sh-link" data-rm="${esc(l.id)}">Scoate</button></div></li>`).join("");
+      const first = products.find((p) => p.models.length);
+      panel.innerHTML = `<header><h2>Coșul tău ${cart.count ? `<span>(${cart.count})</span>` : ""}</h2><button type="button" class="sh-x" aria-label="Închide">×</button></header>` +
+        (rows.length
+          ? `<ul class="sh-lines">${lines}</ul><footer class="sh-bag-foot">
+              <p class="sh-total"><span>Produse</span><b>${cart.count}</b></p>
+              <p class="sh-note">Prețul și transportul se văd la finalizare.</p>
+              <a class="sh-btn sh-btn-gold" href="${esc(cart.link(true))}" target="_blank" rel="noopener">Finalizează comanda</a>
+              <a class="sh-link" href="${esc(cart.link(false))}" target="_blank" rel="noopener">Vezi coșul în magazin</a>
+              <p class="sh-secure">◈ Plată securizată prin Shopify</p></footer>`
+          : `<div class="sh-bag-empty"><div class="sh-bag-hanger" aria-hidden="true">${first ? `<img src="${esc(first.models[0].side || first.models[0].front)}" alt="">` : ""}</div>
+              <h3>Coșul tău e gol</h3><p>Alege o piesă de pe raion și adaug-o aici.</p><button type="button" class="sh-btn" data-back>Înapoi la raion</button></div>`) +
+        (undo ? `<div class="sh-toast sh-toast-in" role="status">Scos din coș: ${esc(undo.title)}<button type="button" data-undo>Anulează</button></div>` : "");
+    };
+
+    panel.addEventListener("click", (e) => {
+      const t = e.target.closest("button");
+      if (!t) return;
+      if (t.classList.contains("sh-x") || t.hasAttribute("data-back")) return close();
+      if (t.dataset.q) cart.setQty(t.dataset.q, cart.lines.find((l) => l.id === t.dataset.q).qty + +t.dataset.d);
+      if (t.dataset.rm) {
+        const title = cart.lines.find((l) => l.id === t.dataset.rm).title;
+        const restore = cart.remove(t.dataset.rm);
+        undo = { title, restore };
+        clearTimeout(timer);
+        timer = setTimeout(() => { undo = null; paint(); }, 5000);
+        paint();
+      }
+      if (t.hasAttribute("data-undo")) { undo.restore(); undo = null; }
+      if (t.dataset.open) { close(); openProduct(t.dataset.open); }
+    });
+    unsub = cart.subscribe(paint);
+    paint();
+    $(".sh-x", panel).focus();
+  }
+
+  /* ---------- search ---------- */
+  const hay = (p) => fold([p.title, p.code, p.handle, p.sizes.join(" "), p.colors.map((c) => c.label).join(" "), p.categories.map(labelOf).join(" ")].join(" "));
+  const stem = (t) => (t.length >= 6 ? t.slice(0, -1) : t); // pantaloni ~ pantalon, jachete ~ jacheta
+  function openSearch() {
+    if ($(".sh-search")) return;
+    const chips = ["Pantaloni", "Compleu", "Jachetă", "Cămașă", "Negru"];
+    const { el, close } = mount("sh-search", `<div class="sh-search-box">
+      <div class="sh-search-field"><span aria-hidden="true">⌕</span>
+        <input value="" placeholder="Caută: jachetă, negru, L…" aria-label="Caută" role="combobox" aria-expanded="true" aria-controls="sh-hits" autocomplete="off" spellcheck="false">
+        <button type="button" aria-label="Închide">Esc</button></div>
+      <div class="sh-chips">${chips.map((c) => `<button type="button">${c}</button>`).join("")}</div>
+      <div class="sh-results"></div></div>`);
+    const input = $("input", el), box = $(".sh-results", el);
+    let hits = products, sel = 0;
+
+    const paint = () => {
+      const q = input.value.trim();
+      if (q && !hits.length) {
+        box.innerHTML = `<p class="sh-none">Nimic pentru «${esc(q)}». Încearcă: <button type="button" data-clear>Toată colecția</button></p>`;
+        return;
+      }
+      box.innerHTML = `<ul id="sh-hits" role="listbox" class="sh-hits">${hits.map((p, i) => `<li id="sh-hit-${i}" role="option" aria-selected="${i === sel}" data-i="${i}">
+        <span class="sh-hit-art">${art(p) ? `<img src="${esc(art(p))}" alt="" loading="lazy">` : ""}</span>
+        <span class="sh-hit-text"><b>${esc(p.title)}</b><small>${esc(p.categories.map(labelOf).join(" · ") || p.code)}</small></span>
+        <span class="sh-hit-price">${p.models.length ? "3D" : ""}</span></li>`).join("")}</ul>`;
+    };
+    const run = () => {
+      const toks = fold(input.value).split(/\s+/).filter(Boolean);
+      hits = toks.length ? products.filter((p) => toks.every((t) => hay(p).includes(stem(t)))) : products;
+      sel = 0; paint();
+    };
+    const choose = (i) => {
+      const p = hits[i];
+      if (!p) return;
+      close();
+      if (p.models.length) openProduct(p.handle); else window.open(p.url, "_blank", "noopener"); // no 3D files: the shop page
+    };
+    input.addEventListener("input", run);
+    el.addEventListener("click", (e) => {
+      const b = e.target.closest("button"), li = e.target.closest("li[data-i]");
+      if (li) return choose(+li.dataset.i);
+      if (b?.hasAttribute("data-clear")) { input.value = ""; run(); input.focus(); }
+      else if (b?.closest(".sh-chips")) { input.value = b.textContent; run(); input.focus(); }
+      else if (b?.closest(".sh-search-field")) close();
+    });
+    el.addEventListener("pointerover", (e) => { const li = e.target.closest("li[data-i]"); if (li && +li.dataset.i !== sel) { sel = +li.dataset.i; $$("li", box).forEach((x, i) => x.setAttribute("aria-selected", String(i === sel))); } });
+    el.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowDown" && e.key !== "ArrowUp" && e.key !== "Enter") return;
+      e.preventDefault();
+      if (e.key === "Enter") return choose(sel);
+      sel = Math.max(0, Math.min(hits.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1)));
+      $$("li", box).forEach((x, i) => x.setAttribute("aria-selected", String(i === sel)));
+      $$("li", box)[sel]?.scrollIntoView({ block: "nearest" });
+    });
+    paint();
+    input.focus();
+  }
+
+  /* ---------- mobile menu ---------- */
+  function openMenu() {
+    const { el, close } = mount("sh-menu", `<div class="sh-menu-top"><span>Meniu</span><button type="button" class="sh-x" aria-label="Închide">×</button></div>
+      <button type="button" class="sh-menu-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6"></circle><path d="m12.8 12.8 4.4 4.4"></path></svg>Caută: jachetă, negru, L…</button>
+      <ul>${[{ id: "all", label: "Toată colecția" }, ...CATEGORIES].map((c, i) => {
+        const first = in3d(c.id)[0];
+        return `<li style="--i:${i}"><button type="button" data-go="${c.id}"><span class="sh-menu-word">${c.label}</span><small>${in3d(c.id).length}</small>${first ? `<span class="sh-menu-art" aria-hidden="true"><img src="${esc(art(first))}" alt=""></span>` : ""}</button></li>`;
+      }).join("")}</ul>
+      <button type="button" class="sh-menu-bag">Coșul tău ${cart.count ? `(${cart.count})` : ""}</button>`);
+    $(".sh-x", el).focus();
+    el.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (!b) return;
+      if (b.classList.contains("sh-x")) close();
+      else if (b.dataset.go) { close(); setCategory(b.dataset.go); }
+      else if (b.classList.contains("sh-menu-search")) { close(); openSearch(); }
+      else if (b.classList.contains("sh-menu-bag")) { close(); openBag(); }
+    });
+  }
+
+  $(".sh-search-btn").addEventListener("click", openSearch);
+  $(".sh-bag-btn").addEventListener("click", openBag);
+  $(".sh-menu-btn").addEventListener("click", openMenu);
+
+  /* ---------- sound toggle ---------- */
+  const toggle = $(".dl-sound");
+  const paintSound = () => {
+    toggle.setAttribute("aria-pressed", String(sound.enabled));
+    toggle.setAttribute("aria-label", sound.enabled ? "Oprește sunetul" : "Pornește sunetul");
+  };
+  toggle.addEventListener("click", () => { sound.toggle(); paintSound(); });
+  paintSound();
+  for (const ev of ["pointerdown", "keydown"]) document.addEventListener(ev, () => sound.unlock(), { once: true });
+
+  return { openBag, setCategory, in3d };
+}
