@@ -1,0 +1,28 @@
+# H3 - new.h3collection.ro (Apache / cPanel)
+Options -Indexes
+DirectoryIndex index.html
+
+# always HTTPS (works once cPanel has issued the free SSL for the subdomain)
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+AddType image/webp .webp
+AddType video/mp4 .mp4
+AddType font/woff2 .woff2
+AddType text/javascript .js
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/json
+</IfModule>
+
+<IfModule mod_headers.c>
+  # pages, data and code are re-checked on every visit (cheap), so updates show up right away
+  <FilesMatch "\.(html|json|js|css)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # pictures and videos are kept for a day
+  <FilesMatch "\.(webp|jpg|png|mp4|woff2)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>

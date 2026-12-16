@@ -54,3 +54,10 @@ Until step 1 is run, "Cumpără acum" opens the product page; afterwards it open
 Put a folder named after the product code (e.g. `H112/`) in the media folder:
 `<color>_f|s|b.png` (front/side/back per colour), or `front|side|back.png`, or `top_*`/`botom_*` for sets,
 `model.png` (human model photo; a `ChatGPT Image…png` is used if there is no model.png), `v.mp4` (video).
+
+## Put it online (cPanel, subdomain new.h3collection.ro)
+1. `python tools/make_upload.py` (needs internet) -> creates `h3-upload.zip` with the finished site.
+2. cPanel -> Domains/Subdomains -> create `new` (document root `new.h3collection.ro`).
+3. cPanel -> File Manager -> open that folder -> Upload `h3-upload.zip` -> Extract. Delete the zip afterwards.
+4. cPanel -> SSL/TLS Status -> Run AutoSSL. Open https://new.h3collection.ro
+To update later: change the data/media, run the build, then repeat steps 1 and 3.
