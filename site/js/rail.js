@@ -24,6 +24,7 @@ export function createRail(stage, { onOpen, sound }) {
     el.setAttribute("role", "option");
     el.setAttribute("aria-label", p.title);
     el.style.setProperty("--hook", "0.05");
+    el.style.setProperty("--ap", String(p.apex ?? 0.07)); // empty space above this piece's hook: lifts it so the hook meets the pole
     el.innerHTML = `<img class="dl-art dl-hook" src="${esc(side)}" alt="" draggable="false">` +
       `<div class="dl-body"><img class="dl-art dl-card dl-cut dl-side-card" src="${esc(side)}" alt="" draggable="false">` +
       `<img class="dl-art dl-card dl-cut dl-front-card" src="${esc(front)}" alt="${esc(p.title)}" draggable="false" style="opacity:0"></div>` +

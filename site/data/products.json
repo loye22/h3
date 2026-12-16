@@ -203,21 +203,24 @@
      "color": "beige",
      "side": "media/H112/bej_side.webp",
      "front": "media/H112/bej_front.webp",
-     "back": "media/H112/bej_back.webp"
+     "back": "media/H112/bej_back.webp",
+     "apex": 0.07
     },
     {
      "label": "Black",
      "color": "black",
      "front": "media/H112/black_front.webp",
      "back": "media/H112/black_back.webp",
-     "side": "media/H112/black_side.webp"
+     "side": "media/H112/black_side.webp",
+     "apex": 0.07
     },
     {
      "label": "White",
      "color": "white",
      "side": "media/H112/white_side.webp",
      "back": "media/H112/white_back.webp",
-     "front": "media/H112/white_front.webp"
+     "front": "media/H112/white_front.webp",
+     "apex": 0.07
     }
    ],
    "photo": {
@@ -227,6 +230,7 @@
    },
    "video": "media/H112/v.mp4",
    "poster": "media/H112/poster.jpg",
+   "apex": 0.07,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
   },
   {
@@ -315,7 +319,8 @@
      "color": "black",
      "side": "media/H32/black_side.webp",
      "back": "media/H32/black_back.webp",
-     "front": "media/H32/black_front.webp"
+     "front": "media/H32/black_front.webp",
+     "apex": 0.048
     }
    ],
    "photo": {
@@ -325,6 +330,7 @@
    },
    "video": "media/H32/v.mp4",
    "poster": "media/H32/poster.jpg",
+   "apex": 0.05,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_48_20_AM.png?v=1791893330"
   },
   {
@@ -471,14 +477,16 @@
      "color": "black",
      "front": "media/H107/black_front.webp",
      "back": "media/H107/black_back.webp",
-     "side": "media/H107/black_side.webp"
+     "side": "media/H107/black_side.webp",
+     "apex": 0.065
     },
     {
      "label": "White",
      "color": "white",
      "side": "media/H107/white_side.webp",
      "back": "media/H107/white_back.webp",
-     "front": "media/H107/white_front.webp"
+     "front": "media/H107/white_front.webp",
+     "apex": 0.065
     }
    ],
    "photo": {
@@ -488,6 +496,7 @@
    },
    "video": null,
    "poster": null,
+   "apex": 0.056,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_2.jpg?v=1791893268"
   },
   {
@@ -575,12 +584,14 @@
      "color": null,
      "front": "media/H108/__front.webp",
      "side": "media/H108/__side.webp",
-     "back": "media/H108/__back.webp"
+     "back": "media/H108/__back.webp",
+     "apex": 0.016
     }
    ],
    "photo": null,
    "video": "media/H108/v.mp4",
    "poster": "media/H108/poster.jpg",
+   "apex": 0.058,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_4.jpg?v=1791893226"
   },
   {
@@ -668,12 +679,14 @@
      "color": null,
      "side": "media/H102/__side.webp",
      "back": "media/H102/__back.webp",
-     "front": "media/H102/__front.webp"
+     "front": "media/H102/__front.webp",
+     "apex": 0.066
     }
    ],
    "photo": null,
    "video": "media/H102/v.mp4",
    "poster": "media/H102/poster.jpg",
+   "apex": 0.065,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Tailored_Black_Trousers_on_Stone_Pavement.png?v=1791968147"
   },
   {
@@ -762,14 +775,16 @@
      "color": null,
      "side": "media/H93/botom_side.webp",
      "back": "media/H93/botom_back.webp",
-     "front": "media/H93/botom_front.webp"
+     "front": "media/H93/botom_front.webp",
+     "apex": 0.075
     },
     {
      "label": "Sus",
      "color": null,
      "side": "media/H93/top_side.webp",
      "back": "media/H93/top_back.webp",
-     "front": "media/H93/top_front.webp"
+     "front": "media/H93/top_front.webp",
+     "apex": 0.125
     }
    ],
    "photo": {
@@ -779,6 +794,7 @@
    },
    "video": "media/H93/v.mp4",
    "poster": "media/H93/poster.jpg",
+   "apex": 0.076,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000cc147243a6da23e4cca6e814.png?v=1791893155"
   },
   {
@@ -982,7 +998,8 @@
      "color": null,
      "side": "media/H34/__side.webp",
      "back": "media/H34/__back.webp",
-     "front": "media/H34/__front.webp"
+     "front": "media/H34/__front.webp",
+     "apex": 0.05
     }
    ],
    "photo": {
@@ -992,6 +1009,7 @@
    },
    "video": "media/H34/v.mp4",
    "poster": "media/H34/poster.jpg",
+   "apex": 0.05,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032"
   },
   {
@@ -1079,14 +1097,16 @@
      "color": null,
      "back": "media/H37/botom_back.webp",
      "front": "media/H37/botom_front.webp",
-     "side": "media/H37/botom_side.webp"
+     "side": "media/H37/botom_side.webp",
+     "apex": 0.084
     },
     {
      "label": "Sus",
      "color": null,
      "front": "media/H37/top_front.webp",
      "side": "media/H37/top_side.webp",
-     "back": "media/H37/top_back.webp"
+     "back": "media/H37/top_back.webp",
+     "apex": 0.115
     }
    ],
    "photo": {
@@ -1096,6 +1116,7 @@
    },
    "video": "media/H37/v.mp4",
    "poster": "media/H37/poster.jpg",
+   "apex": 0.083,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000152872439b33146d86064ee3.png?v=1791892950"
   },
   {
@@ -1361,7 +1382,8 @@
      "color": null,
      "back": "media/H38/__back.webp",
      "side": "media/H38/__side.webp",
-     "front": "media/H38/__front.webp"
+     "front": "media/H38/__front.webp",
+     "apex": 0.044
     }
    ],
    "photo": {
@@ -1371,6 +1393,7 @@
    },
    "video": "media/H38/v.mp4",
    "poster": "media/H38/poster.jpg",
+   "apex": 0.045,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932"
   },
   {
@@ -1517,7 +1540,8 @@
      "color": null,
      "back": "media/H55/__back.webp",
      "side": "media/H55/__side.webp",
-     "front": "media/H55/__front.webp"
+     "front": "media/H55/__front.webp",
+     "apex": 0.115
     }
    ],
    "photo": {
@@ -1527,6 +1551,7 @@
    },
    "video": "media/H55/v.mp4",
    "poster": "media/H55/poster.jpg",
+   "apex": 0.114,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852"
   },
   {
@@ -2084,7 +2109,8 @@
      "color": null,
      "front": "media/H95/__front.webp",
      "side": "media/H95/__side.webp",
-     "back": "media/H95/__back.webp"
+     "back": "media/H95/__back.webp",
+     "apex": 0.05
     }
    ],
    "photo": {
@@ -2094,6 +2120,7 @@
    },
    "video": null,
    "poster": null,
+   "apex": 0.05,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_3.jpg?v=1793274313"
   },
   {
@@ -2295,6 +2322,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000013a4720abeecdf74430c265c_1.png?v=1793700290"
   },
   {
@@ -2439,6 +2467,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.24_PM_1.jpg?v=1791893122"
   },
   {
@@ -2522,6 +2551,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_33_35_AM.png?v=1790667308"
   },
   {
@@ -2607,6 +2637,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Modern_Black_Ensemble_in_a_Sunlit_Courtyard.png?v=1793262317"
   },
   {
@@ -2690,6 +2721,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000339c720a94404c800fe409f4_1.png?v=1791892802"
   },
   {
@@ -2775,6 +2807,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000e09c724390e96d9e5eff402a.png?v=1791892676"
   },
   {
@@ -2976,6 +3009,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_37.png?v=1791892552"
   },
   {
@@ -3118,6 +3152,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000f7607246810398b675c66a3a.png?v=1791892537"
   },
   {
@@ -3496,6 +3531,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000037347246b591a31b487dd369.png?v=1791892400"
   },
   {
@@ -3581,6 +3617,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_16_2026_09_35_54_AM.png?v=1791892284"
   },
   {
@@ -3841,6 +3878,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d38c71f4aa1d97b3e1efeb4b_1.png?v=1791892183"
   },
   {
@@ -4160,6 +4198,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000022f0720ab8c392039decde91_1.png?v=1791892134"
   },
   {
@@ -4420,6 +4459,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_41.png?v=1791891943"
   },
   {
@@ -4680,6 +4720,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_24_59_AM.png?v=1791891930"
   },
   {
@@ -5176,6 +5217,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000091f472438d5e275aa3d03d79.png?v=1791891915"
   },
   {
@@ -5436,6 +5478,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d6dc720aa90e3bbc392903b8_1.png?v=1791891814"
   },
   {
@@ -5578,6 +5621,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM_1.jpg?v=1791891773"
   },
   {
@@ -5722,6 +5766,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-07-01at22.05.58_1.jpg?v=1782932876"
   },
   {
@@ -5923,6 +5968,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-19at14.42.18.jpg?v=1792479767"
   },
   {
@@ -6126,6 +6172,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-11-03at15.10.57_1.jpg?v=1793723216"
   },
   {
@@ -6270,6 +6317,7 @@
    "photo": null,
    "video": null,
    "poster": null,
+   "apex": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h92maro_1.jpg?v=1794489596"
   }
  ]

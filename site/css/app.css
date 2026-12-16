@@ -115,3 +115,12 @@ span.lk-all[aria-disabled=true]{background:none;color:var(--dl-muted);border:1px
 .rs-meta>span{color:var(--dl-muted);font-size:12.5px}
 .rs-card.is-hit .rs-img{box-shadow:0 0 0 2px var(--dl-price)}
 @media (max-width:760px){.rs-card{flex-basis:56vw}.rs-head{align-items:start}}
+
+/* closet feel: every hanger hook starts at the pole, whatever empty space its picture has above the hook */
+.dl-stage .dl-item{margin-top:calc(var(--w) * (0.02 - 1.5 * var(--ap, .07)))}
+
+/* Pe model: wide pieces (H55 jacket, H37 top) were cut flat at the sides; the picture is 130% wide, so let the frame show all of it */
+.lk-art{clip-path:inset(-100vh -16% 0 -16%)}
+
+/* Pe model: lift each piece so its hook touches the gold line (the picture is 130% of the column, so its height is 195% of the column width) */
+.lk-art img{margin-top:calc(var(--ap, .07) * -195% + 3px)}

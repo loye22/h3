@@ -253,7 +253,7 @@ import { sound } from "./sound.js";
         <div class="lk-title"><p class="lk-eyebrow">În această ținută</p><h3>${esc(p.title)}</h3></div>
         <ul class="lk-items">${pieces.map((m, k) =>
           `<li class="lk-picked" style="--k:${k};grid-column:${cols[k]}"><button type="button" class="lk-art" aria-label="Vezi în 3D: ${esc(p.title)}">` +
-          `<img class="dl-art" src="${esc(m.front || m.side)}" alt="" draggable="false" decoding="async"></button></li>`).join("")}</ul>
+          `<img class="dl-art" src="${esc(m.front || m.side)}" style="--ap:${m.apex ?? 0.07}" alt="" draggable="false" decoding="async"></button></li>`).join("")}</ul>
         <div class="lk-buy">
           ${p.colors.length > 1 ? `<div class="lk-group"><span>Culoare</span><div class="lk-sizes" data-role="color" role="radiogroup"></div></div>` : ""}
           <div class="lk-group"><span>Mărime</span><div class="lk-sizes lk-sizes-big" data-role="size" role="radiogroup"></div></div>
@@ -266,7 +266,7 @@ import { sound } from "./sound.js";
         if (cb) radios(cb, p.colors, s.color, (k) => {
           s.color = k; s.size = null;
           const m = p.models.find((x) => x.color === k);
-          if (m) { const img = $(".lk-art img", sheet); img.src = m.front || m.side; }
+          if (m) { const img = $(".lk-art img", sheet); img.src = m.front || m.side; img.style.setProperty("--ap", m.apex ?? 0.07); }
           refresh();
         });
         radios($('[data-role="size"]', sheet), p.sizes.map((z) => ({ key: z, label: z, off: variantFor(p, z, s.color)?.available === false })), s.size, (k) => { s.size = k; refresh(); });

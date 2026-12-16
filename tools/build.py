@@ -37,6 +37,26 @@ def webp(src, dst):
         im.save(dst, "WEBP", quality=85, method=6)
 
 
+def apex_of(src):
+    """Empty space above the hanger hook in one picture, as a fraction of its height."""
+    if not src or not (SITE / src).exists():
+        return None
+    with Image.open(SITE / src) as im:
+        box = im.convert("RGBA").getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+    return round(box[1] / im.height, 3) if box else None
+
+
+def hook_apex(models):
+    """Where the hanger hook starts, as a fraction of the picture height (empty space above it).
+    Product level (side picture) is used by the hanging rail; every model also gets its own `apex`
+    (front picture, the one shown under 'Pe model') so each hook can touch the pole / gold line."""
+    if not models:
+        return None
+    for m in models:
+        m["apex"] = apex_of(m.get("front") or m.get("side"))
+    return apex_of(models[0].get("side") or models[0].get("front"))
+
+
 def scan_media(folder, code, colors, old=None):
     """Return (models, photo, video, poster) as site-relative paths.
     Anything missing from the folder (e.g. no v.mp4 in an update) is kept from `old`, the product's previous entry."""
@@ -195,7 +215,7 @@ def main():
             "url": f"https://www.h3collection.ro/products/{handle}",
             "sizes": sizes, "colors": [{"key": c, "label": label(c), "image": cimg.get(c)} for c in colors],
             "variants": variants, "models": models, "photo": photo, "video": video,
-            "poster": poster, "image": next((r["Image Src"] for r in rs if r["Image Src"]), None),
+            "poster": poster, "apex": hook_apex(models), "image": next((r["Image Src"] for r in rs if r["Image Src"]), None),
         })
 
     products.sort(key=lambda p: not p["models"])  # 3D products first, CSV order kept inside groups
