@@ -21,7 +21,9 @@ except Exception as e:
 links = ROOT / "data" / "checkout_links.csv"
 if links.exists() and len(links.read_text(encoding="utf-8-sig").splitlines()) < 2:
     links.unlink()  # an empty result (offline) must not be kept
-    print("     !! no variants were fetched - check your internet connection and run this again before uploading.")
+    print("     !! no variants were fetched. Check your internet and run this again before uploading.")
+    print("        Still blocked (429)? Open https://www.h3collection.ro/products.json?limit=250 in your browser,")
+    print("        save the page as data/shopify_products.json, then run this command again.")
 
 print("2/2  Zipping the site ...")
 files = sorted(p for p in SITE.rglob("*") if p.is_file() and "__pycache__" not in p.parts)

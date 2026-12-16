@@ -61,3 +61,6 @@ Put a folder named after the product code (e.g. `H112/`) in the media folder:
 3. cPanel -> File Manager -> open that folder -> Upload `h3-upload.zip` -> Extract. Delete the zip afterwards.
 4. cPanel -> SSL/TLS Status -> Run AutoSSL. Open https://new.h3collection.ro
 To update later: change the data/media, run the build, then repeat steps 1 and 3.
+
+**Shopify says 429 (too many requests)?** `enrich_checkout.py` now asks for all products in ONE request and waits/retries when Shopify says slow down.
+If it still fails: open https://www.h3collection.ro/products.json?limit=250 in the browser, save it as `data/shopify_products.json`, and run `python tools/make_upload.py` again (no internet needed; delete that file later to get fresh stock).
