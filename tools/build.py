@@ -54,89 +54,162 @@ def hook_apex(models):
         return None
     for m in models:
         m["apex"] = apex_of(m.get("front") or m.get("side"))
+        m["apexSide"] = apex_of(m.get("side") or m.get("front"))  # the rail hangs the side view
     return apex_of(models[0].get("side") or models[0].get("front"))
 
 
+# file-name words -> colour key in the CSV (first one that exists for the product wins)
+COLOR_WORDS = {
+    "bej": ["beige"], "black": ["black", "negru"], "gri": ["gray", "gri"],
+    "blumarian": ["navy", "bleumarin"], "blumarain": ["navy", "bleumarin"], "bluemarin": ["bleumarin", "navy"],
+    "carourinigri": ["carourinegre"],
+}
+VIEW_WORDS = {"f": "front", "front": "front", "s": "side", "side": "side", "b": "back", "back": "back"}
+SMALL_WEBP = 300 * 1024  # a .webp up to this size is already optimised and is copied as it is
+
+
+def resolve_color(token, colors):
+    """File-name word (e.g. 'GRIDESCHIS', 'bej', 'CAROURI NEGRE') -> the product's colour key (e.g. 'gri-deschis'), or None."""
+    by_norm = {norm(c): c for c in colors}
+    n = norm(token)
+    for cand in [n] + COLOR_WORDS.get(n, []):
+        if cand in by_norm:
+            return by_norm[cand]
+    return None
+
+
+def classify(path, code):
+    """What is this file?  ('view', key, view) | ('photo', key) | None.   key '_' = not colour specific.
+    3D views : <key>_f|s|b.png, <key>_front|side|back.png|webp, <code>_<key>_f.webp, model_<key>_b.webp, gri_black.png (typo for back)
+    Photos   : model.png|webp, model_<colour>.png|webp"""
+    if path.suffix.lower() not in (".png", ".webp"):
+        return None
+    stem = path.stem.lower().strip()
+    model = stem.startswith("model_")
+    rest = stem[6:] if model else stem
+    if rest.startswith(code.lower() + "_") and "_" in rest[len(code) + 1:]:
+        rest = rest[len(code) + 1:]
+    m = re.fullmatch(r"(.+)_(f|s|b|front|side|back|black)", rest)
+    if m and not (model and m[2] == "black"):
+        view = VIEW_WORDS.get(m[2], "back")  # 'black' = typo for 'back' (gri_black.png)
+        key = "_" if norm(m[1]) == code.lower() else m[1].strip()
+        return ("view", key, view)
+    if stem in ("model", "modoel"):
+        return ("photo", "_")
+    if model:
+        return ("photo", rest.strip())
+    return None
+
+
+def make_photo(src, dst):
+    """Model photo -> site/media. Small .webp copied as it is; the rest cropped to the person and resized."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if src.suffix.lower() == ".webp" and src.stat().st_size <= SMALL_WEBP:
+        shutil.copy(src, dst)
+        with Image.open(dst) as im:
+            return {"src": dst.relative_to(SITE).as_posix(), "w": im.width, "h": im.height}
+    with Image.open(src) as im:
+        im = im.convert("RGBA")
+        box = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
+        im = im.crop(box) if box else im
+        im.thumbnail((900, 1300))
+        im.save(dst, "WEBP", quality=85, method=6)
+        return {"src": dst.relative_to(SITE).as_posix(), "w": im.width, "h": im.height}
+
+
 def scan_media(folder, code, colors, old=None):
-    """Return (models, photo, video, poster) as site-relative paths.
+    """Return (models, photo, photos, video, poster) as site-relative paths.
+    `colors` = the product's colour keys from the CSV, in order. A set of 3D views and a model photo can exist per colour.
     Anything missing from the folder (e.g. no v.mp4 in an update) is kept from `old`, the product's previous entry."""
     old = old or {}
     files = {p.name.lower(): p for p in folder.iterdir() if p.is_file()}
     out = SITE / "media" / code
-    groups, ready = {}, {}
-    for name, p in files.items():
-        # <key>_f|s|b.png  (key = colour, piece, or the product code itself, e.g. h38_f.png -> one generic set)
-        m = re.fullmatch(r"([a-z0-9]+)_([fsb])\.png", name)
-        if m:
-            key = "_" if m[1] == code.lower() else m[1]
-            groups.setdefault(key, {})[VIEW[m[2]]] = p
-        # <key>_front|side|back.webp  = already optimised, copied as it is
-        m = re.fullmatch(r"([a-z]+)_(front|side|back)\.webp", name)
-        if m:
-            ready.setdefault(m[1], {})[m[2]] = p
-    generic = {v: files[f"{v}.png"] for v in VIEW.values() if f"{v}.png" in files}
-    if generic:
-        groups["_"] = generic
+    sets, photos_src = {}, {}
+    for p in sorted(folder.iterdir()):
+        if not p.is_file():
+            continue
+        c = classify(p, code)
+        if not c:
+            continue
+        if c[0] == "view":
+            _, key, view = c
+            color = resolve_color(key, colors) if key != "_" else None
+            k = "_" if key == "_" else (color or norm(key))
+            cur = sets.setdefault(k, {"color": color, "views": {}})["views"]
+            if view not in cur or (cur[view].suffix.lower() == ".webp" and p.suffix.lower() == ".png"):
+                cur[view] = p  # a PNG wins over a .webp of the same view
+        else:
+            color = resolve_color(c[1], colors) if c[1] != "_" else None
+            if c[1] != "_" and not color:
+                print(f"  ! {code}: cannot match the colour of '{p.name}' to {colors}")
+                continue
+            photos_src["_" if c[1] == "_" else color] = p
 
+    def order(item):
+        k, v = item
+        return (colors.index(v["color"]) if v["color"] in colors else 1000, k)
+
+    kept = set()
     models = []
-    for key, views in sorted(ready.items()):
-        if key in groups:
-            continue  # a PNG set for the same key wins
-        color = COLOR_ALIAS.get(key, key)
-        is_color = norm(color) in colors
-        entry = {"label": None if key == "_" else (label(color) if is_color else PIECE_LABEL.get(key, label(key))),
-                 "color": norm(color) if is_color else None}
-        for view, src in views.items():
-            dst = out / f"{key}_{view}.webp"
+    for k, v in sorted(sets.items(), key=order):
+        color = v["color"]
+        entry = {"label": None if k == "_" else (label(color) if color else PIECE_LABEL.get(k, label(k))), "color": color}
+        for view, src in sorted(v["views"].items()):
+            dst = out / f"{k}_{view}.webp"
             dst.parent.mkdir(parents=True, exist_ok=True)
-            if src.resolve() != dst.resolve():
-                shutil.copy(src, dst)
+            if src.suffix.lower() == ".webp" and src.stat().st_size <= SMALL_WEBP:
+                if src.resolve() != dst.resolve():
+                    shutil.copy(src, dst)
+            else:
+                webp(src, dst)
             entry[view] = dst.relative_to(SITE).as_posix()
-        models.append(entry)
-    for key, views in sorted(groups.items()):
-        color = COLOR_ALIAS.get(key, key)
-        is_color = norm(color) in colors
-        entry = {"label": None if key == "_" else (label(color) if is_color else PIECE_LABEL.get(key, label(key))),
-                 "color": norm(color) if is_color else None}
-        for view, src in views.items():
-            dst = out / f"{key}_{view}.webp"
-            webp(src, dst)
-            entry[view] = dst.relative_to(SITE).as_posix()
+            kept.add(dst.name)
         models.append(entry)
 
-    photo = next((files[n] for n in PHOTO_NAMES if n in files), None) \
-        or next((p for n, p in files.items() if n.startswith("chatgpt") and n.endswith(".png")), None)
-    photo_info = None
-    if photo and photo.suffix.lower() == ".webp":  # already optimised: copied as it is
-        out.mkdir(parents=True, exist_ok=True)
-        if photo.resolve() != (out / "model.webp").resolve():
-            shutil.copy(photo, out / "model.webp")
-        with Image.open(out / "model.webp") as im:
-            photo_info = {"src": (out / "model.webp").relative_to(SITE).as_posix(), "w": im.width, "h": im.height}
-    elif photo:  # crop to the person (transparent margins removed) so the carousel can size it exactly
-        with Image.open(photo) as im:
-            im = im.convert("RGBA")
-            box = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
-            im = im.crop(box) if box else im
-            im.thumbnail((900, 1300))
-            (out).mkdir(parents=True, exist_ok=True)
-            im.save(out / "model.webp", "WEBP", quality=85, method=6)
-            photo_info = {"src": (out / "model.webp").relative_to(SITE).as_posix(), "w": im.width, "h": im.height}
+    photos = []
+    for k, src in photos_src.items():
+        dst = out / ("model.webp" if k == "_" else f"model_{k}.webp")
+        info = make_photo(src, dst)
+        photos.append({"color": None if k == "_" else k, **info})
+        kept.add(dst.name)
+    photos.sort(key=lambda x: colors.index(x["color"]) if x["color"] in colors else -1)
+    default = next((x for x in photos if x["color"] == (colors[0] if colors else None)), None) or (photos[0] if photos else None)
+    photo_info = {k: default[k] for k in ("src", "w", "h")} if default else None
+    if photo_info is None:  # legacy: a 'ChatGPT Image ...png' file used as the model photo
+        legacy = next((p for n, p in files.items() if n.startswith("chatgpt") and n.endswith(".png")), None)
+        if legacy:
+            photo_info = make_photo(legacy, out / "model.webp"); kept.add("model.webp")
+
     video, poster = files.get("v.mp4"), None
     if video:
         out.mkdir(parents=True, exist_ok=True)
         shutil.copy(video, out / "v.mp4")
         poster = out / "poster.jpg"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", str(video),
-                        "-frames:v", "1", "-vf", "scale=360:-2", str(poster)], check=True)
+        if "poster.jpg" in files:
+            if files["poster.jpg"].resolve() != poster.resolve():
+                shutil.copy(files["poster.jpg"], poster)
+        else:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", str(video),
+                            "-frames:v", "1", "-vf", "scale=360:-2", str(poster)], check=True)
+        kept |= {"v.mp4", "poster.jpg"}
+    elif old.get("video"):
+        kept |= {Path(old["video"]).name, Path(old.get("poster") or "poster.jpg").name}
+
+    if models or photo_info:  # remove pictures of the old version that are no longer used
+        for f in out.glob("*"):
+            if f.is_file() and f.name not in kept and f.suffix.lower() in (".webp", ".jpg", ".png"):
+                if not models and f.name.endswith(("_front.webp", "_side.webp", "_back.webp")):
+                    continue
+                f.unlink()
+
     rel = lambda p: p.relative_to(SITE).as_posix()
     if not models:
         models = old.get("models") or []
     if not photo_info:
-        photo_info = old.get("photo")
+        photo_info, photos = old.get("photo"), old.get("photos")
     if not video:
-        return models, photo_info, old.get("video"), old.get("poster")
-    return models, photo_info, rel(out / "v.mp4"), rel(poster)
+        return models, photo_info, photos, old.get("video"), old.get("poster")
+    return models, photo_info, photos, rel(out / "v.mp4"), rel(poster)
 
 
 def load_categories():
@@ -204,10 +277,10 @@ def main():
 
         # products with no folder in --media keep their current media, so an update only needs the changed folders
         prev = old.get(handle, {})
-        models, photo, video, poster = prev.get("models", []), prev.get("photo"), prev.get("video"), prev.get("poster")
+        models, photo, photos, video, poster = prev.get("models", []), prev.get("photo"), prev.get("photos"), prev.get("video"), prev.get("poster")
         folder = folders.get(code.lower())
         if folder:
-            models, photo, video, poster = scan_media(folder, code, {norm(c) for c in colors}, prev)
+            models, photo, photos, video, poster = scan_media(folder, code, colors, prev)
 
         products.append({
             "handle": handle, "title": title, "code": code,
@@ -215,6 +288,7 @@ def main():
             "url": f"https://www.h3collection.ro/products/{handle}",
             "sizes": sizes, "colors": [{"key": c, "label": label(c), "image": cimg.get(c)} for c in colors],
             "variants": variants, "models": models, "photo": photo, "video": video,
+            **({"photos": photos} if photos and any(x.get("color") for x in photos) else {}),  # one model photo per colour
             "poster": poster, "apex": hook_apex(models), "image": next((r["Image Src"] for r in rs if r["Image Src"]), None),
         })
 

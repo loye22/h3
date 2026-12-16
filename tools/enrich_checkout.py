@@ -23,7 +23,7 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
-def get_json(url, tries=6):
+def get_json(url, tries=3):
     """GET + parse JSON. On 429 (too many requests) wait as long as Shopify asks (Retry-After), or 10/20/40 s ..."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
     for attempt in range(1, tries + 1):
@@ -34,7 +34,7 @@ def get_json(url, tries=6):
             if e.code == 404:
                 return None
             wait = int(e.headers.get("Retry-After") or 0) if e.code == 429 else 0
-            wait = wait or min(60, 5 * 2 ** attempt)
+            wait = min(90, wait or 5 * 2 ** attempt)
             print(f"  HTTP {e.code} for {url.split('/', 3)[-1]} - waiting {wait}s (try {attempt}/{tries})", file=sys.stderr)
         except Exception as e:
             wait = 3 * attempt
@@ -90,13 +90,16 @@ def main():
     catalog = load_catalog()
     out_path = ROOT / "data" / "checkout_links.csv"
     tmp_path = out_path.with_suffix(".tmp")
-    written = missed = 0
+    written = missed = fails = 0
     with tmp_path.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(COLUMNS)
         for n, (handle, rs) in enumerate(grouped.items(), 1):
             print(f"[{n}/{len(grouped)}] {handle}", file=sys.stderr)
-            product = catalog.get(handle) or fetch(handle)
+            product = catalog.get(handle)
+            if not product and fails < 2:  # Shopify keeps refusing: stop asking instead of waiting for every product
+                product = fetch(handle)
+                fails += 0 if product else 1
             if not product:
                 continue
             by_sku, by_opts = index_variants(product)
@@ -114,6 +117,8 @@ def main():
         os.replace(tmp_path, out_path)  # never leave a half-written / empty file behind
     else:
         tmp_path.unlink(missing_ok=True)
+    if fails >= 2:
+        print("Shopify is refusing requests (429 = too many requests). Wait 15-30 minutes, or use the browser method in the README.", file=sys.stderr)
     print(f"Wrote {written} rows to {out_path} ({missed} variants unmatched)", file=sys.stderr)
 
 

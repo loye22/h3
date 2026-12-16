@@ -21,7 +21,14 @@ except Exception as e:
 links = ROOT / "data" / "checkout_links.csv"
 if links.exists() and len(links.read_text(encoding="utf-8-sig").splitlines()) < 2:
     links.unlink()  # an empty result (offline) must not be kept
-    print("     !! no variants were fetched. Check your internet and run this again before uploading.")
+if not links.exists():
+    print("     Shopify did not answer. Copying the ids from the site that is already online instead ...")
+    try:
+        subprocess.run([sys.executable, str(ROOT / "tools" / "links_from_live.py")], check=True, timeout=120)
+        subprocess.run([sys.executable, str(ROOT / "tools" / "apply_links.py")], check=True, timeout=60)
+    except Exception as e:
+        print(f"     !! could not copy them either ({e}).")
+        print("        Do not upload this zip over a working site: the cart ids would be lost.")
     print("        Still blocked (429)? Open https://www.h3collection.ro/products.json?limit=250 in your browser,")
     print("        save the page as data/shopify_products.json, then run this command again.")
 

@@ -109,7 +109,7 @@ export function createRail(stage, { onOpen, sound }) {
     if (!cancelled && moved < 6) {
       const k = e.pointerType === "mouse" && hover >= 0 ? hover : hoverAt(e.clientX);
       setHover(-1);
-      onOpen(items[k].p.handle);
+      onOpen(items[k].p.handle, items[k].p.railColor);
       return;
     }
     vel = Math.max(-0.5, Math.min(0.5, vel));

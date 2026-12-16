@@ -31,6 +31,8 @@ import { sound } from "./sound.js";
     .catch(() => { $("#stage").insertAdjacentHTML("beforeend", "<p style='padding:40px'>Nu am putut încărca produsele.</p>"); });
 
   /* ---- buy area: "Stoc epuizat" unless the variant is available; each variant has its own cart/checkout link ---- */
+  /** the model photo that belongs to a colour (falls back to the product's main photo) */
+  const photoFor = (p, color) => p.photos?.find((x) => x.color === color) || p.photo;
   const shopImage = (p, color) => p.colors.find((c) => c.key === color)?.image || p.image;
   const imageFor = (p, color) => (p.models.find((m) => m.color === color) || p.models[0])?.front || cdn(shopImage(p, color), 240);
   function paintActions(el, p, st, kind) {
@@ -59,9 +61,18 @@ import { sound } from "./sound.js";
     $(".pd-close").addEventListener("click", closeProduct);
     addEventListener("keydown", (e) => { if (e.key === "Escape" && !$(".sh-overlay")) closeProduct(); });
   }
+  /** pieces that hang on the rail once per colour (code -> colours, in this order); every other piece hangs once */
+  const RAIL_COLORS = { H55: ["carouri-maro", "carouri-negre"], H38: ["white", "beige"] };
+  const railEntries = (list) => list.flatMap((p) => {
+    const colors = RAIL_COLORS[p.code];
+    if (!colors) return [p];
+    const picks = colors.map((c) => p.models.find((m) => m.color === c)).filter(Boolean);
+    if (picks.length < 2) return [p];
+    return picks.map((m) => ({ ...p, models: [m], apex: m.apexSide ?? p.apex, railColor: m.color, title: `${p.title}, ${m.label}` }));
+  });
   function showCategory(id) {
     closeProduct();
-    rail.setList(chrome.in3d(id), `<p>Nu avem încă piese 3D în această categorie.</p><button type="button" data-cat-all>Toată colecția</button>`);
+    rail.setList(railEntries(chrome.in3d(id)), `<p>Nu avem încă piese 3D în această categorie.</p><button type="button" data-cat-all>Toată colecția</button>`);
   }
 
   const radios = (box, list, current, onPick) => {
@@ -70,27 +81,32 @@ import { sound } from "./sound.js";
   };
   const overlay = () => $("#detaliu");
   function closeProduct() { overlay().hidden = true; document.body.style.overflow = ""; document.body.classList.remove("pd-open"); }
-  function goToProduct(handle) {
+  function goToProduct(handle, color) {
     const p = products.find((x) => x.handle === handle);
     if (!p) return;
-    renderDetail(p);
+    renderDetail(p, color);
     overlay().hidden = false; overlay().scrollTop = 0;
     document.body.style.overflow = "hidden";
     document.body.classList.add("pd-open");
   }
 
   /* ---- product detail: 360° viewer + variant picker + checkout ---- */
-  function renderDetail(p) {
+  function renderDetail(p, startColor) {
     const host = $("#pd");
     const colorModels = p.models.some((m) => m.color);
     const stacked = p.models.length > 1 && !colorModels; // top + bottom sets are shown one above the other
     const pieceChips = false;
     const flat = !p.models.length; // no 3D files: the Shopify picture of the chosen colour is shown instead
     const st = { model: 0, color: p.models[0]?.color || p.colors[0]?.key, size: null };
+    if (startColor && p.colors.some((c) => c.key === startColor)) { // opened from a colour's hanger: start on that colour
+      st.color = startColor;
+      const mi = p.models.findIndex((m) => m.color === startColor);
+      if (mi >= 0) st.model = mi;
+    }
 
     host.innerHTML = `
       <div class="pd-media">
-        ${p.photo ? `<div class="pd-thumbs" role="tablist"><button type="button" class="pd-thumb" id="th-3d" role="tab" aria-selected="true"><img src="${esc(p.models[0]?.front || p.models[0]?.side)}" alt=""><span>360°</span></button><button type="button" class="pd-thumb" id="th-photo" role="tab" aria-selected="false"><img src="${esc(p.photo.src)}" alt=""><span>Pe model</span></button></div>` : ""}
+        ${p.photo ? `<div class="pd-thumbs" role="tablist"><button type="button" class="pd-thumb" id="th-3d" role="tab" aria-selected="true"><img src="${esc(p.models[0]?.front || p.models[0]?.side)}" alt=""><span>360°</span></button><button type="button" class="pd-thumb" id="th-photo" role="tab" aria-selected="false"><img id="th-photo-img" src="${esc(photoFor(p, st.color).src)}" alt=""><span>Pe model</span></button></div>` : ""}
         <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div></div>
       </div>
       <div class="pd-info">
@@ -111,15 +127,18 @@ import { sound } from "./sound.js";
     const tabs = (photo) => { if (thp) { th3.setAttribute("aria-selected", String(!photo)); thp.setAttribute("aria-selected", String(photo)); } };
     const show3d = (m) => { if (flat) return viewer.photo(cdn(shopImage(p, st.color), 1100), true); stacked ? viewer.setStack(p.models) : viewer.set(m); tabs(false); };
     if (thp) {
-      thp.onclick = () => { viewer.photo(p.photo.src); tabs(true); };
+      thp.onclick = () => { viewer.photo(photoFor(p, st.color).src); tabs(true); };
       th3.onclick = () => show3d(p.models[st.model]);
     }
     const draw = () => {
       if ($("#pd-colors")) radios($("#pd-colors"), p.colors, st.color, (k) => {
         st.color = k; st.size = null;
         const mi = p.models.findIndex((m) => m.color === k);
+        const changed = mi >= 0 && mi !== st.model;
+        if (mi >= 0) st.model = mi;
+        if (thp) { $("#th-photo-img").src = photoFor(p, k).src; if (thp.getAttribute("aria-selected") === "true") { viewer.photo(photoFor(p, k).src); draw(); return; } }
         if (flat) show3d();
-        else if (mi >= 0 && mi !== st.model) { st.model = mi; show3d(p.models[mi]); }
+        else if (changed) show3d(p.models[mi]);
         draw();
       });
       if ($("#pd-pieces")) radios($("#pd-pieces"), p.models.map((m, i) => ({ key: String(i), label: m.label })), String(st.model), (k) => {
@@ -128,7 +147,7 @@ import { sound } from "./sound.js";
       radios($("#pd-sizes"), p.sizes.map((s) => ({ key: s, label: s, off: variantFor(p, s, st.color)?.available === false })), st.size, (k) => { st.size = k; draw(); });
       paintActions($("#pd-actions"), p, st, "pd");
     };
-    show3d(p.models[0]);
+    show3d(p.models[st.model]);
     host.dataset.handle = p.handle;
     draw();
     renderExtra(p);
@@ -267,18 +286,25 @@ import { sound } from "./sound.js";
           s.color = k; s.size = null;
           const m = p.models.find((x) => x.color === k);
           if (m) { const img = $(".lk-art img", sheet); img.src = m.front || m.side; img.style.setProperty("--ap", m.apex ?? 0.07); }
+          const ph = photoFor(p, k), mb = buttons[cur];   // the model wearing this colour
+          if (mb && ph) { mb.style.setProperty("--ar", `${ph.w} / ${ph.h}`); const mi = $("img", mb); if (mi.getAttribute("src") !== ph.src) { mi.classList.add("lk-swap"); mi.src = ph.src; mi.decode?.().catch(() => {}).finally(() => mi.classList.remove("lk-swap")); } }
           refresh();
         });
         radios($('[data-role="size"]', sheet), p.sizes.map((z) => ({ key: z, label: z, off: variantFor(p, z, s.color)?.available === false })), s.size, (k) => { s.size = k; refresh(); });
         paintActions($(".lk-actions", sheet), p, s, "lk");
       };
       refresh();
+      (p.photos || []).forEach((x) => { const im = new Image(); im.src = x.src; });
       loadLive(p).then(() => { if (sheet.isConnected) refresh(); });
       $(".lk-art", sheet).onclick = () => goToProduct(p.handle);
       $(".lk-see", sheet).onclick = () => goToProduct(p.handle);
     };
 
-    const show = (i, dir = 1) => { cur = ((i % n) + n) % n; setPositions(); renderSheet(dir); };
+    const show = (i, dir = 1) => {
+      cur = ((i % n) + n) % n; setPositions(); renderSheet(dir);
+      const p = looks[cur], ph = photoFor(p, sel[p.handle].color), mb = buttons[cur];
+      if (ph && mb && $("img", mb).getAttribute("src") !== ph.src) { mb.style.setProperty("--ar", `${ph.w} / ${ph.h}`); $("img", mb).src = ph.src; }
+    };
     let swiped = false, sx = null;
     fan.addEventListener("click", (e) => {
       const b = e.target.closest(".lk-model");
@@ -303,27 +329,82 @@ import { sound } from "./sound.js";
   /* ============ "Restul colecției": every product without a model photo, with the picture picked in Shopify ============ */
   function initRest() {
     const rest = products.filter((p) => !p.photo);
-    const box = $("#rest"), row = $("#rs-row");
+    const box = $("#rest"), rowA = $("#rs-row"), rowB = $("#rs-row-b");
     if (!rest.length) { box.hidden = true; return; }
-    $("#rs-note").textContent = `${rest.length} piese, cu poza aleasă în magazin. Atinge una ca să alegi culoarea și mărimea.`;
-    row.innerHTML = rest.map((p) => {
+    $("#rs-note").textContent = `${rest.length} piese, cu poza aleasă în magazin. Trage sau derulează: cele două rânduri se mișcă în sensuri opuse. Atinge o piesă ca să alegi culoarea și mărimea.`;
+    const card = (p) => {
       const n = p.colors.length, sizes = p.sizes.length ? `${p.sizes[0]}–${p.sizes[p.sizes.length - 1]}` : "";
       const img = p.colors[0]?.image || p.image;
       return `<button type="button" role="listitem" class="rs-card" data-handle="${esc(p.handle)}" aria-label="Vezi produsul: ${esc(p.title)}">` +
         `<span class="rs-img">${img ? `<img src="${esc(cdn(img, 640))}" alt="${esc(p.title)}" loading="lazy" decoding="async" draggable="false">` : ""}</span>` +
         `<span class="rs-meta"><small>${esc(p.code)}</small><b>${esc(p.title)}</b>` +
         `<span>${n} ${n === 1 ? "culoare" : "culori"}${sizes ? ` · ${esc(sizes)}` : ""}</span></span></button>`;
-    }).join("");
-    row.addEventListener("error", (e) => { if (e.target.tagName === "IMG") e.target.closest(".rs-img").classList.add("is-empty"); }, true);
-    row.addEventListener("click", (e) => { const c = e.target.closest(".rs-card"); if (c) goToProduct(c.dataset.handle); });
+    };
+    const two = rest.length > 3; // too few pieces for two rows: keep one
+    rowA.innerHTML = rest.filter((_, i) => !two || i % 2 === 0).map(card).join("");
+    rowB.innerHTML = two ? rest.filter((_, i) => i % 2 === 1).map(card).join("") : "";
+    rowB.hidden = !two;
+    const rows = two ? [rowA, rowB] : [rowA];
+    box.addEventListener("error", (e) => { if (e.target.tagName === "IMG" && e.target.closest(".rs-img")) e.target.closest(".rs-img").classList.add("is-empty"); }, true);
+    box.addEventListener("click", (e) => { const c = e.target.closest(".rs-card"); if (c) goToProduct(c.dataset.handle); });
+
+    /* ---- two rows that move in opposite directions: row 1 goes left, row 2 goes right ---- */
+    const maxOf = (r) => Math.max(0, r.scrollWidth - r.clientWidth);
+    const other = (r) => (r === rowA ? rowB : rowA);
+    const mirror = (r) => { const m = maxOf(r); return (1 - (m ? r.scrollLeft / m : 0)) * maxOf(other(r)); }; // dragged 30% along -> the other is 30% from its far end
+    let goal = null, raf = 0;
+    const lockUntil = new Map(); // row -> time until which its scroll events are our own doing (not the user's)
+    const follow = () => {
+      raf = 0;
+      if (!goal) return;
+      const r = goal.row, d = goal.left - r.scrollLeft;
+      lockUntil.set(r, performance.now() + 140);      // the scroll events we cause ourselves are ignored
+      if (reduceMotion || Math.abs(d) < 0.8) { r.scrollLeft = goal.left; goal = null; return; }
+      r.scrollLeft += d * 0.16;                       // ease towards the mirrored position
+      raf = requestAnimationFrame(follow);
+    };
+    const onScroll = (e) => {
+      const r = e.currentTarget;
+      if (performance.now() < (lockUntil.get(r) || 0) || (goal && goal.row === r)) return;
+      goal = { row: other(r), left: mirror(r) };
+      if (!raf) raf = requestAnimationFrame(follow);
+    };
+    if (two) {
+      rows.forEach((r) => r.addEventListener("scroll", onScroll, { passive: true }));
+      const place = () => { lockUntil.set(rowB, performance.now() + 140); rowB.scrollLeft = mirror(rowA); }; // row 2 starts at its far end
+      new ResizeObserver(place).observe(rowA);
+      requestAnimationFrame(place);
+    }
+
+    /* mouse drag on either row (touch and trackpads already scroll natively) */
+    let drag = null;
+    rows.forEach((r) => r.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      drag = { r, x: e.clientX, left: r.scrollLeft, moved: false };
+    }));
+    addEventListener("pointermove", (e) => {
+      if (!drag) return;
+      const dx = e.clientX - drag.x;
+      if (!drag.moved && Math.abs(dx) > 5) { drag.moved = true; drag.r.classList.add("is-drag"); }
+      if (drag.moved) drag.r.scrollLeft = drag.left - dx;
+    });
+    addEventListener("pointerup", () => {
+      if (!drag) return;
+      const d = drag; drag = null; d.r.classList.remove("is-drag");
+      if (d.moved) { d.r.dataset.dragged = "1"; setTimeout(() => delete d.r.dataset.dragged, 0); }
+    });
+    box.addEventListener("click", (e) => { if (e.target.closest(".rs-row")?.dataset.dragged) { e.stopPropagation(); e.preventDefault(); } }, true); // a drag is not a tap
+
     // the chips under "Pe model" lead here for products that have no model photo
     $("#lk-index").addEventListener("click", (e) => {
       const c = e.target.closest("button[data-rest]");
-      const card = c && [...row.children].find((x) => x.dataset.handle === c.dataset.rest);
-      if (!card) return;
+      const el = c && [...box.querySelectorAll(".rs-card")].find((x) => x.dataset.handle === c.dataset.rest);
+      if (!el) return;
+      const row = el.parentElement;
       box.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
-      row.scrollTo({ left: card.offsetLeft - parseFloat(getComputedStyle(row).paddingLeft), behavior: reduceMotion ? "auto" : "smooth" });
-      card.classList.add("is-hit"); setTimeout(() => card.classList.remove("is-hit"), 1600);
+      const left = el.getBoundingClientRect().left - row.getBoundingClientRect().left + row.scrollLeft - parseFloat(getComputedStyle(row).paddingLeft);
+      row.scrollTo({ left, behavior: reduceMotion ? "auto" : "smooth" });
+      el.classList.add("is-hit"); setTimeout(() => el.classList.remove("is-hit"), 1600);
     });
   }
 

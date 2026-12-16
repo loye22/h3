@@ -6,7 +6,7 @@ Storefront built on the original H3 design (CSS, logo and fonts are unchanged), 
 - Windows: double-click `start-windows.bat`
 - Mac/Linux: `start-mac-linux.command` (or `python3 server.py`)
 - Opens at http://localhost:8000 (a server is needed because paths start with `/`). If that port is taken it uses the next one and prints the address.
-- **Check you see this version:** the footer ends with `v2026.12.16-5`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
+- **Check you see this version:** the footer ends with `v2026.12.17-2`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
 - On start the server also fetches the Shopify variant ids in the background (needs internet) so the cart works.
 
 ## Sections
@@ -64,3 +64,13 @@ To update later: change the data/media, run the build, then repeat steps 1 and 3
 
 **Shopify says 429 (too many requests)?** `enrich_checkout.py` now asks for all products in ONE request and waits/retries when Shopify says slow down.
 If it still fails: open https://www.h3collection.ro/products.json?limit=250 in the browser, save it as `data/shopify_products.json`, and run `python tools/make_upload.py` again (no internet needed; delete that file later to get fresh stock).
+
+## Adding images per colour (names the build understands)
+Put them in a folder named after the product code (H34, H95, ...). The colour word is matched to the CSV colours (bej = beige, black = negru, ...).
+- 3D views: `black_f.png` / `black_s.png` / `black_b.png`, or `bej_front.png` / `_side` / `_back`, or `h34_gri_f.webp`, one set per colour
+- Model photo per colour: `model_black.webp`, `model_bej.png`, ... (`model.png` = the same photo for every colour)
+- Video: `v.mp4` and optionally `poster.jpg`
+Then: `python tools/build.py --media <folder with only the changed product folders>`. Products you do not include keep what they have.
+In "Pe model" and on the product page, choosing a colour now switches the 3D piece AND the model photo.
+
+**Keeping the cart ids when Shopify says 429:** `python tools/make_upload.py` now copies the ids from your live site (https://new.h3collection.ro) when Shopify refuses.

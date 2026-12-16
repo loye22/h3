@@ -204,7 +204,8 @@
      "side": "media/H112/bej_side.webp",
      "front": "media/H112/bej_front.webp",
      "back": "media/H112/bej_back.webp",
-     "apex": 0.07
+     "apex": 0.07,
+     "apexSide": 0.07
     },
     {
      "label": "Black",
@@ -212,7 +213,8 @@
      "front": "media/H112/black_front.webp",
      "back": "media/H112/black_back.webp",
      "side": "media/H112/black_side.webp",
-     "apex": 0.07
+     "apex": 0.07,
+     "apexSide": 0.07
     },
     {
      "label": "White",
@@ -220,7 +222,8 @@
      "side": "media/H112/white_side.webp",
      "back": "media/H112/white_back.webp",
      "front": "media/H112/white_front.webp",
-     "apex": 0.07
+     "apex": 0.07,
+     "apexSide": 0.07
     }
    ],
    "photo": {
@@ -320,7 +323,8 @@
      "side": "media/H32/black_side.webp",
      "back": "media/H32/black_back.webp",
      "front": "media/H32/black_front.webp",
-     "apex": 0.048
+     "apex": 0.048,
+     "apexSide": 0.05
     }
    ],
    "photo": {
@@ -478,7 +482,8 @@
      "front": "media/H107/black_front.webp",
      "back": "media/H107/black_back.webp",
      "side": "media/H107/black_side.webp",
-     "apex": 0.065
+     "apex": 0.065,
+     "apexSide": 0.056
     },
     {
      "label": "White",
@@ -486,7 +491,8 @@
      "side": "media/H107/white_side.webp",
      "back": "media/H107/white_back.webp",
      "front": "media/H107/white_front.webp",
-     "apex": 0.065
+     "apex": 0.065,
+     "apexSide": 0.065
     }
    ],
    "photo": {
@@ -585,7 +591,8 @@
      "front": "media/H108/__front.webp",
      "side": "media/H108/__side.webp",
      "back": "media/H108/__back.webp",
-     "apex": 0.016
+     "apex": 0.016,
+     "apexSide": 0.058
     }
    ],
    "photo": null,
@@ -680,7 +687,8 @@
      "side": "media/H102/__side.webp",
      "back": "media/H102/__back.webp",
      "front": "media/H102/__front.webp",
-     "apex": 0.066
+     "apex": 0.066,
+     "apexSide": 0.065
     }
    ],
    "photo": null,
@@ -776,7 +784,8 @@
      "side": "media/H93/botom_side.webp",
      "back": "media/H93/botom_back.webp",
      "front": "media/H93/botom_front.webp",
-     "apex": 0.075
+     "apex": 0.075,
+     "apexSide": 0.076
     },
     {
      "label": "Sus",
@@ -784,7 +793,8 @@
      "side": "media/H93/top_side.webp",
      "back": "media/H93/top_back.webp",
      "front": "media/H93/top_front.webp",
-     "apex": 0.125
+     "apex": 0.125,
+     "apexSide": 0.107
     }
    ],
    "photo": {
@@ -969,7 +979,7 @@
      "color": "navy",
      "sku": "H34LB",
      "id": "55463987839324",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55463987839324:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55463987839324:1"
     },
@@ -987,27 +997,66 @@
      "color": "navy",
      "sku": "H342XLB",
      "id": "55463987904860",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55463987904860:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55463987904860:1"
     }
    ],
    "models": [
     {
-     "label": null,
-     "color": null,
-     "side": "media/H34/__side.webp",
-     "back": "media/H34/__back.webp",
-     "front": "media/H34/__front.webp",
-     "apex": 0.05
+     "label": "Gray",
+     "color": "gray",
+     "back": "media/H34/gray_back.webp",
+     "front": "media/H34/gray_front.webp",
+     "side": "media/H34/gray_side.webp",
+     "apex": 0.05,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Negru",
+     "color": "negru",
+     "back": "media/H34/negru_back.webp",
+     "front": "media/H34/negru_front.webp",
+     "side": "media/H34/negru_side.webp",
+     "apex": 0.05,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Navy",
+     "color": "navy",
+     "back": "media/H34/navy_back.webp",
+     "front": "media/H34/navy_front.webp",
+     "side": "media/H34/navy_side.webp",
+     "apex": 0.066,
+     "apexSide": 0.067
     }
    ],
    "photo": {
-    "src": "media/H34/model.webp",
+    "src": "media/H34/model_gray.webp",
     "w": 408,
     "h": 1229
    },
    "video": "media/H34/v.mp4",
+   "photos": [
+    {
+     "color": "gray",
+     "src": "media/H34/model_gray.webp",
+     "w": 408,
+     "h": 1229
+    },
+    {
+     "color": "negru",
+     "src": "media/H34/model_negru.webp",
+     "w": 398,
+     "h": 1201
+    },
+    {
+     "color": "navy",
+     "src": "media/H34/model_navy.webp",
+     "w": 451,
+     "h": 1300
+    }
+   ],
    "poster": "media/H34/poster.jpg",
    "apex": 0.05,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032"
@@ -1098,7 +1147,8 @@
      "back": "media/H37/botom_back.webp",
      "front": "media/H37/botom_front.webp",
      "side": "media/H37/botom_side.webp",
-     "apex": 0.084
+     "apex": 0.084,
+     "apexSide": 0.083
     },
     {
      "label": "Sus",
@@ -1106,7 +1156,8 @@
      "front": "media/H37/top_front.webp",
      "side": "media/H37/top_side.webp",
      "back": "media/H37/top_back.webp",
-     "apex": 0.115
+     "apex": 0.115,
+     "apexSide": 0.083
     }
    ],
    "photo": {
@@ -1378,22 +1429,76 @@
    ],
    "models": [
     {
-     "label": null,
-     "color": null,
-     "back": "media/H38/__back.webp",
-     "side": "media/H38/__side.webp",
-     "front": "media/H38/__front.webp",
-     "apex": 0.044
+     "label": "White",
+     "color": "white",
+     "back": "media/H38/white_back.webp",
+     "front": "media/H38/white_front.webp",
+     "side": "media/H38/white_side.webp",
+     "apex": 0.028,
+     "apexSide": 0.029
+    },
+    {
+     "label": "Beige",
+     "color": "beige",
+     "back": "media/H38/beige_back.webp",
+     "front": "media/H38/beige_front.webp",
+     "side": "media/H38/beige_side.webp",
+     "apex": 0.049,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Gray",
+     "color": "gray",
+     "back": "media/H38/gray_back.webp",
+     "front": "media/H38/gray_front.webp",
+     "side": "media/H38/gray_side.webp",
+     "apex": 0.049,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Negru",
+     "color": "negru",
+     "back": "media/H38/negru_back.webp",
+     "front": "media/H38/negru_front.webp",
+     "side": "media/H38/negru_side.webp",
+     "apex": 0.044,
+     "apexSide": 0.045
     }
    ],
    "photo": {
-    "src": "media/H38/model.webp",
-    "w": 433,
-    "h": 1265
+    "src": "media/H38/model_white.webp",
+    "w": 478,
+    "h": 1300
    },
    "video": "media/H38/v.mp4",
+   "photos": [
+    {
+     "color": "white",
+     "src": "media/H38/model_white.webp",
+     "w": 478,
+     "h": 1300
+    },
+    {
+     "color": "beige",
+     "src": "media/H38/model_beige.webp",
+     "w": 481,
+     "h": 1287
+    },
+    {
+     "color": "gray",
+     "src": "media/H38/model_gray.webp",
+     "w": 476,
+     "h": 1228
+    },
+    {
+     "color": "negru",
+     "src": "media/H38/model_negru.webp",
+     "w": 433,
+     "h": 1265
+    }
+   ],
    "poster": "media/H38/poster.jpg",
-   "apex": 0.045,
+   "apex": 0.029,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932"
   },
   {
@@ -1536,22 +1641,46 @@
    ],
    "models": [
     {
-     "label": null,
-     "color": null,
-     "back": "media/H55/__back.webp",
-     "side": "media/H55/__side.webp",
-     "front": "media/H55/__front.webp",
-     "apex": 0.115
+     "label": "Carouri maro",
+     "color": "carouri-maro",
+     "back": "media/H55/carouri-maro_back.webp",
+     "front": "media/H55/carouri-maro_front.webp",
+     "side": "media/H55/carouri-maro_side.webp",
+     "apex": 0.115,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Carouri negre",
+     "color": "carouri-negre",
+     "back": "media/H55/carouri-negre_back.webp",
+     "front": "media/H55/carouri-negre_front.webp",
+     "side": "media/H55/carouri-negre_side.webp",
+     "apex": 0.115,
+     "apexSide": 0.114
     }
    ],
    "photo": {
-    "src": "media/H55/model.webp",
+    "src": "media/H55/model_carouri-maro.webp",
     "w": 702,
     "h": 1300
    },
    "video": "media/H55/v.mp4",
+   "photos": [
+    {
+     "color": "carouri-maro",
+     "src": "media/H55/model_carouri-maro.webp",
+     "w": 702,
+     "h": 1300
+    },
+    {
+     "color": "carouri-negre",
+     "src": "media/H55/model_carouri-negre.webp",
+     "w": 753,
+     "h": 1248
+    }
+   ],
    "poster": "media/H55/poster.jpg",
-   "apex": 0.114,
+   "apex": 0.05,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852"
   },
   {
@@ -1936,7 +2065,7 @@
      "color": "maro",
      "sku": "H95LMARO",
      "id": "59683538469212",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59683538469212:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59683538469212:1"
     },
@@ -2105,20 +2234,149 @@
    ],
    "models": [
     {
-     "label": null,
-     "color": null,
-     "front": "media/H95/__front.webp",
-     "side": "media/H95/__side.webp",
-     "back": "media/H95/__back.webp",
-     "apex": 0.05
+     "label": "Negru",
+     "color": "negru",
+     "back": "media/H95/negru_back.webp",
+     "front": "media/H95/negru_front.webp",
+     "side": "media/H95/negru_side.webp",
+     "apex": 0.05,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Bleumarin",
+     "color": "bleumarin",
+     "back": "media/H95/bleumarin_back.webp",
+     "front": "media/H95/bleumarin_front.webp",
+     "side": "media/H95/bleumarin_side.webp",
+     "apex": 0.05,
+     "apexSide": 0.041
+    },
+    {
+     "label": "Blue",
+     "color": "blue",
+     "back": "media/H95/blue_back.webp",
+     "front": "media/H95/blue_front.webp",
+     "side": "media/H95/blue_side.webp",
+     "apex": 0.047,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Gri inchis",
+     "color": "gri-inchis",
+     "back": "media/H95/gri-inchis_back.webp",
+     "front": "media/H95/gri-inchis_front.webp",
+     "side": "media/H95/gri-inchis_side.webp",
+     "apex": 0.049,
+     "apexSide": 0.049
+    },
+    {
+     "label": "Gri deschis",
+     "color": "gri-deschis",
+     "back": "media/H95/gri-deschis_back.webp",
+     "front": "media/H95/gri-deschis_front.webp",
+     "side": "media/H95/gri-deschis_side.webp",
+     "apex": 0.047,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Verde inchis",
+     "color": "verde-inchis",
+     "back": "media/H95/verde-inchis_back.webp",
+     "front": "media/H95/verde-inchis_front.webp",
+     "side": "media/H95/verde-inchis_side.webp",
+     "apex": 0.049,
+     "apexSide": 0.049
+    },
+    {
+     "label": "Albastru",
+     "color": "albastru",
+     "back": "media/H95/albastru_back.webp",
+     "front": "media/H95/albastru_front.webp",
+     "side": "media/H95/albastru_side.webp",
+     "apex": 0.049,
+     "apexSide": 0.049
+    },
+    {
+     "label": "Gri melanj",
+     "color": "gri-melanj",
+     "back": "media/H95/gri-melanj_back.webp",
+     "front": "media/H95/gri-melanj_front.webp",
+     "side": "media/H95/gri-melanj_side.webp",
+     "apex": 0.05,
+     "apexSide": 0.05
+    },
+    {
+     "label": "Maro",
+     "color": "maro",
+     "back": "media/H95/maro_back.webp",
+     "front": "media/H95/maro_front.webp",
+     "side": "media/H95/maro_side.webp",
+     "apex": 0.049,
+     "apexSide": 0.05
     }
    ],
    "photo": {
-    "src": "media/H95/model.webp",
+    "src": "media/H95/model_negru.webp",
     "w": 480,
     "h": 1300
    },
    "video": null,
+   "photos": [
+    {
+     "color": "negru",
+     "src": "media/H95/model_negru.webp",
+     "w": 480,
+     "h": 1300
+    },
+    {
+     "color": "bleumarin",
+     "src": "media/H95/model_bleumarin.webp",
+     "w": 479,
+     "h": 1300
+    },
+    {
+     "color": "blue",
+     "src": "media/H95/model_blue.webp",
+     "w": 479,
+     "h": 1300
+    },
+    {
+     "color": "gri-inchis",
+     "src": "media/H95/model_gri-inchis.webp",
+     "w": 479,
+     "h": 1300
+    },
+    {
+     "color": "gri-deschis",
+     "src": "media/H95/model_gri-deschis.webp",
+     "w": 480,
+     "h": 1300
+    },
+    {
+     "color": "verde-inchis",
+     "src": "media/H95/model_verde-inchis.webp",
+     "w": 479,
+     "h": 1300
+    },
+    {
+     "color": "albastru",
+     "src": "media/H95/model_albastru.webp",
+     "w": 479,
+     "h": 1300
+    },
+    {
+     "color": "gri-melanj",
+     "src": "media/H95/model_gri-melanj.webp",
+     "w": 477,
+     "h": 1300
+    },
+    {
+     "color": "maro",
+     "src": "media/H95/model_maro.webp",
+     "w": 479,
+     "h": 1300
+    }
+   ],
    "poster": null,
    "apex": 0.05,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_3.jpg?v=1793274313"
@@ -2973,7 +3231,7 @@
      "color": "gray",
      "sku": "H43MGRI",
      "id": "55938292416860",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55938292416860:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55938292416860:1"
     },
@@ -3216,7 +3474,7 @@
      "color": "beige",
      "sku": "H45SBEIGE",
      "id": "55849771630940",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55849771630940:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771630940:1"
     },
@@ -3306,7 +3564,7 @@
      "color": "black",
      "sku": "H452XLBLACK",
      "id": "55849771958620",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55849771958620:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771958620:1"
     },
@@ -3432,7 +3690,7 @@
      "color": "navy",
      "sku": "H45SBLEUMARIN",
      "id": "56002611413340",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/56002611413340:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56002611413340:1"
     },
@@ -3459,7 +3717,7 @@
      "color": "navy",
      "sku": "H45XLBLEUMARIN",
      "id": "56002611511644",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/56002611511644:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56002611511644:1"
     },
@@ -3513,7 +3771,7 @@
      "color": "gray",
      "sku": "H45XLGRI",
      "id": "56002651947356",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/56002651947356:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56002651947356:1"
     },
@@ -4920,7 +5178,7 @@
      "color": "gray",
      "sku": "H52LGRI",
      "id": "56479740723548",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56479740723548:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56479740723548:1"
     },
