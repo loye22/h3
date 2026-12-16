@@ -6,7 +6,7 @@ Storefront built on the original H3 design (CSS, logo and fonts are unchanged), 
 - Windows: double-click `start-windows.bat`
 - Mac/Linux: `start-mac-linux.command` (or `python3 server.py`)
 - Opens at http://localhost:8000 (a server is needed because paths start with `/`). If that port is taken it uses the next one and prints the address.
-- **Check you see this version:** the footer ends with `v2026.12.15-3`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
+- **Check you see this version:** the footer ends with `v2026.12.16-1`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
 - On start the server also fetches the Shopify variant ids in the background (needs internet) so the cart works.
 
 ## Sections

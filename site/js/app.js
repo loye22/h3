@@ -209,7 +209,9 @@ import { sound } from "./sound.js";
 
   /* ================= Section 2: "Pe model" – same carousel as the original "Ținute" ================= */
   function initLooks() {
-    const looks = products.filter((p) => p.photo);
+    const FIRST = ["H55"]; // codes shown first in the carousel; the rest keep their normal order
+    const rank = (p) => { const i = FIRST.indexOf(p.code); return i < 0 ? FIRST.length : i; };
+    const looks = products.filter((p) => p.photo).sort((a, b) => rank(a) - rank(b));
     const n = looks.length;
     $("#lk-note").textContent = `${n} din ${products.length} piese au poză pe model. Atinge un model ca să-l vezi în față, împreună cu piesa lui. Restul colecției e mai jos.`;
     if (!n) { $("#pe-model").hidden = true; return; }

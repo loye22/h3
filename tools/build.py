@@ -5,7 +5,7 @@ Usage:  python tools/build.py --media path/to/H3_Imgs
 
 Inputs : data/products.csv           (product list, one row per variant)
          data/checkout_links.csv     (optional, made by tools/enrich_checkout.py)
-         --media folder              (original PNG/MP4 files, one folder per product code)
+         --media folder              (PNG/MP4 files, one folder per product code; folders not present keep their current media)
 Outputs: site/data/products.json, site/media/<CODE>/*
 """
 import argparse, csv, json, re, subprocess, shutil
@@ -20,7 +20,7 @@ VIEW = {"f": "front", "s": "side", "b": "back"}
 COLOR_ALIAS = {"bej": "beige"}
 PIECE_LABEL = {"top": "Sus", "botom": "Jos", "bottom": "Jos"}
 CATEGORY_KEYWORDS = {"jachete": ("jache",), "camasi": ("camas",), "pantaloni": ("pantalon",)}
-PHOTO_NAMES = ("model.png", "modoel.png")  # 'modoel' is a typo present in H32; H93 uses a "ChatGPT Image" file
+PHOTO_NAMES = ("model.png", "modoel.png", "model.webp")  # 'modoel' is a typo present in H32; H93 uses a "ChatGPT Image" file
 
 
 def norm(s):
@@ -37,20 +37,42 @@ def webp(src, dst):
         im.save(dst, "WEBP", quality=85, method=6)
 
 
-def scan_media(folder, code, colors):
-    """Return (models, photo, video, poster) as site-relative paths."""
+def scan_media(folder, code, colors, old=None):
+    """Return (models, photo, video, poster) as site-relative paths.
+    Anything missing from the folder (e.g. no v.mp4 in an update) is kept from `old`, the product's previous entry."""
+    old = old or {}
     files = {p.name.lower(): p for p in folder.iterdir() if p.is_file()}
     out = SITE / "media" / code
-    groups = {}
+    groups, ready = {}, {}
     for name, p in files.items():
-        m = re.fullmatch(r"([a-z]+)_([fsb])\.png", name)
+        # <key>_f|s|b.png  (key = colour, piece, or the product code itself, e.g. h38_f.png -> one generic set)
+        m = re.fullmatch(r"([a-z0-9]+)_([fsb])\.png", name)
         if m:
-            groups.setdefault(m[1], {})[VIEW[m[2]]] = p
+            key = "_" if m[1] == code.lower() else m[1]
+            groups.setdefault(key, {})[VIEW[m[2]]] = p
+        # <key>_front|side|back.webp  = already optimised, copied as it is
+        m = re.fullmatch(r"([a-z]+)_(front|side|back)\.webp", name)
+        if m:
+            ready.setdefault(m[1], {})[m[2]] = p
     generic = {v: files[f"{v}.png"] for v in VIEW.values() if f"{v}.png" in files}
     if generic:
         groups["_"] = generic
 
     models = []
+    for key, views in sorted(ready.items()):
+        if key in groups:
+            continue  # a PNG set for the same key wins
+        color = COLOR_ALIAS.get(key, key)
+        is_color = norm(color) in colors
+        entry = {"label": None if key == "_" else (label(color) if is_color else PIECE_LABEL.get(key, label(key))),
+                 "color": norm(color) if is_color else None}
+        for view, src in views.items():
+            dst = out / f"{key}_{view}.webp"
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            if src.resolve() != dst.resolve():
+                shutil.copy(src, dst)
+            entry[view] = dst.relative_to(SITE).as_posix()
+        models.append(entry)
     for key, views in sorted(groups.items()):
         color = COLOR_ALIAS.get(key, key)
         is_color = norm(color) in colors
@@ -65,7 +87,13 @@ def scan_media(folder, code, colors):
     photo = next((files[n] for n in PHOTO_NAMES if n in files), None) \
         or next((p for n, p in files.items() if n.startswith("chatgpt") and n.endswith(".png")), None)
     photo_info = None
-    if photo:  # crop to the person (transparent margins removed) so the carousel can size it exactly
+    if photo and photo.suffix.lower() == ".webp":  # already optimised: copied as it is
+        out.mkdir(parents=True, exist_ok=True)
+        if photo.resolve() != (out / "model.webp").resolve():
+            shutil.copy(photo, out / "model.webp")
+        with Image.open(out / "model.webp") as im:
+            photo_info = {"src": (out / "model.webp").relative_to(SITE).as_posix(), "w": im.width, "h": im.height}
+    elif photo:  # crop to the person (transparent margins removed) so the carousel can size it exactly
         with Image.open(photo) as im:
             im = im.convert("RGBA")
             box = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
@@ -82,7 +110,13 @@ def scan_media(folder, code, colors):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", str(video),
                         "-frames:v", "1", "-vf", "scale=360:-2", str(poster)], check=True)
     rel = lambda p: p.relative_to(SITE).as_posix()
-    return models, photo_info, (rel(out / "v.mp4") if video else None), (rel(poster) if video else None)
+    if not models:
+        models = old.get("models") or []
+    if not photo_info:
+        photo_info = old.get("photo")
+    if not video:
+        return models, photo_info, old.get("video"), old.get("poster")
+    return models, photo_info, rel(out / "v.mp4"), rel(poster)
 
 
 def load_categories():
@@ -117,6 +151,9 @@ def main():
         rows = list(csv.DictReader(f))
     links = load_links()
     overrides = load_categories()
+    old_path = SITE / "data" / "products.json"
+    old = {p["handle"]: p for p in json.loads(old_path.read_text(encoding="utf-8"))["products"]} if old_path.exists() else {}
+    folders = {d.name.lower(): d for d in media_root.iterdir() if d.is_dir()}
 
     grouped = OrderedDict()
     for r in rows:
@@ -145,10 +182,12 @@ def main():
                 "cart": link.get("Cart Link") or None,
             })
 
-        models, photo, video, poster = [], None, None, None
-        folder = media_root / code
-        if folder.is_dir():
-            models, photo, video, poster = scan_media(folder, code, {norm(c) for c in colors})
+        # products with no folder in --media keep their current media, so an update only needs the changed folders
+        prev = old.get(handle, {})
+        models, photo, video, poster = prev.get("models", []), prev.get("photo"), prev.get("video"), prev.get("poster")
+        folder = folders.get(code.lower())
+        if folder:
+            models, photo, video, poster = scan_media(folder, code, {norm(c) for c in colors}, prev)
 
         products.append({
             "handle": handle, "title": title, "code": code,
