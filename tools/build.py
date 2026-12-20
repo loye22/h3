@@ -15,6 +15,10 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
+# Home page settings (they used to be typed into the JavaScript; the page now reads them from products.json)
+RAIL_COLORS = {"H55": ["carouri-maro", "carouri-negre"], "H38": ["white", "beige"]}   # colours that hang separately on the top rail
+LOOK_FIRST = {"H55": 1}                                                               # order in "Pe model" (1 = first)
+
 SIZES = ["XS", "S", "M", "L", "XL", "2XL"]
 VIEW = {"f": "front", "s": "side", "b": "back"}
 COLOR_ALIAS = {"bej": "beige"}
@@ -289,7 +293,9 @@ def main():
             "sizes": sizes, "colors": [{"key": c, "label": label(c), "image": cimg.get(c)} for c in colors],
             "variants": variants, "models": models, "photo": photo, "video": video,
             **({"photos": photos} if photos and any(x.get("color") for x in photos) else {}),  # one model photo per colour
-            "poster": poster, "apex": hook_apex(models), "image": next((r["Image Src"] for r in rs if r["Image Src"]), None),
+            "poster": poster, "apex": hook_apex(models),
+            "railColors": RAIL_COLORS.get(code, []) if len([c for c in RAIL_COLORS.get(code, []) if c in colors]) >= 2 else [],
+            "lookOrder": LOOK_FIRST.get(code), "image": next((r["Image Src"] for r in rs if r["Image Src"]), None),
         })
 
     products.sort(key=lambda p: not p["models"])  # 3D products first, CSV order kept inside groups

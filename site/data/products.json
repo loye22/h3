@@ -75,7 +75,7 @@
      "color": "white",
      "sku": "H112SALB",
      "id": "55239607058780",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55239607058780:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55239607058780:1"
     },
@@ -111,7 +111,7 @@
      "color": "black",
      "sku": "H112MNEGRU",
      "id": "55239607157084",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55239607157084:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55239607157084:1"
     },
@@ -234,6 +234,8 @@
    "video": "media/H112/v.mp4",
    "poster": "media/H112/poster.jpg",
    "apex": 0.07,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
   },
   {
@@ -335,6 +337,8 @@
    "video": "media/H32/v.mp4",
    "poster": "media/H32/poster.jpg",
    "apex": 0.05,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_48_20_AM.png?v=1791893330"
   },
   {
@@ -503,6 +507,8 @@
    "video": null,
    "poster": null,
    "apex": 0.056,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_2.jpg?v=1791893268"
   },
   {
@@ -552,7 +558,7 @@
      "color": "black",
      "sku": "H108M",
      "id": "55173735579996",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55173735579996:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55173735579996:1"
     },
@@ -599,6 +605,8 @@
    "video": "media/H108/v.mp4",
    "poster": "media/H108/poster.jpg",
    "apex": 0.058,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_4.jpg?v=1791893226"
   },
   {
@@ -695,6 +703,8 @@
    "video": "media/H102/v.mp4",
    "poster": "media/H102/poster.jpg",
    "apex": 0.065,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Tailored_Black_Trousers_on_Stone_Pavement.png?v=1791968147"
   },
   {
@@ -763,7 +773,7 @@
      "color": "black",
      "sku": "H93XL",
      "id": "55303584874844",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55303584874844:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55303584874844:1"
     },
@@ -805,6 +815,8 @@
    "video": "media/H93/v.mp4",
    "poster": "media/H93/poster.jpg",
    "apex": 0.076,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000cc147243a6da23e4cca6e814.png?v=1791893155"
   },
   {
@@ -871,7 +883,7 @@
      "color": "gray",
      "sku": "H34LG",
      "id": "55463987446108",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55463987446108:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55463987446108:1"
     },
@@ -925,7 +937,7 @@
      "color": "negru",
      "sku": "H34LN",
      "id": "55463987642716",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55463987642716:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55463987642716:1"
     },
@@ -970,7 +982,7 @@
      "color": "navy",
      "sku": "H34MB",
      "id": "55463987806556",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55463987806556:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55463987806556:1"
     },
@@ -1059,6 +1071,8 @@
    ],
    "poster": "media/H34/poster.jpg",
    "apex": 0.05,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032"
   },
   {
@@ -1168,6 +1182,8 @@
    "video": "media/H37/v.mp4",
    "poster": "media/H37/poster.jpg",
    "apex": 0.083,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000152872439b33146d86064ee3.png?v=1791892950"
   },
   {
@@ -1499,6 +1515,11 @@
    ],
    "poster": "media/H38/poster.jpg",
    "apex": 0.029,
+   "railColors": [
+    "white",
+    "beige"
+   ],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932"
   },
   {
@@ -1553,7 +1574,7 @@
      "color": "carouri-maro",
      "sku": "H55MCAROURIMARO",
      "id": "59301598396764",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59301598396764:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59301598396764:1"
     },
@@ -1562,7 +1583,7 @@
      "color": "carouri-maro",
      "sku": "H55LCAROURIMARO",
      "id": "59301598429532",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59301598429532:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59301598429532:1"
     },
@@ -1580,7 +1601,7 @@
      "color": "carouri-maro",
      "sku": "H552XLCAROURIMARO",
      "id": "59301598495068",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59301598495068:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59301598495068:1"
     },
@@ -1681,6 +1702,11 @@
    ],
    "poster": "media/H55/poster.jpg",
    "apex": 0.05,
+   "railColors": [
+    "carouri-maro",
+    "carouri-negre"
+   ],
+   "lookOrder": 1,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852"
   },
   {
@@ -1903,7 +1929,7 @@
      "color": "maro",
      "sku": "H95SMARO",
      "id": "59683537879388",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59683537879388:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59683537879388:1"
     },
@@ -1984,7 +2010,7 @@
      "color": "maro",
      "sku": "H95MMARO",
      "id": "59683538174300",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59683538174300:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59683538174300:1"
     },
@@ -2379,6 +2405,8 @@
    ],
    "poster": null,
    "apex": 0.05,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-29at13.01.02_3.jpg?v=1793274313"
   },
   {
@@ -2581,6 +2609,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000013a4720abeecdf74430c265c_1.png?v=1793700290"
   },
   {
@@ -2726,6 +2756,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.24_PM_1.jpg?v=1791893122"
   },
   {
@@ -2810,6 +2842,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_29_2026_10_33_35_AM.png?v=1790667308"
   },
   {
@@ -2896,6 +2930,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Modern_Black_Ensemble_in_a_Sunlit_Courtyard.png?v=1793262317"
   },
   {
@@ -2980,6 +3016,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000339c720a94404c800fe409f4_1.png?v=1791892802"
   },
   {
@@ -3066,6 +3104,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000e09c724390e96d9e5eff402a.png?v=1791892676"
   },
   {
@@ -3268,6 +3308,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_37.png?v=1791892552"
   },
   {
@@ -3411,6 +3453,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000f7607246810398b675c66a3a.png?v=1791892537"
   },
   {
@@ -3474,7 +3518,7 @@
      "color": "beige",
      "sku": "H45SBEIGE",
      "id": "55849771630940",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55849771630940:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771630940:1"
     },
@@ -3483,7 +3527,7 @@
      "color": "beige",
      "sku": "H45MBEIGE",
      "id": "55849771663708",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55849771663708:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771663708:1"
     },
@@ -3492,7 +3536,7 @@
      "color": "beige",
      "sku": "H45LBEIGE",
      "id": "55849771696476",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55849771696476:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771696476:1"
     },
@@ -3501,7 +3545,7 @@
      "color": "beige",
      "sku": "H45XLBEIGE",
      "id": "55849771729244",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55849771729244:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771729244:1"
     },
@@ -3564,7 +3608,7 @@
      "color": "black",
      "sku": "H452XLBLACK",
      "id": "55849771958620",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55849771958620:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771958620:1"
     },
@@ -3717,7 +3761,7 @@
      "color": "navy",
      "sku": "H45XLBLEUMARIN",
      "id": "56002611511644",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56002611511644:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56002611511644:1"
     },
@@ -3771,7 +3815,7 @@
      "color": "gray",
      "sku": "H45XLGRI",
      "id": "56002651947356",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56002651947356:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56002651947356:1"
     },
@@ -3790,6 +3834,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000037347246b591a31b487dd369.png?v=1791892400"
   },
   {
@@ -3876,6 +3922,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_16_2026_09_35_54_AM.png?v=1791892284"
   },
   {
@@ -3938,7 +3986,7 @@
      "color": "brown",
      "sku": "H47MMARO",
      "id": "56028297429340",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56028297429340:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56028297429340:1"
     },
@@ -4137,6 +4185,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d38c71f4aa1d97b3e1efeb4b_1.png?v=1791892183"
   },
   {
@@ -4195,7 +4245,7 @@
      "color": "ivory",
      "sku": "H48SIVOIRE",
      "id": "56028336554332",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56028336554332:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56028336554332:1"
     },
@@ -4222,7 +4272,7 @@
      "color": "ivory",
      "sku": "H48XLIVOIRE",
      "id": "56028336652636",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56028336652636:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56028336652636:1"
     },
@@ -4285,7 +4335,7 @@
      "color": "negru",
      "sku": "H482XLNEGRU",
      "id": "56028336882012",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56028336882012:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56028336882012:1"
     },
@@ -4303,7 +4353,7 @@
      "color": "green",
      "sku": "H48SVERDE",
      "id": "56028336947548",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56028336947548:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56028336947548:1"
     },
@@ -4457,6 +4507,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000022f0720ab8c392039decde91_1.png?v=1791892134"
   },
   {
@@ -4718,6 +4770,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_41.png?v=1791891943"
   },
   {
@@ -4979,6 +5033,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_24_59_AM.png?v=1791891930"
   },
   {
@@ -5169,7 +5225,7 @@
      "color": "gray",
      "sku": "H52MGRI",
      "id": "56479740690780",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/56479740690780:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56479740690780:1"
     },
@@ -5340,7 +5396,7 @@
      "color": "mustar",
      "sku": "H52LMUSTAR",
      "id": "59250076549468",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/59250076549468:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59250076549468:1"
     },
@@ -5349,7 +5405,7 @@
      "color": "mustar",
      "sku": "H52XLMUSTAR",
      "id": "59250076582236",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/59250076582236:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59250076582236:1"
     },
@@ -5358,7 +5414,7 @@
      "color": "mustar",
      "sku": "H522XLMUSTAR",
      "id": "59250076615004",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/59250076615004:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59250076615004:1"
     },
@@ -5476,6 +5532,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000091f472438d5e275aa3d03d79.png?v=1791891915"
   },
   {
@@ -5655,7 +5713,7 @@
      "color": "gray",
      "sku": "H58LGRI",
      "id": "56845780648284",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56845780648284:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56845780648284:1"
     },
@@ -5737,6 +5795,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000d6dc720aa90e3bbc392903b8_1.png?v=1791891814"
   },
   {
@@ -5880,6 +5940,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM_1.jpg?v=1791891773"
   },
   {
@@ -6025,6 +6087,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-07-01at22.05.58_1.jpg?v=1782932876"
   },
   {
@@ -6217,7 +6281,7 @@
      "color": "olive",
      "sku": "H902XLOLIVE",
      "id": "59589107614044",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/59589107614044:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59589107614044:1"
     }
@@ -6227,6 +6291,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-10-19at14.42.18.jpg?v=1792479767"
   },
   {
@@ -6431,6 +6497,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsAppImage2026-11-03at15.10.57_1.jpg?v=1793723216"
   },
   {
@@ -6576,6 +6644,8 @@
    "video": null,
    "poster": null,
    "apex": null,
+   "railColors": [],
+   "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/h92maro_1.jpg?v=1794489596"
   }
  ]

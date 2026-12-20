@@ -1,5 +1,6 @@
 /* The hanging rail: pieces hang in profile, hover turns one to the front, click opens it. */
 import { $, esc, wrapN } from "./util.js";
+import { t } from "./i18n.js";
 
 export function createRail(stage, { onOpen, sound }) {
   let list = [], items = [], K = 0;
@@ -28,7 +29,7 @@ export function createRail(stage, { onOpen, sound }) {
     el.innerHTML = `<img class="dl-art dl-hook" src="${esc(side)}" alt="" draggable="false">` +
       `<div class="dl-body"><img class="dl-art dl-card dl-cut dl-side-card" src="${esc(side)}" alt="" draggable="false">` +
       `<img class="dl-art dl-card dl-cut dl-front-card" src="${esc(front)}" alt="${esc(p.title)}" draggable="false" style="opacity:0"></div>` +
-      `<span class="dl-pill" aria-hidden="true">Deschide</span>`;
+      `<span class="dl-pill" aria-hidden="true">${t("Deschide")}</span>`;
     stage.append(el);
     return { el, p, side, front, hook: $(".dl-hook", el), sideCard: $(".dl-side-card", el), frontCard: $(".dl-front-card", el) };
   };

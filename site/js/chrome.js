@@ -1,13 +1,16 @@
 /* Header behaviour in the original design: category filter, search, cart panel, mobile menu, sound toggle. */
 import { $, $$, esc, fold, reduceMotion } from "./util.js";
 import { cart } from "./shop.js";
+import { hold } from "./fly.js";
+import { t } from "./i18n.js";
 
 export const CATEGORIES = [
   { id: "jachete", label: "Jachete" },
   { id: "camasi", label: "Cămăși" },
   { id: "pantaloni", label: "Pantaloni" },
 ];
-const labelOf = (id) => CATEGORIES.find((c) => c.id === id)?.label;
+const labelOf = (id) => t(CATEGORIES.find((c) => c.id === id)?.label);
+const labelsOf = (id) => { const l = CATEGORIES.find((c) => c.id === id)?.label; return `${l} ${t(l)}`; }; // search finds a category by its Romanian or its translated name
 const art = (p) => p.models[0]?.front || p.photo?.src || p.image || "";
 
 export function initChrome({ products, onCategory, openProduct, sound }) {
@@ -55,14 +58,16 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
   const badge = $(".sh-count"), bagBtn = $(".sh-bag-btn");
   let shown = cart.count;
   const paintCount = () => {
+    if (hold.n) return;   // the add-to-cart bag is still flying: the number changes when it lands
     const n = cart.count;
     badge.textContent = n;
-    bagBtn.setAttribute("aria-label", `Coșul tău${n ? `, ${n}` : ""}`);
+    bagBtn.setAttribute("aria-label", n ? t("Coșul tău, {n}", { n }) : t("Coșul tău"));
     badge.classList.toggle("sh-count-on", n > 0);
     if (n > shown) { badge.classList.remove("sh-count-on"); void badge.offsetWidth; badge.classList.add("sh-count-on"); } // pop
     shown = n;
   };
   cart.subscribe(paintCount);
+  hold.release = paintCount;
   paintCount();
 
   /* ---------- cart panel ---------- */
@@ -77,22 +82,22 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
       const lines = rows.map((l) => `<li>
         <button type="button" class="sh-line-art" data-open="${esc(l.handle)}" aria-label="${esc(l.title)}">${l.img ? `<img src="${esc(l.img)}" alt="">` : ""}</button>
         <div class="sh-line-text"><b>${esc(l.title)}</b><small>${esc(l.size)} · ${esc(l.color)}</small>
-          <div class="sh-qty" role="group" aria-label="Cantitate">
+          <div class="sh-qty" role="group" aria-label="${t("Cantitate")}">
             <button type="button" data-q="${esc(l.id)}" data-d="-1" aria-label="−1"${l.qty <= 1 ? " disabled" : ""}>−</button><output aria-live="polite">${l.qty}</output>
             <button type="button" data-q="${esc(l.id)}" data-d="1" aria-label="+1"${l.qty >= 9 ? " disabled" : ""}>+</button></div></div>
-        <div class="sh-line-end"><button type="button" class="sh-link" data-rm="${esc(l.id)}">Scoate</button></div></li>`).join("");
+        <div class="sh-line-end"><button type="button" class="sh-link" data-rm="${esc(l.id)}">${t("Scoate")}</button></div></li>`).join("");
       const first = products.find((p) => p.models.length);
-      panel.innerHTML = `<header><h2>Coșul tău ${cart.count ? `<span>(${cart.count})</span>` : ""}</h2><button type="button" class="sh-x" aria-label="Închide">×</button></header>` +
+      panel.innerHTML = `<header><h2>${t("Coșul tău")} ${cart.count ? `<span>(${cart.count})</span>` : ""}</h2><button type="button" class="sh-x" aria-label="${t("Închide")}">×</button></header>` +
         (rows.length
           ? `<ul class="sh-lines">${lines}</ul><footer class="sh-bag-foot">
-              <p class="sh-total"><span>Produse</span><b>${cart.count}</b></p>
-              <p class="sh-note">Prețul și transportul se văd la finalizare.</p>
-              <a class="sh-btn sh-btn-gold" href="${esc(cart.link(true))}" target="_blank" rel="noopener">Finalizează comanda</a>
-              <a class="sh-link" href="${esc(cart.link(false))}" target="_blank" rel="noopener">Vezi coșul în magazin</a>
-              <p class="sh-secure">◈ Plată securizată prin Shopify</p></footer>`
+              <p class="sh-total"><span>${t("Produse")}</span><b>${cart.count}</b></p>
+              <p class="sh-note">${t("Prețul și transportul se văd la finalizare.")}</p>
+              <a class="sh-btn sh-btn-gold" href="${esc(cart.link(true))}" target="_blank" rel="noopener">${t("Finalizează comanda")}</a>
+              <a class="sh-link" href="${esc(cart.link(false))}" target="_blank" rel="noopener">${t("Vezi coșul în magazin")}</a>
+              <p class="sh-secure">${t("◈ Plată securizată prin Shopify")}</p></footer>`
           : `<div class="sh-bag-empty"><div class="sh-bag-hanger" aria-hidden="true">${first ? `<img src="${esc(first.models[0].side || first.models[0].front)}" alt="">` : ""}</div>
-              <h3>Coșul tău e gol</h3><p>Alege o piesă de pe raion și adaug-o aici.</p><button type="button" class="sh-btn" data-back>Înapoi la raion</button></div>`) +
-        (undo ? `<div class="sh-toast sh-toast-in" role="status">Scos din coș: ${esc(undo.title)}<button type="button" data-undo>Anulează</button></div>` : "");
+              <h3>${t("Coșul tău e gol")}</h3><p>${t("Alege o piesă de pe raion și adaug-o aici.")}</p><button type="button" class="sh-btn" data-back>${t("Înapoi la raion")}</button></div>`) +
+        (undo ? `<div class="sh-toast sh-toast-in" role="status">${esc(t("Scos din coș: {title}", { title: undo.title }))}<button type="button" data-undo>${t("Anulează")}</button></div>` : "");
     };
 
     panel.addEventListener("click", (e) => {
@@ -117,16 +122,16 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
   }
 
   /* ---------- search ---------- */
-  const hay = (p) => fold([p.title, p.code, p.handle, p.sizes.join(" "), p.colors.map((c) => c.label).join(" "), p.categories.map(labelOf).join(" ")].join(" "));
+  const hay = (p) => fold([p.title, p.code, p.handle, p.sizes.join(" "), p.colors.map((c) => c.label).join(" "), p.categories.map(labelsOf).join(" ")].join(" "));
   const stem = (t) => (t.length >= 6 ? t.slice(0, -1) : t); // pantaloni ~ pantalon, jachete ~ jacheta
   function openSearch() {
     if ($(".sh-search")) return;
     const chips = ["Pantaloni", "Compleu", "Jachetă", "Cămașă", "Negru"];
     const { el, close } = mount("sh-search", `<div class="sh-search-box">
       <div class="sh-search-field"><span aria-hidden="true">⌕</span>
-        <input value="" placeholder="Caută: jachetă, negru, L…" aria-label="Caută" role="combobox" aria-expanded="true" aria-controls="sh-hits" autocomplete="off" spellcheck="false">
-        <button type="button" aria-label="Închide">Esc</button></div>
-      <div class="sh-chips">${chips.map((c) => `<button type="button">${c}</button>`).join("")}</div>
+        <input value="" placeholder="${t("Caută: jachetă, negru, L…")}" aria-label="${t("Caută")}" role="combobox" aria-expanded="true" aria-controls="sh-hits" autocomplete="off" spellcheck="false">
+        <button type="button" aria-label="${t("Închide")}">Esc</button></div>
+      <div class="sh-chips">${chips.map((c) => `<button type="button" data-q="${c}">${t(c)}</button>`).join("")}</div>
       <div class="sh-results"></div></div>`);
     const input = $("input", el), box = $(".sh-results", el);
     let hits = products, sel = 0;
@@ -134,7 +139,7 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
     const paint = () => {
       const q = input.value.trim();
       if (q && !hits.length) {
-        box.innerHTML = `<p class="sh-none">Nimic pentru «${esc(q)}». Încearcă: <button type="button" data-clear>Toată colecția</button></p>`;
+        box.innerHTML = `<p class="sh-none">${esc(t("Nimic pentru «{q}». Încearcă: ", { q }))}<button type="button" data-clear>${t("Toată colecția")}</button></p>`;
         return;
       }
       box.innerHTML = `<ul id="sh-hits" role="listbox" class="sh-hits">${hits.map((p, i) => `<li id="sh-hit-${i}" role="option" aria-selected="${i === sel}" data-i="${i}">
@@ -158,7 +163,7 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
       const b = e.target.closest("button"), li = e.target.closest("li[data-i]");
       if (li) return choose(+li.dataset.i);
       if (b?.hasAttribute("data-clear")) { input.value = ""; run(); input.focus(); }
-      else if (b?.closest(".sh-chips")) { input.value = b.textContent; run(); input.focus(); }
+      else if (b?.closest(".sh-chips")) { input.value = b.dataset.q || b.textContent; run(); input.focus(); }
       else if (b?.closest(".sh-search-field")) close();
     });
     el.addEventListener("pointerover", (e) => { const li = e.target.closest("li[data-i]"); if (li && +li.dataset.i !== sel) { sel = +li.dataset.i; $$("li", box).forEach((x, i) => x.setAttribute("aria-selected", String(i === sel))); } });
@@ -176,13 +181,13 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
 
   /* ---------- mobile menu ---------- */
   function openMenu() {
-    const { el, close } = mount("sh-menu", `<div class="sh-menu-top"><span>Meniu</span><button type="button" class="sh-x" aria-label="Închide">×</button></div>
-      <button type="button" class="sh-menu-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6"></circle><path d="m12.8 12.8 4.4 4.4"></path></svg>Caută: jachetă, negru, L…</button>
+    const { el, close } = mount("sh-menu", `<div class="sh-menu-top"><span>${t("Meniu")}</span><button type="button" class="sh-x" aria-label="${t("Închide")}">×</button></div>
+      <button type="button" class="sh-menu-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6"></circle><path d="m12.8 12.8 4.4 4.4"></path></svg>${t("Caută: jachetă, negru, L…")}</button>
       <ul>${[{ id: "all", label: "Toată colecția" }, ...CATEGORIES].map((c, i) => {
         const first = in3d(c.id)[0];
-        return `<li style="--i:${i}"><button type="button" data-go="${c.id}"><span class="sh-menu-word">${c.label}</span><small>${in3d(c.id).length}</small>${first ? `<span class="sh-menu-art" aria-hidden="true"><img src="${esc(art(first))}" alt=""></span>` : ""}</button></li>`;
+        return `<li style="--i:${i}"><button type="button" data-go="${c.id}"><span class="sh-menu-word">${t(c.label)}</span><small>${in3d(c.id).length}</small>${first ? `<span class="sh-menu-art" aria-hidden="true"><img src="${esc(art(first))}" alt=""></span>` : ""}</button></li>`;
       }).join("")}</ul>
-      <button type="button" class="sh-menu-bag">Coșul tău ${cart.count ? `(${cart.count})` : ""}</button>`);
+      <button type="button" class="sh-menu-bag">${t("Coșul tău")} ${cart.count ? `(${cart.count})` : ""}</button>`);
     $(".sh-x", el).focus();
     el.addEventListener("click", (e) => {
       const b = e.target.closest("button");
@@ -202,7 +207,7 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
   const toggle = $(".dl-sound");
   const paintSound = () => {
     toggle.setAttribute("aria-pressed", String(sound.enabled));
-    toggle.setAttribute("aria-label", sound.enabled ? "Oprește sunetul" : "Pornește sunetul");
+    toggle.setAttribute("aria-label", t(sound.enabled ? "Oprește sunetul" : "Pornește sunetul"));
   };
   toggle.addEventListener("click", () => { sound.toggle(); paintSound(); });
   paintSound();

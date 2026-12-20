@@ -6,7 +6,7 @@ Storefront built on the original H3 design (CSS, logo and fonts are unchanged), 
 - Windows: double-click `start-windows.bat`
 - Mac/Linux: `start-mac-linux.command` (or `python3 server.py`)
 - Opens at http://localhost:8000 (a server is needed because paths start with `/`). If that port is taken it uses the next one and prints the address.
-- **Check you see this version:** the footer ends with `v2026.12.17-2`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
+- **Check you see this version:** the footer ends with `v2026.12.19-1`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
 - On start the server also fetches the Shopify variant ids in the background (needs internet) so the cart works.
 
 ## Sections
@@ -74,3 +74,14 @@ Then: `python tools/build.py --media <folder with only the changed product folde
 In "Pe model" and on the product page, choosing a colour now switches the 3D piece AND the model photo.
 
 **Keeping the cart ids when Shopify says 429:** `python tools/make_upload.py` now copies the ids from your live site (https://new.h3collection.ro) when Shopify refuses.
+
+## What is in this version (v2026.12.19-1)
+* **Add to cart**: a paper bag slides in, the piece drops into it and the bag flies to the cart (`site/js/fly.js`, `site/assets/bag.webp`).
+* **Languages**: Romanian, Hungarian, Bulgarian (`site/js/i18n.js`, `site/js/lang/hu.js`, `bg.js`). Chosen by `?lang=hu`, the footer links RO / HU / BG,
+  the visitor's time zone (Budapest / Sofia / Bucharest) or browser language, else Romanian. To change a translation, edit the line in `lang/hu.js` or `bg.js`.
+* **Home page settings are data**: which colours hang separately on the top rail (`RAIL_COLORS`) and which look is first in "Pe model" (`LOOK_FIRST`)
+  are set at the top of `tools/build.py` and end up in `site/data/products.json`. After changing them run `python tools/build.py --media <empty or changed folder>`.
+* Everything from before: two-row "Restul colecției", per-colour 3D sets and model photos, hooks on the pole, `make_upload.py` for cPanel,
+  429-safe Shopify sync (`tools/enrich_checkout.py`, `tools/links_from_live.py`).
+* There is also a Django version of the same site, with a dashboard for adding and editing products and a bulk import: `h3-django.zip`.
+  Its front-end files are identical to this one's.

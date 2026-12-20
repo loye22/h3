@@ -4,6 +4,8 @@ import { variantFor, loadLive, buyState, cart } from "./shop.js";
 import { createRail } from "./rail.js";
 import { initChrome } from "./chrome.js";
 import { sound } from "./sound.js";
+import { flyToCart, preloadBag } from "./fly.js";
+import { t } from "./i18n.js";
 
 (() => {
   "use strict";
@@ -22,34 +24,46 @@ import { sound } from "./sound.js";
       initStorefront();
       initLooks();
       initRest();
+      preloadBag();
       initVideos();
       document.querySelectorAll("[data-row]").forEach((b) => b.addEventListener("click", () => {
         const row = document.getElementById(b.dataset.row);
         row.scrollBy({ left: row.clientWidth * 0.7 * b.dataset.dir, behavior: "smooth" });
       }));
     })
-    .catch(() => { $("#stage").insertAdjacentHTML("beforeend", "<p style='padding:40px'>Nu am putut încărca produsele.</p>"); });
+    .catch(() => { $("#stage").insertAdjacentHTML("beforeend", `<p style='padding:40px'>${t("Nu am putut încărca produsele.")}</p>`); });
 
   /* ---- buy area: "Stoc epuizat" unless the variant is available; each variant has its own cart/checkout link ---- */
   /** the model photo that belongs to a colour (falls back to the product's main photo) */
   const photoFor = (p, color) => p.photos?.find((x) => x.color === color) || p.photo;
   const shopImage = (p, color) => p.colors.find((c) => c.key === color)?.image || p.image;
   const imageFor = (p, color) => (p.models.find((m) => m.color === color) || p.models[0])?.front || cdn(shopImage(p, color), 240);
+  /** the box and the picture of the piece that is on screen now (the 3D view that shows most), for the bag animation */
+  function flySource(el, kind) {
+    const stage = kind === "pd" ? $("#pd-view") : $(".lk-art", el.closest(".lk-sheet"));
+    const shown = [...(stage?.querySelectorAll("img") || [])]
+      .map((i) => ({ i, o: parseFloat(getComputedStyle(i).opacity), r: i.getBoundingClientRect() }))
+      .filter((x) => x.o > 0.4 && x.r.width > 40)
+      .sort((a, b) => b.o - a.o || b.r.width * b.r.height - a.r.width * a.r.height)[0];
+    return [stage, shown?.i];
+  }
   function paintActions(el, p, st, kind) {
     const main = kind === "pd" ? "pd-buy" : "lk-all";
     const text = (t, extra = "") => (kind === "pd" ? t : `<span>${t}</span><b>${esc(extra)}</b>`);
     const s = buyState(p, st.size, st.color);
     if (s.kind === "out" || s.kind === "pick") {
-      el.innerHTML = `<span class="${main}" aria-disabled="true">${text(s.kind === "out" ? "Stoc epuizat" : "Alege mărimea")}</span>`;
+      el.innerHTML = `<span class="${main}" aria-disabled="true">${text(t(s.kind === "out" ? "Stoc epuizat" : "Alege mărimea"))}</span>`;
     } else if (s.kind === "ready") { // available: adds to the cart and opens it; Shopify checkout starts from the cart panel
-      el.innerHTML = `<button type="button" class="${main}" data-add>${text("Adaugă în coș", st.size)}</button>`;
+      el.innerHTML = `<button type="button" class="${main}" data-add>${text(t("Adaugă în coș"), st.size)}</button>`;
     } else { // stock/variant not known (no live data yet): the product page is the safe fallback
-      el.innerHTML = `<a class="${main}" href="${esc(p.url)}" target="_blank" rel="noopener">${text("Vezi în magazin")}</a>`;
+      el.innerHTML = `<a class="${main}" href="${esc(p.url)}" target="_blank" rel="noopener">${text(t("Vezi în magazin"))}</a>`;
     }
     el.onclick = (e) => {
       if (!e.target.closest("[data-add]")) return;
-      cart.add(p, s.variant, imageFor(p, st.color));
-      chrome.openBag();
+      const [stage, img] = flySource(el, kind);
+      const landed = flyToCart(img, stage);          // starts the bag animation (and holds the cart badge until it lands)
+      cart.add(p, s.variant, imageFor(p, st.color)); // the cart is updated right away
+      landed.then(() => chrome.openBag());           // the cart panel opens once the bag has arrived
     };
   }
 
@@ -61,18 +75,17 @@ import { sound } from "./sound.js";
     $(".pd-close").addEventListener("click", closeProduct);
     addEventListener("keydown", (e) => { if (e.key === "Escape" && !$(".sh-overlay")) closeProduct(); });
   }
-  /** pieces that hang on the rail once per colour (code -> colours, in this order); every other piece hangs once */
-  const RAIL_COLORS = { H55: ["carouri-maro", "carouri-negre"], H38: ["white", "beige"] };
+  /** pieces that hang on the rail once per colour (p.railColors, set in the dashboard); every other piece hangs once */
   const railEntries = (list) => list.flatMap((p) => {
-    const colors = RAIL_COLORS[p.code];
-    if (!colors) return [p];
+    const colors = p.railColors;
+    if (!colors?.length) return [p];
     const picks = colors.map((c) => p.models.find((m) => m.color === c)).filter(Boolean);
     if (picks.length < 2) return [p];
     return picks.map((m) => ({ ...p, models: [m], apex: m.apexSide ?? p.apex, railColor: m.color, title: `${p.title}, ${m.label}` }));
   });
   function showCategory(id) {
     closeProduct();
-    rail.setList(railEntries(chrome.in3d(id)), `<p>Nu avem încă piese 3D în această categorie.</p><button type="button" data-cat-all>Toată colecția</button>`);
+    rail.setList(railEntries(chrome.in3d(id)), `<p>${t("Nu avem încă piese 3D în această categorie.")}</p><button type="button" data-cat-all>${t("Toată colecția")}</button>`);
   }
 
   const radios = (box, list, current, onPick) => {
@@ -106,21 +119,21 @@ import { sound } from "./sound.js";
 
     host.innerHTML = `
       <div class="pd-media">
-        ${p.photo ? `<div class="pd-thumbs" role="tablist"><button type="button" class="pd-thumb" id="th-3d" role="tab" aria-selected="true"><img src="${esc(p.models[0]?.front || p.models[0]?.side)}" alt=""><span>360°</span></button><button type="button" class="pd-thumb" id="th-photo" role="tab" aria-selected="false"><img id="th-photo-img" src="${esc(photoFor(p, st.color).src)}" alt=""><span>Pe model</span></button></div>` : ""}
+        ${p.photo ? `<div class="pd-thumbs" role="tablist"><button type="button" class="pd-thumb" id="th-3d" role="tab" aria-selected="true"><img src="${esc(p.models[0]?.front || p.models[0]?.side)}" alt=""><span>360°</span></button><button type="button" class="pd-thumb" id="th-photo" role="tab" aria-selected="false"><img id="th-photo-img" src="${esc(photoFor(p, st.color).src)}" alt=""><span>${t("Pe model")}</span></button></div>` : ""}
         <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div></div>
       </div>
       <div class="pd-info">
         <p class="pd-code">${esc(p.code)}</p><h2>${esc(p.title)}</h2>
         <div class="pd-flags">
-          <span class="pd-flag ${flat ? "" : "on"}">Model 3D</span>
-          <span class="pd-flag ${p.photo ? "on" : ""}">Poză pe model</span>
-          <span class="pd-flag ${p.video ? "on" : ""}">Video</span>
+          <span class="pd-flag ${flat ? "" : "on"}">${t("Model 3D")}</span>
+          <span class="pd-flag ${p.photo ? "on" : ""}">${t("Poză pe model")}</span>
+          <span class="pd-flag ${p.video ? "on" : ""}">${t("Video")}</span>
         </div>
-        ${pieceChips ? `<div class="pd-group"><span>Piesă</span><div class="lk-sizes" id="pd-pieces" role="radiogroup"></div></div>` : ""}
-        ${p.colors.length > 1 ? `<div class="pd-group"><span>Culoare</span><div class="lk-sizes" id="pd-colors" role="radiogroup"></div></div>` : ""}
-        <div class="pd-group"><span>Mărime</span><div class="lk-sizes" id="pd-sizes" role="radiogroup"></div></div>
+        ${pieceChips ? `<div class="pd-group"><span>${t("Piesă")}</span><div class="lk-sizes" id="pd-pieces" role="radiogroup"></div></div>` : ""}
+        ${p.colors.length > 1 ? `<div class="pd-group"><span>${t("Culoare")}</span><div class="lk-sizes" id="pd-colors" role="radiogroup"></div></div>` : ""}
+        <div class="pd-group"><span>${t("Mărime")}</span><div class="lk-sizes" id="pd-sizes" role="radiogroup"></div></div>
         <div class="pd-actions" id="pd-actions"></div>
-        <a class="pd-link" href="${esc(p.url)}" target="_blank" rel="noopener">Vezi produsul în magazin →</a>
+        <a class="pd-link" href="${esc(p.url)}" target="_blank" rel="noopener">${t("Vezi produsul în magazin →")}</a>
       </div>`;
     const viewer = createViewer($("#pd-view"), $("#pd-turn"));
     const th3 = $("#th-3d"), thp = $("#th-photo");
@@ -160,8 +173,8 @@ import { sound } from "./sound.js";
     const box = $("#pd-extra");
     extraIO?.disconnect();
     if (!p.video) { box.innerHTML = ""; return; }
-    box.innerHTML = `<section class="sh-worn" aria-label="Video">
-      <div class="sh-section-head"><div><h2>Video</h2><p>Vezi cum cade piesa în mișcare.</p></div></div>
+    box.innerHTML = `<section class="sh-worn" aria-label="${t("Video")}">
+      <div class="sh-section-head"><div><h2>${t("Video")}</h2><p>${t("Vezi cum cade piesa în mișcare.")}</p></div></div>
       <div class="sh-worn-row"><div class="sh-worn-card is-video"><video src="${esc(p.video)}" poster="${esc(p.poster)}" muted loop playsinline preload="metadata"></video>
       <span class="sh-worn-text"><b>${esc(p.title)}</b><span>${esc(p.code)}</span></span></div></div></section>`;
     const v = $("video", box); v.muted = true;
@@ -201,7 +214,7 @@ import { sound } from "./sound.js";
       return [front, side, back, side].map((s, g) => `<img src="${esc(s)}" data-g="${g}" alt="" draggable="false">`).join("");
     };
     const bar = () => {
-      turnBar.innerHTML = ["Față", "Profil", "Spate"].map((t) => `<button type="button" aria-pressed="false">${t}</button>`).join("");
+      turnBar.innerHTML = ["Față", "Profil", "Spate"].map((w) => `<button type="button" aria-pressed="false">${t(w)}</button>`).join("");
       [...turnBar.children].forEach((btn, i) => (btn.onclick = () => go(FACE[i])));
       draw();
     };
@@ -228,24 +241,23 @@ import { sound } from "./sound.js";
 
   /* ================= Section 2: "Pe model" – same carousel as the original "Ținute" ================= */
   function initLooks() {
-    const FIRST = ["H55"]; // codes shown first in the carousel; the rest keep their normal order
-    const rank = (p) => { const i = FIRST.indexOf(p.code); return i < 0 ? FIRST.length : i; };
-    const looks = products.filter((p) => p.photo).sort((a, b) => rank(a) - rank(b));
+    const rank = (p) => p.lookOrder ?? Infinity; // p.lookOrder (dashboard: "Show first in Pe model") goes first; the rest keep their normal order
+    const looks = products.filter((p) => p.photo).sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) < rank(b) ? -1 : 1));
     const n = looks.length;
-    $("#lk-note").textContent = `${n} din ${products.length} piese au poză pe model. Atinge un model ca să-l vezi în față, împreună cu piesa lui. Restul colecției e mai jos.`;
+    $("#lk-note").textContent = t("{n} din {total} piese au poză pe model. Atinge un model ca să-l vezi în față, împreună cu piesa lui. Restul colecției e mai jos.", { n, total: products.length });
     if (!n) { $("#pe-model").hidden = true; return; }
 
     const fan = $("#lk-fan"), wheel = $("#lk-wheel"), count = $("#lk-count");
     const sel = Object.fromEntries(looks.map((p) => [p.handle, { color: p.models[0].color || p.colors[0]?.key, size: null }]));
     fan.innerHTML = looks.map((p, i) =>
-      `<button type="button" class="lk-model" style="--ar:${p.photo.w} / ${p.photo.h}" data-i="${i}" aria-label="Vezi modelul: ${esc(p.title)}">` +
+      `<button type="button" class="lk-model" style="--ar:${p.photo.w} / ${p.photo.h}" data-i="${i}" aria-label="${esc(t("Vezi modelul: {title}", { title: p.title }))}">` +
       `<img src="${esc(p.photo.src)}" alt="${esc(p.title)}" draggable="false" decoding="async"></button>`).join("");
     const buttons = [...fan.children];
 
     // the index lists every product and says whether it has a model photo
     $("#lk-index").innerHTML = products.map((p) => {
       const i = looks.indexOf(p);
-      return `<button type="button" class="${i >= 0 ? "on" : ""}" ${i >= 0 ? `data-i="${i}"` : `data-rest="${esc(p.handle)}"`} aria-label="${esc(p.title)}: ${i >= 0 ? "are poză pe model" : "nu are poză pe model, vezi-l în Restul colecției"}">${esc(p.code)}</button>`;
+      return `<button type="button" class="${i >= 0 ? "on" : ""}" ${i >= 0 ? `data-i="${i}"` : `data-rest="${esc(p.handle)}"`} aria-label="${esc(p.title)}: ${t(i >= 0 ? "are poză pe model" : "nu are poză pe model, vezi-l în Restul colecției")}">${esc(p.code)}</button>`;
     }).join("");
     const chips = [...$("#lk-index").children];
 
@@ -269,15 +281,15 @@ import { sound } from "./sound.js";
       sheet.className = "lk-sheet lk-in lk-drop";
       sheet.style.setProperty("--dir", dir);
       sheet.innerHTML = `
-        <div class="lk-title"><p class="lk-eyebrow">În această ținută</p><h3>${esc(p.title)}</h3></div>
+        <div class="lk-title"><p class="lk-eyebrow">${t("În această ținută")}</p><h3>${esc(p.title)}</h3></div>
         <ul class="lk-items">${pieces.map((m, k) =>
-          `<li class="lk-picked" style="--k:${k};grid-column:${cols[k]}"><button type="button" class="lk-art" aria-label="Vezi în 3D: ${esc(p.title)}">` +
+          `<li class="lk-picked" style="--k:${k};grid-column:${cols[k]}"><button type="button" class="lk-art" aria-label="${esc(t("Vezi în 3D: {title}", { title: p.title }))}">` +
           `<img class="dl-art" src="${esc(m.front || m.side)}" style="--ap:${m.apex ?? 0.07}" alt="" draggable="false" decoding="async"></button></li>`).join("")}</ul>
         <div class="lk-buy">
-          ${p.colors.length > 1 ? `<div class="lk-group"><span>Culoare</span><div class="lk-sizes" data-role="color" role="radiogroup"></div></div>` : ""}
-          <div class="lk-group"><span>Mărime</span><div class="lk-sizes lk-sizes-big" data-role="size" role="radiogroup"></div></div>
+          ${p.colors.length > 1 ? `<div class="lk-group"><span>${t("Culoare")}</span><div class="lk-sizes" data-role="color" role="radiogroup"></div></div>` : ""}
+          <div class="lk-group"><span>${t("Mărime")}</span><div class="lk-sizes lk-sizes-big" data-role="size" role="radiogroup"></div></div>
           <div class="lk-actions"></div>
-          <button type="button" class="lk-see">Vezi în 3D →</button>
+          <button type="button" class="lk-see">${t("Vezi în 3D →")}</button>
         </div>`;
       wheel.replaceChildren(sheet);
       const refresh = () => {
@@ -331,14 +343,14 @@ import { sound } from "./sound.js";
     const rest = products.filter((p) => !p.photo);
     const box = $("#rest"), rowA = $("#rs-row"), rowB = $("#rs-row-b");
     if (!rest.length) { box.hidden = true; return; }
-    $("#rs-note").textContent = `${rest.length} piese, cu poza aleasă în magazin. Trage sau derulează: cele două rânduri se mișcă în sensuri opuse. Atinge o piesă ca să alegi culoarea și mărimea.`;
+    $("#rs-note").textContent = t("{n} piese, cu poza aleasă în magazin. Trage sau derulează: cele două rânduri se mișcă în sensuri opuse. Atinge o piesă ca să alegi culoarea și mărimea.", { n: rest.length });
     const card = (p) => {
       const n = p.colors.length, sizes = p.sizes.length ? `${p.sizes[0]}–${p.sizes[p.sizes.length - 1]}` : "";
       const img = p.colors[0]?.image || p.image;
-      return `<button type="button" role="listitem" class="rs-card" data-handle="${esc(p.handle)}" aria-label="Vezi produsul: ${esc(p.title)}">` +
+      return `<button type="button" role="listitem" class="rs-card" data-handle="${esc(p.handle)}" aria-label="${esc(t("Vezi produsul: {title}", { title: p.title }))}">` +
         `<span class="rs-img">${img ? `<img src="${esc(cdn(img, 640))}" alt="${esc(p.title)}" loading="lazy" decoding="async" draggable="false">` : ""}</span>` +
         `<span class="rs-meta"><small>${esc(p.code)}</small><b>${esc(p.title)}</b>` +
-        `<span>${n} ${n === 1 ? "culoare" : "culori"}${sizes ? ` · ${esc(sizes)}` : ""}</span></span></button>`;
+        `<span>${n} ${t(n === 1 ? "culoare" : "culori")}${sizes ? ` · ${esc(sizes)}` : ""}</span></span></button>`;
     };
     const two = rest.length > 3; // too few pieces for two rows: keep one
     rowA.innerHTML = rest.filter((_, i) => !two || i % 2 === 0).map(card).join("");
@@ -414,9 +426,9 @@ import { sound } from "./sound.js";
     const row = $("#videos");
     if (!list.length) { $("#video").hidden = true; return; }
     row.innerHTML = list.map((p) =>
-      `<button type="button" class="sh-worn-card is-video" data-handle="${esc(p.handle)}" aria-label="Vezi produsul: ${esc(p.title)}">` +
+      `<button type="button" class="sh-worn-card is-video" data-handle="${esc(p.handle)}" aria-label="${esc(t("Vezi produsul: {title}", { title: p.title }))}">` +
       `<video src="${esc(p.video)}" poster="${esc(p.poster)}" muted loop playsinline preload="metadata" aria-hidden="true"></video>` +
-      `<span class="sh-worn-text"><b>${esc(p.title)}</b><span>Vezi produsul →</span></span></button>`).join("");
+      `<span class="sh-worn-text"><b>${esc(p.title)}</b><span>${t("Vezi produsul →")}</span></span></button>`).join("");
     const vids = [...row.querySelectorAll("video")];
     vids.forEach((v) => { v.muted = true; v.setAttribute("webkit-playsinline", ""); });
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
