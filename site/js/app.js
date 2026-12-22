@@ -13,6 +13,7 @@ import { t } from "./i18n.js";
   const FACE = [0, 90, 180, 270];
 
   let products = [], rail = null, chrome = null;
+  const landing = new URL(location.href).searchParams;   // the link this visit started with (the page set-up below closes any open product)
 
   fetch("/data/products.json")
     .then((r) => r.json())
@@ -30,6 +31,8 @@ import { t } from "./i18n.js";
         const row = document.getElementById(b.dataset.row);
         row.scrollBy({ left: row.clientWidth * 0.7 * b.dataset.dir, behavior: "smooth" });
       }));
+      addEventListener("popstate", () => openFromUrl("popstate"));
+      openFromUrl("load", landing);   // someone arrived on a product link: open it
     })
     .catch(() => { $("#stage").insertAdjacentHTML("beforeend", `<p style='padding:40px'>${t("Nu am putut încărca produsele.")}</p>`); });
 
@@ -93,14 +96,45 @@ import { t } from "./i18n.js";
     box.onclick = (e) => { const b = e.target.closest("button"); if (b && !b.disabled) onPick(b.dataset.k); };
   };
   const overlay = () => $("#detaliu");
-  function closeProduct() { overlay().hidden = true; document.body.style.overflow = ""; document.body.classList.remove("pd-open"); }
-  function goToProduct(handle, color) {
+  /* ---- every product has its own link: ?produs=<handle> (and &culoare=<colour>), e.g. for ads. Other parameters
+     (utm_*, fbclid, lang) are kept. Opening a product adds a history entry, so the back button closes it. ---- */
+  const pageTitle = document.title;
+  function productUrl(handle, color) {
+    const u = new URL(location.href);
+    u.searchParams.delete("produs"); u.searchParams.delete("culoare");
+    if (handle) u.searchParams.set("produs", handle);
+    if (handle && color) u.searchParams.set("culoare", color);
+    return u;
+  }
+  const hasProductInUrl = () => new URL(location.href).searchParams.has("produs");
+  /** the page address says which product is open: open it (also used by the back / forward buttons) */
+  function openFromUrl(via, q = new URL(location.href).searchParams) {
+    const handle = q.get("produs");
+    if (handle && products.some((x) => x.handle === handle)) goToProduct(handle, q.get("culoare") || undefined, via);
+    else closeProduct("popstate");
+  }
+
+  function closeProduct(via) {
+    overlay().hidden = true; document.body.style.overflow = ""; document.body.classList.remove("pd-open");
+    document.title = pageTitle;
+    if (via !== "popstate" && hasProductInUrl()) {   // closed with the X / Esc: take the product out of the address
+      if (history.state?.pushed) history.back();     // we added that entry ourselves: go back to the page we came from
+      else history.replaceState(null, "", productUrl(null));   // the visitor arrived on the product link directly
+    }
+  }
+  function goToProduct(handle, color, via) {
     const p = products.find((x) => x.handle === handle);
     if (!p) return;
     renderDetail(p, color);
     overlay().hidden = false; overlay().scrollTop = 0;
     document.body.style.overflow = "hidden";
     document.body.classList.add("pd-open");
+    document.title = `${p.title} · H3 Collection`;
+    const url = productUrl(handle, color && p.colors.some((c) => c.key === color) ? color : null);
+    if (via === "popstate") return;
+    if (via === "load") history.replaceState({ produs: handle }, "", url);
+    else if (hasProductInUrl()) history.replaceState({ produs: handle, pushed: history.state?.pushed }, "", url);  // product -> another product
+    else history.pushState({ produs: handle, pushed: true }, "", url);
   }
 
   /* ---- product detail: 360° viewer + variant picker + checkout ---- */
@@ -146,6 +180,7 @@ import { t } from "./i18n.js";
     const draw = () => {
       if ($("#pd-colors")) radios($("#pd-colors"), p.colors, st.color, (k) => {
         st.color = k; st.size = null;
+        if (hasProductInUrl()) history.replaceState(history.state, "", productUrl(p.handle, k)); // the link keeps the chosen colour
         const mi = p.models.findIndex((m) => m.color === k);
         const changed = mi >= 0 && mi !== st.model;
         if (mi >= 0) st.model = mi;

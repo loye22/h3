@@ -6,7 +6,7 @@ Storefront built on the original H3 design (CSS, logo and fonts are unchanged), 
 - Windows: double-click `start-windows.bat`
 - Mac/Linux: `start-mac-linux.command` (or `python3 server.py`)
 - Opens at http://localhost:8000 (a server is needed because paths start with `/`). If that port is taken it uses the next one and prints the address.
-- **Check you see this version:** the footer ends with `v2026.12.19-1`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
+- **Check you see this version:** the footer ends with `v2026.12.20-1`. If it doesn't, an older server window is still open: close it and start again (then Ctrl+F5).
 - On start the server also fetches the Shopify variant ids in the background (needs internet) so the cart works.
 
 ## Sections
@@ -75,7 +75,7 @@ In "Pe model" and on the product page, choosing a colour now switches the 3D pie
 
 **Keeping the cart ids when Shopify says 429:** `python tools/make_upload.py` now copies the ids from your live site (https://new.h3collection.ro) when Shopify refuses.
 
-## What is in this version (v2026.12.19-1)
+## What is in this version (v2026.12.20-1)
 * **Add to cart**: a paper bag slides in, the piece drops into it and the bag flies to the cart (`site/js/fly.js`, `site/assets/bag.webp`).
 * **Languages**: Romanian, Hungarian, Bulgarian (`site/js/i18n.js`, `site/js/lang/hu.js`, `bg.js`). Chosen by `?lang=hu`, the footer links RO / HU / BG,
   the visitor's time zone (Budapest / Sofia / Bucharest) or browser language, else Romanian. To change a translation, edit the line in `lang/hu.js` or `bg.js`.
@@ -85,3 +85,17 @@ In "Pe model" and on the product page, choosing a colour now switches the 3D pie
   429-safe Shopify sync (`tools/enrich_checkout.py`, `tools/links_from_live.py`).
 * There is also a Django version of the same site, with a dashboard for adding and editing products and a bulk import: `h3-django.zip`.
   Its front-end files are identical to this one's.
+
+## Update v2026.12.20-1
+* **Phones**: the hangers are a little bigger, the piece in the middle turns to the front by itself, and the rail comes to rest with one piece exactly
+  in the middle (`site/js/rail.js`; only on touch screens: on a computer the hover behaviour is unchanged).
+* **A link for every product** (for ads): opening a product puts it in the address, e.g.
+  `https://new.h3collection.ro/?produs=jacheta-h55` or with a colour `...&culoare=carouri-negre`. Opening that link goes straight to the product.
+  Tracking parameters (`utm_...`, `fbclid`, `lang`) are kept. The back button closes the product.
+  `python tools/product_links.py --base https://new.h3collection.ro --utm "utm_source=facebook&utm_medium=paid_social&utm_campaign=NAME"`
+  writes `product-links.csv` with the link of every product and colour.
+
+## Update v2026.12.20-2
+* **Phones, more zoom**: the piece in focus is about 28% bigger than before (hanger width `clamp(260px, 82vw, 340px)`, was 250 px on a 390 px screen).
+  Its two neighbours hang in profile (90°) close enough to stay fully on screen, so people see there is more on each side (`nearStep()` in `site/js/rail.js`).
+  To zoom more or less, change the numbers in `hangerWidth()` at the top of `rail.js`.

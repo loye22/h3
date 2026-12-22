@@ -148,3 +148,7 @@ span.lk-all[aria-disabled=true]{background:none;color:var(--dl-muted);border:1px
 .sh-lang button{background:none;border:0;padding:2px 0;font:inherit;font-size:12px;letter-spacing:.16em;color:inherit;opacity:.55;cursor:pointer;border-bottom:1px solid transparent}
 .sh-lang button:hover{opacity:1}
 .sh-lang button[aria-current="true"]{opacity:1;border-bottom-color:currentColor}
+
+/* touch screens: the piece in the middle turns to the front by itself (js/rail.js), so no hover pill and a live crossfade */
+.dl-stage.dl-touch .dl-card{transition:none}
+.dl-stage.dl-touch .dl-item .dl-pill{display:none}

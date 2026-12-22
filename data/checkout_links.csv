@@ -79,7 +79,7 @@ compleu-h34,Compleu H34,xl,gray,H34XLG,55463987478876,false,https://www.h3collec
 compleu-h34,Compleu H34,2xl,gray,H342XLG,55463987511644,true,https://www.h3collection.ro/cart/55463987511644:1,https://www.h3collection.ro/cart/55463987511644:1?checkout
 compleu-h34,Compleu H34,xs,negru,H34XSN,55463987544412,true,https://www.h3collection.ro/cart/55463987544412:1,https://www.h3collection.ro/cart/55463987544412:1?checkout
 compleu-h34,Compleu H34,s,negru,H34SN,55463987577180,false,https://www.h3collection.ro/cart/55463987577180:1,https://www.h3collection.ro/cart/55463987577180:1?checkout
-compleu-h34,Compleu H34,m,negru,H34MN,55463987609948,false,https://www.h3collection.ro/cart/55463987609948:1,https://www.h3collection.ro/cart/55463987609948:1?checkout
+compleu-h34,Compleu H34,m,negru,H34MN,55463987609948,true,https://www.h3collection.ro/cart/55463987609948:1,https://www.h3collection.ro/cart/55463987609948:1?checkout
 compleu-h34,Compleu H34,l,negru,H34LN,55463987642716,false,https://www.h3collection.ro/cart/55463987642716:1,https://www.h3collection.ro/cart/55463987642716:1?checkout
 compleu-h34,Compleu H34,xl,negru,H34XLN,55463987675484,false,https://www.h3collection.ro/cart/55463987675484:1,https://www.h3collection.ro/cart/55463987675484:1?checkout
 compleu-h34,Compleu H34,2xl,negru,H342XLN,55463987708252,true,https://www.h3collection.ro/cart/55463987708252:1,https://www.h3collection.ro/cart/55463987708252:1?checkout
@@ -109,7 +109,7 @@ compleu-h38,Compleu H38,xl,beige,H38XLBEJ,55534556741980,true,https://www.h3coll
 compleu-h38,Compleu H38,2xl,beige,H382XLBEJ,55534556774748,true,https://www.h3collection.ro/cart/55534556774748:1,https://www.h3collection.ro/cart/55534556774748:1?checkout
 compleu-h38,Compleu H38,xs,gray,H38XSGRI,55534556807516,true,https://www.h3collection.ro/cart/55534556807516:1,https://www.h3collection.ro/cart/55534556807516:1?checkout
 compleu-h38,Compleu H38,s,gray,H38SGRI,55534556840284,true,https://www.h3collection.ro/cart/55534556840284:1,https://www.h3collection.ro/cart/55534556840284:1?checkout
-compleu-h38,Compleu H38,m,gray,H38MGRI,55534556873052,false,https://www.h3collection.ro/cart/55534556873052:1,https://www.h3collection.ro/cart/55534556873052:1?checkout
+compleu-h38,Compleu H38,m,gray,H38MGRI,55534556873052,true,https://www.h3collection.ro/cart/55534556873052:1,https://www.h3collection.ro/cart/55534556873052:1?checkout
 compleu-h38,Compleu H38,l,gray,H38LGRI,55534556905820,true,https://www.h3collection.ro/cart/55534556905820:1,https://www.h3collection.ro/cart/55534556905820:1?checkout
 compleu-h38,Compleu H38,xl,gray,H38XLGRI,55534556938588,false,https://www.h3collection.ro/cart/55534556938588:1,https://www.h3collection.ro/cart/55534556938588:1?checkout
 compleu-h38,Compleu H38,2xl,gray,H382XLGRI,55534556971356,false,https://www.h3collection.ro/cart/55534556971356:1,https://www.h3collection.ro/cart/55534556971356:1?checkout
@@ -159,7 +159,7 @@ compleu-h44,THE BRAVOIRE SET H44,xs,brown,H44XSMARO,55849712189788,true,https://
 compleu-h44,THE BRAVOIRE SET H44,s,brown,H44SMARO,55849712222556,true,https://www.h3collection.ro/cart/55849712222556:1,https://www.h3collection.ro/cart/55849712222556:1?checkout
 compleu-h44,THE BRAVOIRE SET H44,m,brown,H44MMARO,55849712255324,false,https://www.h3collection.ro/cart/55849712255324:1,https://www.h3collection.ro/cart/55849712255324:1?checkout
 compleu-h44,THE BRAVOIRE SET H44,l,brown,H44LMARO,55849712288092,true,https://www.h3collection.ro/cart/55849712288092:1,https://www.h3collection.ro/cart/55849712288092:1?checkout
-compleu-h44,THE BRAVOIRE SET H44,xl,brown,H44XLMARO,55849712320860,false,https://www.h3collection.ro/cart/55849712320860:1,https://www.h3collection.ro/cart/55849712320860:1?checkout
+compleu-h44,THE BRAVOIRE SET H44,xl,brown,H44XLMARO,55849712320860,true,https://www.h3collection.ro/cart/55849712320860:1,https://www.h3collection.ro/cart/55849712320860:1?checkout
 compleu-h44,THE BRAVOIRE SET H44,2xl,brown,H442XLMARO,55849712353628,true,https://www.h3collection.ro/cart/55849712353628:1,https://www.h3collection.ro/cart/55849712353628:1?checkout
 compleu-h44,THE BRAVOIRE SET H44,xs,negru,H44xsNEGRU,56132480237916,true,https://www.h3collection.ro/cart/56132480237916:1,https://www.h3collection.ro/cart/56132480237916:1?checkout
 compleu-h44,THE BRAVOIRE SET H44,s,negru,H44sNEGRU,56132480270684,false,https://www.h3collection.ro/cart/56132480270684:1,https://www.h3collection.ro/cart/56132480270684:1?checkout
@@ -168,8 +168,8 @@ compleu-h44,THE BRAVOIRE SET H44,l,negru,H44LNEGRU,56132480336220,true,https://w
 compleu-h44,THE BRAVOIRE SET H44,xl,negru,H44XlNEGRU,56132480368988,false,https://www.h3collection.ro/cart/56132480368988:1,https://www.h3collection.ro/cart/56132480368988:1?checkout
 compleu-h44,THE BRAVOIRE SET H44,2xl,negru,H442xlNEGRU,56132480401756,true,https://www.h3collection.ro/cart/56132480401756:1,https://www.h3collection.ro/cart/56132480401756:1?checkout
 compleu-h45,THE VENTO SET H45,xs,beige,H45XSBEIGE,55849771598172,true,https://www.h3collection.ro/cart/55849771598172:1,https://www.h3collection.ro/cart/55849771598172:1?checkout
-compleu-h45,THE VENTO SET H45,s,beige,H45SBEIGE,55849771630940,false,https://www.h3collection.ro/cart/55849771630940:1,https://www.h3collection.ro/cart/55849771630940:1?checkout
-compleu-h45,THE VENTO SET H45,m,beige,H45MBEIGE,55849771663708,true,https://www.h3collection.ro/cart/55849771663708:1,https://www.h3collection.ro/cart/55849771663708:1?checkout
+compleu-h45,THE VENTO SET H45,s,beige,H45SBEIGE,55849771630940,true,https://www.h3collection.ro/cart/55849771630940:1,https://www.h3collection.ro/cart/55849771630940:1?checkout
+compleu-h45,THE VENTO SET H45,m,beige,H45MBEIGE,55849771663708,false,https://www.h3collection.ro/cart/55849771663708:1,https://www.h3collection.ro/cart/55849771663708:1?checkout
 compleu-h45,THE VENTO SET H45,l,beige,H45LBEIGE,55849771696476,false,https://www.h3collection.ro/cart/55849771696476:1,https://www.h3collection.ro/cart/55849771696476:1?checkout
 compleu-h45,THE VENTO SET H45,xl,beige,H45XLBEIGE,55849771729244,false,https://www.h3collection.ro/cart/55849771729244:1,https://www.h3collection.ro/cart/55849771729244:1?checkout
 compleu-h45,THE VENTO SET H45,2xl,beige,H452XLBEIGE,55849771762012,true,https://www.h3collection.ro/cart/55849771762012:1,https://www.h3collection.ro/cart/55849771762012:1?checkout
@@ -187,7 +187,7 @@ compleu-h45,THE VENTO SET H45,xl,burgundy,H45XLBurgundy,55849772122460,true,http
 compleu-h45,THE VENTO SET H45,2xl,burgundy,H452XLBurgundy,55849772155228,false,https://www.h3collection.ro/cart/55849772155228:1,https://www.h3collection.ro/cart/55849772155228:1?checkout
 compleu-h45,THE VENTO SET H45,xs,green,H45XSverde,56002611183964,true,https://www.h3collection.ro/cart/56002611183964:1,https://www.h3collection.ro/cart/56002611183964:1?checkout
 compleu-h45,THE VENTO SET H45,s,green,H45Sverde,56002611216732,true,https://www.h3collection.ro/cart/56002611216732:1,https://www.h3collection.ro/cart/56002611216732:1?checkout
-compleu-h45,THE VENTO SET H45,m,green,H45mverde,56002611249500,true,https://www.h3collection.ro/cart/56002611249500:1,https://www.h3collection.ro/cart/56002611249500:1?checkout
+compleu-h45,THE VENTO SET H45,m,green,H45mverde,56002611249500,false,https://www.h3collection.ro/cart/56002611249500:1,https://www.h3collection.ro/cart/56002611249500:1?checkout
 compleu-h45,THE VENTO SET H45,l,green,H45Lverde,56002611282268,false,https://www.h3collection.ro/cart/56002611282268:1,https://www.h3collection.ro/cart/56002611282268:1?checkout
 compleu-h45,THE VENTO SET H45,xl,green,H45XLverde,56002611315036,true,https://www.h3collection.ro/cart/56002611315036:1,https://www.h3collection.ro/cart/56002611315036:1?checkout
 compleu-h45,THE VENTO SET H45,2xl,green,H452XLverde,56002611347804,true,https://www.h3collection.ro/cart/56002611347804:1,https://www.h3collection.ro/cart/56002611347804:1?checkout
@@ -325,8 +325,8 @@ compleu-h52-1,THE ELVANO SET H52,xl,green,H52XLVERDE,56479740559708,true,https:/
 compleu-h52-1,THE ELVANO SET H52,2xl,green,H522XLVERDE,56479740592476,true,https://www.h3collection.ro/cart/56479740592476:1,https://www.h3collection.ro/cart/56479740592476:1?checkout
 compleu-h52-1,THE ELVANO SET H52,xs,gray,H52XSGRI,56479740625244,false,https://www.h3collection.ro/cart/56479740625244:1,https://www.h3collection.ro/cart/56479740625244:1?checkout
 compleu-h52-1,THE ELVANO SET H52,s,gray,H52SGRI,56479740658012,false,https://www.h3collection.ro/cart/56479740658012:1,https://www.h3collection.ro/cart/56479740658012:1?checkout
-compleu-h52-1,THE ELVANO SET H52,m,gray,H52MGRI,56479740690780,true,https://www.h3collection.ro/cart/56479740690780:1,https://www.h3collection.ro/cart/56479740690780:1?checkout
-compleu-h52-1,THE ELVANO SET H52,l,gray,H52LGRI,56479740723548,false,https://www.h3collection.ro/cart/56479740723548:1,https://www.h3collection.ro/cart/56479740723548:1?checkout
+compleu-h52-1,THE ELVANO SET H52,m,gray,H52MGRI,56479740690780,false,https://www.h3collection.ro/cart/56479740690780:1,https://www.h3collection.ro/cart/56479740690780:1?checkout
+compleu-h52-1,THE ELVANO SET H52,l,gray,H52LGRI,56479740723548,true,https://www.h3collection.ro/cart/56479740723548:1,https://www.h3collection.ro/cart/56479740723548:1?checkout
 compleu-h52-1,THE ELVANO SET H52,xl,gray,H52XLGRI,56479740756316,false,https://www.h3collection.ro/cart/56479740756316:1,https://www.h3collection.ro/cart/56479740756316:1?checkout
 compleu-h52-1,THE ELVANO SET H52,2xl,gray,H522XLGRI,56479740789084,false,https://www.h3collection.ro/cart/56479740789084:1,https://www.h3collection.ro/cart/56479740789084:1?checkout
 compleu-h52-1,THE ELVANO SET H52,xs,navy,H52XSBLEUMARIN,56479740821852,true,https://www.h3collection.ro/cart/56479740821852:1,https://www.h3collection.ro/cart/56479740821852:1?checkout
@@ -345,7 +345,7 @@ compleu-h52-1,THE ELVANO SET H52,xs,mustar,H52XSMUSTAR,59250076451164,true,https
 compleu-h52-1,THE ELVANO SET H52,s,mustar,H52SMUSTAR,59250076483932,true,https://www.h3collection.ro/cart/59250076483932:1,https://www.h3collection.ro/cart/59250076483932:1?checkout
 compleu-h52-1,THE ELVANO SET H52,m,mustar,H52MMUSTAR,59250076516700,true,https://www.h3collection.ro/cart/59250076516700:1,https://www.h3collection.ro/cart/59250076516700:1?checkout
 compleu-h52-1,THE ELVANO SET H52,l,mustar,H52LMUSTAR,59250076549468,true,https://www.h3collection.ro/cart/59250076549468:1,https://www.h3collection.ro/cart/59250076549468:1?checkout
-compleu-h52-1,THE ELVANO SET H52,xl,mustar,H52XLMUSTAR,59250076582236,true,https://www.h3collection.ro/cart/59250076582236:1,https://www.h3collection.ro/cart/59250076582236:1?checkout
+compleu-h52-1,THE ELVANO SET H52,xl,mustar,H52XLMUSTAR,59250076582236,false,https://www.h3collection.ro/cart/59250076582236:1,https://www.h3collection.ro/cart/59250076582236:1?checkout
 compleu-h52-1,THE ELVANO SET H52,2xl,mustar,H522XLMUSTAR,59250076615004,true,https://www.h3collection.ro/cart/59250076615004:1,https://www.h3collection.ro/cart/59250076615004:1?checkout
 compleu-h52-1,THE ELVANO SET H52,xs,maro,H52XSMARO,60026555892060,true,https://www.h3collection.ro/cart/60026555892060:1,https://www.h3collection.ro/cart/60026555892060:1?checkout
 compleu-h52-1,THE ELVANO SET H52,s,maro,H52SMARO,60026555924828,true,https://www.h3collection.ro/cart/60026555924828:1,https://www.h3collection.ro/cart/60026555924828:1?checkout
@@ -374,7 +374,7 @@ jacheta-h55,Jacheta H55,2xl,carouri-negre,H552XLCAROURINEGRE,59301608194396,true
 compleu-h58,THE PURE MOTION SET H58,xs,beige,H58XSBEJ,56845780156764,true,https://www.h3collection.ro/cart/56845780156764:1,https://www.h3collection.ro/cart/56845780156764:1?checkout
 compleu-h58,THE PURE MOTION SET H58,s,beige,H58SBEJ,56845780189532,false,https://www.h3collection.ro/cart/56845780189532:1,https://www.h3collection.ro/cart/56845780189532:1?checkout
 compleu-h58,THE PURE MOTION SET H58,m,beige,H58MBEJ,56845780222300,true,https://www.h3collection.ro/cart/56845780222300:1,https://www.h3collection.ro/cart/56845780222300:1?checkout
-compleu-h58,THE PURE MOTION SET H58,l,beige,H58LBEJ,56845780255068,true,https://www.h3collection.ro/cart/56845780255068:1,https://www.h3collection.ro/cart/56845780255068:1?checkout
+compleu-h58,THE PURE MOTION SET H58,l,beige,H58LBEJ,56845780255068,false,https://www.h3collection.ro/cart/56845780255068:1,https://www.h3collection.ro/cart/56845780255068:1?checkout
 compleu-h58,THE PURE MOTION SET H58,xl,beige,H58XLBEJ,56845780287836,true,https://www.h3collection.ro/cart/56845780287836:1,https://www.h3collection.ro/cart/56845780287836:1?checkout
 compleu-h58,THE PURE MOTION SET H58,2xl,beige,H582XLBEJ,56845780320604,true,https://www.h3collection.ro/cart/56845780320604:1,https://www.h3collection.ro/cart/56845780320604:1?checkout
 compleu-h58,THE PURE MOTION SET H58,xs,negru,H58XSNEGRU,56845780353372,true,https://www.h3collection.ro/cart/56845780353372:1,https://www.h3collection.ro/cart/56845780353372:1?checkout
@@ -436,7 +436,7 @@ compleu-h90,Compleu H90,xl,gri-inchis,H90XLGRIINCHIS,59589092049244,true,https:/
 compleu-h90,Compleu H90,xl,olive,H90XLOLIVE,59589107581276,true,https://www.h3collection.ro/cart/59589107581276:1,https://www.h3collection.ro/cart/59589107581276:1?checkout
 compleu-h90,Compleu H90,2xl,bleumarin,H902XLBLEUMARIN,59589092114780,true,https://www.h3collection.ro/cart/59589092114780:1,https://www.h3collection.ro/cart/59589092114780:1?checkout
 compleu-h90,Compleu H90,2xl,gri-inchis,H902XLGRIINCHIS,59589092147548,true,https://www.h3collection.ro/cart/59589092147548:1,https://www.h3collection.ro/cart/59589092147548:1?checkout
-compleu-h90,Compleu H90,2xl,olive,H902XLOLIVE,59589107614044,true,https://www.h3collection.ro/cart/59589107614044:1,https://www.h3collection.ro/cart/59589107614044:1?checkout
+compleu-h90,Compleu H90,2xl,olive,H902XLOLIVE,59589107614044,false,https://www.h3collection.ro/cart/59589107614044:1,https://www.h3collection.ro/cart/59589107614044:1?checkout
 trening-h95,Trening H95,xs,negru,H95XSNEGRU,59683537322332,true,https://www.h3collection.ro/cart/59683537322332:1,https://www.h3collection.ro/cart/59683537322332:1?checkout
 trening-h95,Trening H95,xs,bleumarin,H95XSBLEUMARIN,59683537355100,true,https://www.h3collection.ro/cart/59683537355100:1,https://www.h3collection.ro/cart/59683537355100:1?checkout
 trening-h95,Trening H95,xs,blue,H95XSBLUE,59683537387868,true,https://www.h3collection.ro/cart/59683537387868:1,https://www.h3collection.ro/cart/59683537387868:1?checkout
@@ -454,7 +454,7 @@ trening-h95,Trening H95,s,gri-deschis,H95SGRideschis,59683537748316,true,https:/
 trening-h95,Trening H95,s,verde-inchis,H95SVERDEINCHIS,59683537781084,true,https://www.h3collection.ro/cart/59683537781084:1,https://www.h3collection.ro/cart/59683537781084:1?checkout
 trening-h95,Trening H95,s,albastru,H95SALBASTRU,59683537813852,true,https://www.h3collection.ro/cart/59683537813852:1,https://www.h3collection.ro/cart/59683537813852:1?checkout
 trening-h95,Trening H95,s,gri-melanj,H95SGRIMELANJ,59683537846620,true,https://www.h3collection.ro/cart/59683537846620:1,https://www.h3collection.ro/cart/59683537846620:1?checkout
-trening-h95,Trening H95,s,maro,H95SMARO,59683537879388,false,https://www.h3collection.ro/cart/59683537879388:1,https://www.h3collection.ro/cart/59683537879388:1?checkout
+trening-h95,Trening H95,s,maro,H95SMARO,59683537879388,true,https://www.h3collection.ro/cart/59683537879388:1,https://www.h3collection.ro/cart/59683537879388:1?checkout
 trening-h95,Trening H95,m,negru,H95MNEGRU,59683537912156,true,https://www.h3collection.ro/cart/59683537912156:1,https://www.h3collection.ro/cart/59683537912156:1?checkout
 trening-h95,Trening H95,m,bleumarin,H95MBLEUMARIN,59683537944924,true,https://www.h3collection.ro/cart/59683537944924:1,https://www.h3collection.ro/cart/59683537944924:1?checkout
 trening-h95,Trening H95,m,blue,H95MBLUE,59683537977692,true,https://www.h3collection.ro/cart/59683537977692:1,https://www.h3collection.ro/cart/59683537977692:1?checkout

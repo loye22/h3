@@ -928,7 +928,7 @@
      "color": "negru",
      "sku": "H34MN",
      "id": "55463987609948",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55463987609948:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55463987609948:1"
     },
@@ -1357,7 +1357,7 @@
      "color": "gray",
      "sku": "H38MGRI",
      "id": "55534556873052",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55534556873052:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55534556873052:1"
     },
@@ -1929,7 +1929,7 @@
      "color": "maro",
      "sku": "H95SMARO",
      "id": "59683537879388",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/59683537879388:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59683537879388:1"
     },
@@ -3380,7 +3380,7 @@
      "color": "brown",
      "sku": "H44XLMARO",
      "id": "55849712320860",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55849712320860:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849712320860:1"
     },
@@ -3518,7 +3518,7 @@
      "color": "beige",
      "sku": "H45SBEIGE",
      "id": "55849771630940",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/55849771630940:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771630940:1"
     },
@@ -3527,7 +3527,7 @@
      "color": "beige",
      "sku": "H45MBEIGE",
      "id": "55849771663708",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/55849771663708:1?checkout",
      "cart": "https://www.h3collection.ro/cart/55849771663708:1"
     },
@@ -3689,7 +3689,7 @@
      "color": "green",
      "sku": "H45mverde",
      "id": "56002611249500",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56002611249500:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56002611249500:1"
     },
@@ -5225,7 +5225,7 @@
      "color": "gray",
      "sku": "H52MGRI",
      "id": "56479740690780",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56479740690780:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56479740690780:1"
     },
@@ -5234,7 +5234,7 @@
      "color": "gray",
      "sku": "H52LGRI",
      "id": "56479740723548",
-     "available": false,
+     "available": true,
      "checkout": "https://www.h3collection.ro/cart/56479740723548:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56479740723548:1"
     },
@@ -5405,7 +5405,7 @@
      "color": "mustar",
      "sku": "H52XLMUSTAR",
      "id": "59250076582236",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59250076582236:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59250076582236:1"
     },
@@ -5605,7 +5605,7 @@
      "color": "beige",
      "sku": "H58LBEJ",
      "id": "56845780255068",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/56845780255068:1?checkout",
      "cart": "https://www.h3collection.ro/cart/56845780255068:1"
     },
@@ -6281,7 +6281,7 @@
      "color": "olive",
      "sku": "H902XLOLIVE",
      "id": "59589107614044",
-     "available": true,
+     "available": false,
      "checkout": "https://www.h3collection.ro/cart/59589107614044:1?checkout",
      "cart": "https://www.h3collection.ro/cart/59589107614044:1"
     }

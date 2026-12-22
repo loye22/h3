@@ -1,4 +1,5 @@
-/* The hanging rail: pieces hang in profile, hover turns one to the front, click opens it. */
+/* The hanging rail: pieces hang in profile, hover turns one to the front, click opens it.
+   On touch screens (no hover) the piece in the middle turns to the front by itself and the rail settles with one piece centred. */
 import { $, esc, wrapN } from "./util.js";
 import { t } from "./i18n.js";
 
@@ -10,12 +11,19 @@ export function createRail(stage, { onOpen, sound }) {
   empty.className = "dl-empty";
   empty.hidden = true;
   stage.append(empty);
-  stage.style.setProperty("--w", "clamp(200px, 17vw, 270px)");
   stage.style.setProperty("--dl-reach", "1.55");
+
+  const touchMq = matchMedia("(hover: none), (pointer: coarse)"), narrowMq = matchMedia("(max-width: 700px)");
+  const touchMode = () => touchMq.matches;
+  const hangerWidth = () => (narrowMq.matches ? "clamp(260px, 82vw, 340px)" : "clamp(200px, 17vw, 270px)"); // phones: the piece in focus fills most of the width
+  stage.style.setProperty("--w", hangerWidth());
+  stage.classList.toggle("dl-touch", touchMode());
 
   const spacing = () => W * 0.46;
   const measure = () => { W = items[0]?.el.offsetWidth || 330; VW = stage.clientWidth; dirty = true; };
   addEventListener("resize", measure);
+  narrowMq.addEventListener("change", () => { stage.style.setProperty("--w", hangerWidth()); measure(); });
+  touchMq.addEventListener("change", () => { stage.classList.toggle("dl-touch", touchMode()); hover = -1; applyHover(); });
 
   const build = (k) => {
     const p = list[k % list.length], m = p.models[0];
@@ -45,24 +53,44 @@ export function createRail(stage, { onOpen, sound }) {
     measure();
   }
 
+  /** how far the first neighbour hangs from the middle: as far as the layout allows, but never off the screen, so people see there is more on each side */
+  const nearStep = () => Math.max(W * 0.42, Math.min(W * 0.8, VW / 2 - W * 0.17 - 10));
+
+  /** where hanger k is drawn (px from the middle). The neighbours of the piece that is turned to the front step aside for it. */
+  const xOf = (k) => {
+    const d = wrapN(k - pos, K);
+    let x = d * spacing();
+    if (touchMode()) { // the piece nearest the middle is turned to the front; its neighbours hang in profile (90°), close enough to stay on screen
+      const a = Math.abs(d), near = nearStep();
+      x = Math.sign(d) * (a <= 1 ? a * near : near + (a - 1) * spacing());
+    } else if (hover >= 0 && k !== hover) {
+      const dh = wrapN(k - hover, K), a = Math.abs(dh);
+      if (a <= 4) x += Math.sign(dh) * W * 0.34 * (1 - (a - 1) / 4);
+    }
+    return x;
+  };
+
   const layout = (moving) => {
-    const sp = spacing();
+    const touch = touchMode();
     items.forEach((it, k) => {
-      let x = wrapN(k - pos, K) * sp;
-      if (hover >= 0 && k !== hover) { // neighbours step aside for the open piece
-        const dh = wrapN(k - hover, K), a = Math.abs(dh);
-        if (a <= 4) x += Math.sign(dh) * W * 0.34 * (1 - (a - 1) / 4);
-      }
+      const x = xOf(k);
       it.el.style.visibility = Math.abs(x) > VW / 2 + W / 2 ? "hidden" : "";
       it.el.style.transition = moving ? "none" : "transform .5s cubic-bezier(.2,.75,.25,1)";
       it.el.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`;
-      it.el.style.zIndex = k === hover ? "30" : "10";
+      if (touch) { // turns to the front as it reaches the middle, back to profile as it leaves
+        const a = Math.abs(wrapN(k - pos, K)), f = Math.max(0, Math.min(1, 1 - a * 2.2)), front = f > 0.5;
+        it.frontCard.style.opacity = f.toFixed(3);
+        it.sideCard.style.opacity = (1 - f).toFixed(3);
+        if (front !== it.front_) { it.front_ = front; it.hook.src = front ? it.front : it.side; }
+        it.el.style.zIndex = a < 0.5 ? "30" : "10";
+      } else it.el.style.zIndex = k === hover ? "30" : "10";
     });
   };
 
   const applyHover = () => {
     items.forEach((it, k) => {
       const on = k === hover;
+      it.front_ = undefined;
       it.el.classList.toggle("is-hover", on);
       it.frontCard.style.opacity = on ? "1" : "0";
       it.sideCard.style.opacity = on ? "0" : "1";
@@ -75,6 +103,11 @@ export function createRail(stage, { onOpen, sound }) {
 
   const hoverAt = (clientX) => {
     const r = stage.getBoundingClientRect(), x = clientX - r.left - r.width / 2, sp = spacing();
+    if (touchMode()) { // the hanger drawn nearest to the finger
+      let best = 0, dist = Infinity;
+      items.forEach((_, k) => { const d = Math.abs(x - xOf(k)); if (d < dist) { dist = d; best = k; } });
+      return best;
+    }
     if (hover >= 0 && Math.abs(x - wrapN(hover - pos, K) * sp) < W * 0.3) return hover;
     return ((Math.round(x / sp + pos) % K) + K) % K;
   };
@@ -82,6 +115,11 @@ export function createRail(stage, { onOpen, sound }) {
   const tick = () => {
     if (K) {
       if (!drag && vel) { pos += vel; vel *= 0.93; if (Math.abs(vel) < 0.0015) vel = 0; }
+      if (touchMode() && !drag && Math.abs(vel) < 0.02) { // settle: the piece nearest the middle comes to rest exactly in the middle
+        vel = 0;
+        const target = Math.round(pos), diff = target - pos;
+        pos = Math.abs(diff) > 0.0005 ? pos + diff * 0.16 : target;
+      }
       const slot = Math.floor(pos); // one soft click every time a hanger passes
       if (slot !== lastSlot) { lastSlot = slot; sound.tick(0.4 + Math.min(0.6, Math.abs(vel) * 4)); }
       if (pos !== drawn || dirty) { layout(pos !== drawn); drawn = pos; dirty = false; }
@@ -99,9 +137,9 @@ export function createRail(stage, { onOpen, sound }) {
     if (drag) {
       const dx = e.clientX - drag.last;
       drag.last = e.clientX; drag.moved += Math.abs(dx);
-      if (drag.moved > 6) setHover(-1);
+      if (drag.moved > 6 && !touchMode()) setHover(-1);
       pos -= dx / spacing(); vel = -dx / spacing();
-    } else if (K && e.pointerType === "mouse") setHover(hoverAt(e.clientX));
+    } else if (K && e.pointerType === "mouse" && !touchMode()) setHover(hoverAt(e.clientX));
   });
   stage.addEventListener("pointerleave", (e) => { if (!drag && e.pointerType === "mouse") setHover(-1); });
   const release = (e, cancelled) => {
