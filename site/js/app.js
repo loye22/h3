@@ -19,7 +19,7 @@ import "./cookies.js";
   fetch("/data/products.json")
     .then((r) => r.json())
     .then((d) => {
-      products = d.products.map((p) => ({ ...p, models: [...p.models].sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
+      products = d.products.map((p) => ({ ...p, url: `${p.url}?utm_source=new-site`, models: [...p.models].sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
       const foot = $(".sh-foot").cloneNode(true);
       foot.addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) closeProduct(); });
       overlay().append(foot);

@@ -2,6 +2,8 @@
 import { fold } from "./util.js";
 
 export const SHOP = "https://www.h3collection.ro";
+/** Labels orders coming from this site (Shopify order page, cart attributes). Nothing is stored on the device. */
+const TAG = "attributes[source]=new-site";
 const norm = (s) => fold(s).replace(/[^a-z0-9]+/g, "");
 const COLOR_ALIAS = { bej: "beige" }; // Shopify says BEJ, the product sheet says beige
 const aliases = (c) => [c, COLOR_ALIAS[c], ...Object.keys(COLOR_ALIAS).filter((k) => COLOR_ALIAS[k] === c)].filter(Boolean);
@@ -35,8 +37,8 @@ function mergeLive(p, js) {
     if (!m) continue;
     v.id = String(m.id);
     v.available = !!m.available;
-    v.cart = `${SHOP}/cart/${m.id}:1`;
-    v.checkout = `${SHOP}/cart/${m.id}:1?checkout`;
+    v.cart = `${SHOP}/cart/${m.id}:1?${TAG}`;
+    v.checkout = `${SHOP}/cart/${m.id}:1?checkout&${TAG}`;
   }
 }
 
@@ -85,5 +87,5 @@ export const cart = {
     return () => { lines.splice(Math.min(at, lines.length), 0, line); save(); }; // undo
   },
   /** one permalink for the whole cart: /cart/ID:QTY,ID:QTY[?checkout] */
-  link(checkout = false) { return `${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}${checkout ? "?checkout" : ""}`; },
+  link(checkout = false) { return `${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}?${checkout ? "checkout&" : ""}${TAG}`; },
 };
