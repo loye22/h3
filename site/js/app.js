@@ -6,6 +6,7 @@ import { initChrome } from "./chrome.js";
 import { sound } from "./sound.js";
 import { flyToCart, preloadBag } from "./fly.js";
 import { t } from "./i18n.js";
+import "./cookies.js";
 
 (() => {
   "use strict";

@@ -1,5 +1,17 @@
 // Magyar fordítás. A kulcs a román eredeti szöveg.
 export default {
+  "Cookie-uri": "Sütik",
+  "Cookie-uri și stocare locală": "Sütik és helyi tárolás",
+  "Acest site nu folosește cookie-uri de analiză sau publicitate. Păstrează în browserul tău doar următoarele, necesare pentru ce ceri:": "Ez az oldal nem használ elemzési vagy hirdetési sütiket. A böngésződben csak az alábbiakat tárolja, amelyek az általad kért funkciókhoz szükségesek:",
+  "produsele din coș": "a kosárban lévő termékek",
+  "limba aleasă": "a választott nyelv",
+  "sunet pornit sau oprit": "hang be- vagy kikapcsolva",
+  "faptul că ai închis această informare": "hogy bezártad ezt a tájékoztatót",
+  "Rămân până le ștergi din setările browserului.": "Addig maradnak meg, amíg a böngésző beállításaiban nem törlöd őket.",
+  "Pozele și stocul se încarcă de la Shopify, care primește astfel adresa ta IP. La plată treci în magazinul H3, unde se aplică politicile și setările de cookie-uri de acolo.": "A képek és a készlet a Shopifytól töltődnek be, amely így megkapja az IP-címedet. Fizetéskor a H3 webáruházba lépsz át, ahol az ottani szabályzatok és sütibeállítások érvényesek.",
+  "Folosim doar stocarea necesară pentru coș și preferințe. Fără urmărire sau publicitate.": "Csak a kosárhoz és a beállításokhoz szükséges tárolást használjuk. Nincs követés vagy reklám.",
+  "Detalii": "Részletek",
+  "Am înțeles": "Rendben",
   // oldal és menü
   "H3 Collection · Noua colecție": "H3 Collection · Az új kollekció",
   "H3 Collection: piese în 3D, poze pe model și video, cu cumpărare directă.": "H3 Collection: 3D-s darabok, modellfotók és videók, közvetlen vásárlással.",

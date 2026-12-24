@@ -1,0 +1,8 @@
+.h3 .ck-notice{position:fixed;z-index:1000;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:420px;padding:14px 16px;background:var(--dl-wall);color:var(--dl-ink);border:1px solid var(--dl-line);border-radius:10px;box-shadow:0 12px 30px #46321938;font-size:14px;line-height:1.45}
+.h3 .ck-notice p{margin:0 0 10px}
+.h3 .ck-notice div{display:flex;justify-content:flex-end;gap:12px}
+.h3 .ck-btn{min-height:44px;padding:0 20px;border:0;border-radius:6px;background:var(--dl-ink);color:var(--dl-wall);font:inherit;font-weight:600;cursor:pointer}
+.h3 .ck-link{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.h3 .ck-dialog{width:min(480px,calc(100% - 24px));max-height:85svh;overflow:auto;padding:22px;border:1px solid var(--dl-line);border-radius:10px;background:var(--dl-wall);color:var(--dl-ink);font-size:14px;line-height:1.5}
+.h3 .ck-dialog::backdrop{background:var(--dl-scrim)}
+.h3 .ck-dialog h2{margin:0 0 10px;font:400 26px/1.15 var(--dl-display)}

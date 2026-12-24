@@ -1,5 +1,17 @@
 // Български превод. Ключът е оригиналният румънски текст.
 export default {
+  "Cookie-uri": "Бисквитки",
+  "Cookie-uri și stocare locală": "Бисквитки и локално съхранение",
+  "Acest site nu folosește cookie-uri de analiză sau publicitate. Păstrează în browserul tău doar următoarele, necesare pentru ce ceri:": "Този сайт не използва бисквитки за анализ или реклама. Пази в браузъра ви само следното, необходимо за това, което заявявате:",
+  "produsele din coș": "продуктите в количката",
+  "limba aleasă": "избрания език",
+  "sunet pornit sau oprit": "включен или изключен звук",
+  "faptul că ai închis această informare": "че сте затворили това съобщение",
+  "Rămân până le ștergi din setările browserului.": "Остават, докато не ги изтриете от настройките на браузъра.",
+  "Pozele și stocul se încarcă de la Shopify, care primește astfel adresa ta IP. La plată treci în magazinul H3, unde se aplică politicile și setările de cookie-uri de acolo.": "Снимките и наличностите се зареждат от Shopify, който така получава вашия IP адрес. При плащане преминавате в магазина H3, където важат тамошните политики и настройки за бисквитки.",
+  "Folosim doar stocarea necesară pentru coș și preferințe. Fără urmărire sau publicitate.": "Използваме само съхранение, необходимо за количката и предпочитанията. Без проследяване и реклами.",
+  "Detalii": "Подробности",
+  "Am înțeles": "Разбрах",
   // страница и меню
   "H3 Collection · Noua colecție": "H3 Collection · Новата колекция",
   "H3 Collection: piese în 3D, poze pe model și video, cu cumpărare directă.": "H3 Collection: 3D модели на дрехите, снимки върху модел и видео, с директно пазаруване.",
