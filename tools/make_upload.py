@@ -12,16 +12,20 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 OUT = ROOT / "h3-upload.zip"
 
-print("1/2  Fetching Shopify variant ids and stock ...")
+FAST = "--fast" in sys.argv   # python tools/make_upload.py --fast  -> only make the zip (no Shopify)
+print("1/2  Fetching Shopify variant ids and stock ..." if not FAST else "1/2  Skipped (--fast)")
 try:
+    if FAST: raise SystemExit
     subprocess.run([sys.executable, str(ROOT / "tools" / "enrich_checkout.py")], check=True, timeout=600)
     subprocess.run([sys.executable, str(ROOT / "tools" / "apply_links.py")], check=True, timeout=60)
+except SystemExit:
+    pass
 except Exception as e:
     print(f"     !! could not reach Shopify ({e}). The zip is still made, but the cart will rely on live data only.")
 links = ROOT / "data" / "checkout_links.csv"
 if links.exists() and len(links.read_text(encoding="utf-8-sig").splitlines()) < 2:
     links.unlink()  # an empty result (offline) must not be kept
-if not links.exists():
+if not links.exists() and not FAST:
     print("     Shopify did not answer. Copying the ids from the site that is already online instead ...")
     try:
         subprocess.run([sys.executable, str(ROOT / "tools" / "links_from_live.py")], check=True, timeout=120)
