@@ -46,6 +46,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         try:
             if u.path == "/dashboard/api/categories":
                 d = json.loads(raw); return self._json({"categories": dash.set_categories(d["handle"], d["categories"])})
+            if u.path == "/dashboard/api/menu":
+                d = json.loads(raw); return self._json(dash.set_menu(d["key"], d.get("handle")))
             if u.path == "/dashboard/api/featured":
                 d = json.loads(raw); return self._json({"featured": dash.set_featured(d["handle"], d["featured"])})
             if u.path == "/dashboard/api/add-model":
@@ -64,6 +66,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             body = open(os.path.join(HERE, "dashboard", "index.html"), "rb").read()
             self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body))); self.end_headers(); return self.wfile.write(body)
+        if path == "/dashboard/api/menu":
+            return self._json(dash.get_menu())
         if path == "/dashboard/api/products":
             return self._json(dash.products())
         m = re.fullmatch(r"/api/product/([a-z0-9-]+)", self.path.split("?")[0])

@@ -122,7 +122,9 @@ In "Pe model" and on the product page, choosing a colour now switches the 3D pie
 Run `python server.py` (or start-windows.bat) and open **http://localhost:8000/dashboard/**.
 Tick Cămăși / Jachete / Pantaloni per product, filter "With 3D", and replace Front / Side / Back (and the model photo) for each model separately. Changes are saved straight into `site/data/products.json` and `site/media/`. It only works on your own computer; the `dashboard/` folder is not part of `site/`, so it is never published. After editing, upload `site/` again.
 
-## Update v2026.12.30-4: Compleuri + Featured
+## Update v2026.12.30-5: Compleuri + Featured
 
 - **New category "Compleuri"** (sets): menu, "Noua colecție" index, search (compleu, set, ensemble, szett, комплект...) and the dashboard. Hungarian: Szettek, Bulgarian: Комплекти. Products whose name starts with "Compleu" were put in it; change it per product in the dashboard.
 - **Featured (★)**: tick it on a product (it needs a 3D model) and it is always the first piece on the 3D rail, on desktop and mobile. People can still scroll through the others. Several featured products come first, in the normal order. Use the "Featured" filter in the dashboard to see them.
+
+- **Mobile menu pictures** (v2026.12.30-5): in the dashboard, open "Mobile menu pictures" and choose which piece's picture each filter (All, Jachete, Camasi, Pantaloni, Compleuri) shows in the phone menu. "Automatic" = the first piece.

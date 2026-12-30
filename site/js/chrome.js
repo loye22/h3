@@ -14,7 +14,7 @@ const labelOf = (id) => t(CATEGORIES.find((c) => c.id === id)?.label);
 const labelsOf = (id) => { const l = CATEGORIES.find((c) => c.id === id)?.label; return `${l} ${t(l)}`; }; // search finds a category by its Romanian or its translated name
 const art = (p) => p.models[0]?.front || p.photo?.src || p.image || "";
 
-export function initChrome({ products, onCategory, openProduct, sound }) {
+export function initChrome({ products, onCategory, openProduct, sound, menu = {} }) {
   let cat = "all";
   /* the pieces with a 3D model; the ones marked "Featured" in the dashboard come first (the rail always opens on the first one) */
   const in3d = (id) => products.filter((p) => p.models.length && (id === "all" || p.categories.includes(id))).sort((a, b) => !!b.featured - !!a.featured);
@@ -224,7 +224,7 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
     const { el, close } = mount("sh-menu", `<div class="sh-menu-top"><span>${t("Meniu")}</span><button type="button" class="sh-x" aria-label="${t("Închide")}">×</button></div>
       <button type="button" class="sh-menu-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6"></circle><path d="m12.8 12.8 4.4 4.4"></path></svg>${t("Caută: jachetă, negru, L…")}</button>
       <ul>${[{ id: "all", label: "Toată colecția" }, ...CATEGORIES].map((c, i) => {
-        const first = in3d(c.id)[0];
+        const first = products.find((p) => p.handle === menu[c.id] && p.models.length) || in3d(c.id)[0]; // the picture chosen in the dashboard, else the first piece
         return `<li style="--i:${i}"><button type="button" data-go="${c.id}"><span class="sh-menu-word">${t(c.label)}</span><small>${in3d(c.id).length}</small>${first ? `<span class="sh-menu-art" aria-hidden="true"><img src="${esc(art(first))}" alt=""></span>` : ""}</button></li>`;
       }).join("")}</ul>
       <button type="button" class="sh-menu-bag">${t("Coșul tău")} ${cart.count ? `(${cart.count})` : ""}</button>`);

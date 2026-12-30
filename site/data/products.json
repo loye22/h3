@@ -613,7 +613,7 @@
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.23_PM_4.jpg?v=1791893226",
-   "featured": true
+   "featured": false
   },
   {
    "handle": "pantaloni-casual-h3010",
@@ -712,7 +712,7 @@
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Tailored_Black_Trousers_on_Stone_Pavement.png?v=1791968147",
-   "featured": true
+   "featured": false
   },
   {
    "handle": "compleu-h30093",
@@ -1084,7 +1084,7 @@
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_9_2026_10_52_59_AM.png?v=1791893032",
-   "featured": true
+   "featured": false
   },
   {
    "handle": "compleu-h37",
@@ -1531,7 +1531,7 @@
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.25_PM_1.jpg?v=1791892932",
-   "featured": true
+   "featured": false
   },
   {
    "handle": "jacheta-h55",
@@ -1719,7 +1719,7 @@
    ],
    "lookOrder": 1,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/Untitled_design_35.png?v=1791891852",
-   "featured": true
+   "featured": false
   },
   {
    "handle": "trening-h95",

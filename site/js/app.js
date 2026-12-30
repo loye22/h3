@@ -15,9 +15,11 @@ import { t } from "./i18n.js";
   let products = [], rail = null, chrome = null;
   const landing = new URL(location.href).searchParams;   // the link this visit started with (the page set-up below closes any open product)
 
+  let menu = {};   // which piece's picture each mobile-menu filter shows (dashboard > "Mobile menu pictures")
   fetch("/data/products.json")
     .then((r) => r.json())
-    .then((d) => {
+    .then(async (d) => {
+      menu = d.menu || await fetch("/data/menu.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
       products = d.products.map((p) => ({ ...p, models: p.models.filter((m) => m.front || m.side).sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
       const foot = $(".sh-foot").cloneNode(true);
       foot.addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) closeProduct(); });
@@ -78,7 +80,7 @@ import { t } from "./i18n.js";
 
   function initStorefront() {
     rail = createRail($("#stage"), { onOpen: goToProduct, sound });
-    chrome = initChrome({ products, onCategory: showCategory, openProduct: goToProduct, sound });
+    chrome = initChrome({ products, onCategory: showCategory, openProduct: goToProduct, sound, menu });
     showCategory("all");
     $("#stage").addEventListener("click", (e) => { if (e.target.closest("[data-cat-all]")) chrome.setCategory("all"); });
     $(".pd-close").addEventListener("click", closeProduct);

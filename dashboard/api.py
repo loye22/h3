@@ -125,3 +125,30 @@ def set_featured(handle, on):
     p["featured"] = bool(on)
     _save(d)
     return p["featured"]
+
+
+MENU = SITE / "data" / "menu.json"
+MENU_KEYS = ("all", *CATS)
+
+
+def get_menu():
+    try:
+        return json.loads(MENU.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def set_menu(key, handle):
+    """Which product's picture a mobile-menu filter shows. Empty handle = automatic (first piece)."""
+    if key not in MENU_KEYS:
+        raise ValueError("Unknown filter")
+    m = get_menu()
+    if handle:
+        p = _find(_load(), handle)
+        if not p["models"]:
+            raise ValueError("That product has no 3D picture")
+        m[key] = handle
+    else:
+        m.pop(key, None)
+    MENU.write_text(json.dumps(m, indent=1), encoding="utf-8")
+    return m
