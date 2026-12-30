@@ -201,29 +201,29 @@
     {
      "label": "Beige",
      "color": "beige",
-     "side": "media/H112/bej_side.webp",
-     "front": "media/H112/bej_front.webp",
-     "back": "media/H112/bej_back.webp",
-     "apex": 0.07,
-     "apexSide": 0.07
+     "side": "media/H112/beige_side-22d54312.webp",
+     "front": "media/H112/beige_front-cc43c245.webp",
+     "back": "media/H112/beige_back-aaa2b694.webp",
+     "apex": 0.073,
+     "apexSide": 0.073
     },
     {
      "label": "Black",
      "color": "black",
-     "front": "media/H112/black_front.webp",
-     "back": "media/H112/black_back.webp",
-     "side": "media/H112/black_side.webp",
-     "apex": 0.07,
-     "apexSide": 0.07
+     "front": "media/H112/black_front-da4d65ae.webp",
+     "back": "media/H112/black_back-175bfedc.webp",
+     "side": "media/H112/black_side-b0a1221d.webp",
+     "apex": 0.073,
+     "apexSide": 0.073
     },
     {
      "label": "White",
      "color": "white",
-     "side": "media/H112/white_side.webp",
-     "back": "media/H112/white_back.webp",
-     "front": "media/H112/white_front.webp",
-     "apex": 0.07,
-     "apexSide": 0.07
+     "side": "media/H112/white_side-957a587a.webp",
+     "back": "media/H112/white_back-f6baf9f3.webp",
+     "front": "media/H112/white_front-1192af5d.webp",
+     "apex": 0.073,
+     "apexSide": 0.073
     }
    ],
    "photo": {
@@ -233,7 +233,7 @@
    },
    "video": "media/H112/v.mp4",
    "poster": "media/H112/poster.jpg",
-   "apex": 0.07,
+   "apex": 0.073,
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
@@ -1167,10 +1167,10 @@
     {
      "label": "Sus",
      "color": null,
-     "front": "media/H37/top_front.webp",
+     "front": "media/H37/sus_front-aa3885eb.webp",
      "side": "media/H37/top_side.webp",
      "back": "media/H37/top_back.webp",
-     "apex": 0.115,
+     "apex": 0.051,
      "apexSide": 0.083
     }
    ],
