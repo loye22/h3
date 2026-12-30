@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Tiny local web server for the H3 site. Run: python server.py"""
-import http.server, socketserver, mimetypes, os, re, subprocess, sys, time, threading, urllib.request, webbrowser
+import json, http.server, socketserver, mimetypes, os, re, subprocess, sys, time, threading, urllib.request, webbrowser
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "dashboard"))
+import api as dash
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 mimetypes.add_type("image/webp", ".webp")
@@ -31,7 +34,36 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
         super().end_headers()
+    def _json(self, obj, code=200):
+        body = json.dumps(obj).encode()
+        self.send_response(code); self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
+
+    def do_POST(self):  # dashboard actions (this server only listens on your own computer)
+        from urllib.parse import urlparse, parse_qs
+        u = urlparse(self.path); q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        raw = self.rfile.read(int(self.headers.get("Content-Length") or 0))
+        try:
+            if u.path == "/dashboard/api/categories":
+                d = json.loads(raw); return self._json({"categories": dash.set_categories(d["handle"], d["categories"])})
+            if u.path == "/dashboard/api/add-model":
+                d = json.loads(raw); dash.add_model(d["handle"], d.get("color"), d.get("label")); return self._json({"ok": True})
+            if u.path == "/dashboard/api/remove-model":
+                d = json.loads(raw); dash.remove_model(d["handle"], d["index"]); return self._json({"ok": True})
+            if u.path == "/dashboard/api/image":
+                return self._json({"src": dash.upload(q["handle"], q["model"], q.get("view", ""), raw)})
+        except Exception as e:
+            return self._json({"error": str(e)}, 400)
+        self.send_error(404)
+
     def do_GET(self):
+        path = self.path.split("?")[0]
+        if path in ("/dashboard", "/dashboard/"):
+            body = open(os.path.join(HERE, "dashboard", "index.html"), "rb").read()
+            self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body))); self.end_headers(); return self.wfile.write(body)
+        if path == "/dashboard/api/products":
+            return self._json(dash.products())
         m = re.fullmatch(r"/api/product/([a-z0-9-]+)", self.path.split("?")[0])
         if not m:
             return super().do_GET()
@@ -79,7 +111,7 @@ def open_server():
 httpd, port = open_server()
 with httpd:
     url = f"http://localhost:{port}/"
-    print(f"\n  H3 site running at {url}\n  Press Ctrl+C to stop.\n")
+    print(f"\n  H3 site running at {url}\n  Dashboard:        {url}dashboard/\n  Press Ctrl+C to stop.\n")
     bake_links()
     threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

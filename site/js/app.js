@@ -18,7 +18,7 @@ import { t } from "./i18n.js";
   fetch("/data/products.json")
     .then((r) => r.json())
     .then((d) => {
-      products = d.products.map((p) => ({ ...p, models: [...p.models].sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
+      products = d.products.map((p) => ({ ...p, models: p.models.filter((m) => m.front || m.side).sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
       const foot = $(".sh-foot").cloneNode(true);
       foot.addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) closeProduct(); });
       overlay().append(foot);

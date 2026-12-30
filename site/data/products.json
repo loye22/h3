@@ -802,8 +802,8 @@
      "color": null,
      "side": "media/H93/top_side.webp",
      "back": "media/H93/top_back.webp",
-     "front": "media/H93/top_front.webp",
-     "apex": 0.125,
+     "front": "media/H93/sus_front-0be6dec2.webp",
+     "apex": 0.103,
      "apexSide": 0.107
     }
    ],
@@ -3096,11 +3096,21 @@
      "cart": null
     }
    ],
-   "models": [],
+   "models": [
+    {
+     "label": "Negru",
+     "color": "negru",
+     "front": "media/H42/negru_front-6ae791e0.webp",
+     "side": "media/H42/negru_side-abeeaab5.webp",
+     "back": "media/H42/negru_back-724893d5.webp",
+     "apex": 0.1,
+     "apexSide": 0.099
+    }
+   ],
    "photo": null,
    "video": null,
    "poster": null,
-   "apex": null,
+   "apex": 0.099,
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_00000000e09c724390e96d9e5eff402a.png?v=1791892676"
@@ -3458,7 +3468,9 @@
    "handle": "compleu-h45",
    "title": "THE VENTO SET H45",
    "code": "H45",
-   "categories": [],
+   "categories": [
+    "camasi"
+   ],
    "url": "https://www.h3collection.ro/products/compleu-h45",
    "sizes": [
     "XS",
@@ -3826,7 +3838,17 @@
      "cart": null
     }
    ],
-   "models": [],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": null,
+     "side": null,
+     "back": null,
+     "apex": null,
+     "apexSide": null
+    }
+   ],
    "photo": null,
    "video": null,
    "poster": null,
@@ -3914,11 +3936,21 @@
      "cart": null
     }
    ],
-   "models": [],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H46/black_front-651647dc.webp",
+     "side": "media/H46/black_side-d2213423.webp",
+     "back": "media/H46/black_back-54c3a7de.webp",
+     "apex": 0.1,
+     "apexSide": 0.099
+    }
+   ],
    "photo": null,
    "video": null,
    "poster": null,
-   "apex": null,
+   "apex": 0.099,
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/ChatGPT_Image_Sep_16_2026_09_35_54_AM.png?v=1791892284"

@@ -117,3 +117,7 @@ In "Pe model" and on the product page, choosing a colour now switches the 3D pie
 - **Search** rewritten: finds "55" or "H55", ignores accents, forgives one typo (pantlon), understands chemise / jaquette / pantalon, shirt / jacket, ing / kabát / nadrág, and shows the price.
 - **Categories**: Django dashboard list has three tick boxes per product (Cămăși / Jachete / Pantaloni) and filters "With 3D", "No category", and one per category. Static site: edit `data/categories.json`.
 - **Pictures** (H37 / H93 front showing the back, H34 negru, H112 zip): the front and back files of those pieces are identical, so they need the right picture. Django dashboard > product > "3D pictures": every colour/piece has its own Front / Side / Back boxes.
+
+## Dashboard (local)
+Run `python server.py` (or start-windows.bat) and open **http://localhost:8000/dashboard/**.
+Tick Cămăși / Jachete / Pantaloni per product, filter "With 3D", and replace Front / Side / Back (and the model photo) for each model separately. Changes are saved straight into `site/data/products.json` and `site/media/`. It only works on your own computer; the `dashboard/` folder is not part of `site/`, so it is never published. After editing, upload `site/` again.

@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>H3 dashboard</title>
+<style>
+:root{--bg:#f6f4f0;--card:#fff;--ink:#1d1a16;--mut:#7a7367;--line:#e3ddd2;--acc:#1d1a16}
+@media(prefers-color-scheme:dark){:root{--bg:#14110e;--card:#1d1915;--ink:#f1ebe0;--mut:#9a9284;--line:#332d26;--acc:#f1ebe0}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,sans-serif}
+header{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);z-index:5}
+h1{font-size:18px;margin:0 8px 0 0}input[type=search]{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-width:200px}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;font:inherit}.pill.on{background:var(--acc);color:var(--bg)}
+main{max-width:1000px;margin:0 auto;padding:16px}.row{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+.top{display:flex;gap:14px;align-items:center;padding:12px;cursor:pointer}.th{width:44px;height:64px;object-fit:contain;background:#0001;border-radius:6px;flex:none}
+.top b{display:block}.top small{color:var(--mut)}.grow{flex:1}.cats label{margin-right:12px;white-space:nowrap;cursor:pointer}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mut)}.tag.on{color:var(--ink)}
+.body{display:none;border-top:1px solid var(--line);padding:14px}.row.open .body{display:block}
+.add{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.add select,.add input{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.set{border:1px solid var(--line);border-radius:10px;padding:10px}.set h3{margin:0 0 8px;font-size:14px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.slot{text-align:center;font-size:12px;color:var(--mut)}
+.box{display:grid;place-items:center;aspect-ratio:2/3;border:1px dashed var(--line);border-radius:8px;cursor:pointer;overflow:hidden;background:#0000000a}.box img{width:100%;height:100%;object-fit:contain}.box input{display:none}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;opacity:0;transition:.2s;pointer-events:none}#toast.on{opacity:1}
+</style></head><body>
+<header><h1>H3 dashboard</h1><input type="search" id="q" placeholder="Search code or name"><div id="pills"></div></header>
+<main id="list"></main><div id="toast"></div>
+<script>
+const CATS=[["camasi","Cămăși (chemise)"],["jachete","Jachete (jaquette)"],["pantaloni","Pantaloni (pantalon)"]];
+const F=[["all","All",()=>1],["with3d","With 3D",p=>p.has3d],["no3d","No 3D",p=>!p.has3d],["nocat","No category",p=>!p.categories.length],
+ ...CATS.map(([k,l])=>["c:"+k,l,p=>p.categories.includes(k)])];
+let all=[],f="all",q="",open=new Set();
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const img=s=>s?"/"+s:"";
+function toast(t){const e=document.getElementById("toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1800)}
+async function load(){all=await (await fetch("/dashboard/api/products")).json();draw()}
+function slot(h,m,view,url){return `<div class="slot"><label class="box">${url?`<img src="${esc(img(url))}?${Date.now()}">`:"+ Upload"}<input type="file" accept="image/*" data-h="${h}" data-m="${m}" data-v="${view}"></label>${view}</div>`}
+function body(p){
+ const sets=p.models.map((m,i)=>`<div class="set"><h3>${esc(m.label||m.color)} <button class="pill" data-rm="${i}" title="Remove this 3D model" style="float:right;padding:1px 9px">×</button></h3><div class="slots">${["front","side","back"].map(v=>slot(p.handle,i,v,m[v])).join("")}</div></div>`).join("");
+ const ph=p.colors.map(c=>{const x=p.photos.find(y=>y.color===c.key);return `<div class="set"><h3>Model photo · ${esc(c.label)}</h3><div class="slots">${slot(p.handle,"photo:"+c.key,"photo",x?.src)}</div></div>`}).join("");
+ return `<p style="color:var(--mut);margin-top:0">${p.models.length?"3D pictures (each model separately). The new picture replaces the old one right away.":"This product has no 3D pictures yet."}</p><div class="sets">${sets}${ph}</div>
+ <div class="add"><b>Add a 3D model</b> <select id="addc"><option value="">— a piece of a set —</option>${p.colors.map(c=>`<option value="${esc(c.key)}">${esc(c.label)}</option>`).join("")}</select>
+ <input id="addl" placeholder="Name (only for a piece, e.g. Top)"><button class="pill on" data-add>+ Add</button></div>`}
+function draw(){
+ document.getElementById("pills").innerHTML=F.map(([k,l,fn])=>`<button class="pill ${k===f?"on":""}" data-f="${k}">${l} ${all.filter(fn).length}</button>`).join(" ");
+ const fn=F.find(x=>x[0]===f)[2],s=q.toLowerCase();
+ document.getElementById("list").innerHTML=all.filter(fn).filter(p=>!s||(p.code+" "+p.title).toLowerCase().includes(s)).map(p=>`<div class="row ${open.has(p.handle)?"open":""}" data-h="${p.handle}">
+  <div class="top" data-toggle><img class="th" src="${esc(img(p.thumb))}" alt=""><div class="grow"><b>${esc(p.code)} · ${esc(p.title)}</b><small>${p.models.length} model(s)</small></div>
+  <span class="tag ${p.has3d?"on":""}">${p.has3d?"3D":"no 3D"}</span>
+  <div class="cats">${CATS.map(([k,l])=>`<label><input type="checkbox" data-cat="${k}" ${p.categories.includes(k)?"checked":""}> ${l.split(" ")[0]}</label>`).join("")}</div></div>
+  <div class="body">${open.has(p.handle)?body(p):""}</div></div>`).join("")||"<p>Nothing found.</p>"}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){f=b.dataset.f;draw();return}
+ if(e.target.closest(".cats")||e.target.closest("input"))return;const t=e.target.closest("[data-toggle]");if(t){const h=t.closest(".row").dataset.h;open.has(h)?open.delete(h):open.add(h);draw()}});
+async function post(u,o){const r=await fetch("/dashboard/api/"+u,{method:"POST",body:JSON.stringify(o)});const j=await r.json();if(!r.ok){toast(j.error||"Error");return false}return true}
+document.addEventListener("click",async e=>{const row=e.target.closest(".row");if(!row)return;const h=row.dataset.h;
+ if(e.target.closest("[data-add]")){if(await post("add-model",{handle:h,color:row.querySelector("#addc").value,label:row.querySelector("#addl").value})){await load();toast("Model added: now upload its pictures")}}
+ const rm=e.target.closest("[data-rm]");if(rm&&confirm("Remove this 3D model and its pictures?")){if(await post("remove-model",{handle:h,index:rm.dataset.rm})){await load();toast("Removed")}}});
+document.getElementById("q").oninput=e=>{q=e.target.value;draw()};
+document.addEventListener("change",async e=>{const el=e.target,h=el.closest(".row")?.dataset.h||el.dataset.h;
+ if(el.dataset.cat){const p=all.find(x=>x.handle===h);const cats=[...el.closest(".cats").querySelectorAll("input:checked")].map(x=>x.dataset.cat);
+  const r=await fetch("/dashboard/api/categories",{method:"POST",body:JSON.stringify({handle:h,categories:cats})});p.categories=(await r.json()).categories;toast("Saved");draw()}
+ else if(el.type==="file"&&el.files[0]){toast("Uploading…");
+  const r=await fetch(`/dashboard/api/image?handle=${encodeURIComponent(el.dataset.h)}&model=${encodeURIComponent(el.dataset.m)}&view=${el.dataset.v}`,{method:"POST",body:el.files[0]});
+  if(!r.ok){toast("Could not save the picture");return}await load();toast("Picture saved")}});
+load();
+</script></body></html>
