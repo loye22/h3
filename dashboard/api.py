@@ -73,7 +73,7 @@ def upload(handle, model, view, raw):
     if model.startswith("photo:"):
         color = model[6:]
         rel = f"media/{p['code']}/model_{re.sub(r'[^a-z0-9-]', '', color) or 'all'}-{tag}.webp"
-        im.convert("RGB").save(SITE / rel, "WEBP", quality=85, method=5)
+        im.save(SITE / rel, "WEBP", quality=85, method=5)   # keep the transparent background
         photos = p.setdefault("photos", [])
         old = next((x for x in photos if x.get("color") == color), None)
         entry = {"color": color, "src": rel, "w": im.width, "h": im.height}
