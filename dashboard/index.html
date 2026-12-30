@@ -20,8 +20,8 @@ main{max-width:1000px;margin:0 auto;padding:16px}.row{background:var(--card);bor
 <header><h1>H3 dashboard</h1><input type="search" id="q" placeholder="Search code or name"><div id="pills"></div></header>
 <main id="list"></main><div id="toast"></div>
 <script>
-const CATS=[["camasi","Cămăși (chemise)"],["jachete","Jachete (jaquette)"],["pantaloni","Pantaloni (pantalon)"]];
-const F=[["all","All",()=>1],["with3d","With 3D",p=>p.has3d],["no3d","No 3D",p=>!p.has3d],["nocat","No category",p=>!p.categories.length],
+const CATS=[["camasi","Cămăși (chemise)"],["jachete","Jachete (jaquette)"],["pantaloni","Pantaloni (pantalon)"],["compleuri","Compleuri (set)"]];
+const F=[["all","All",()=>1],["with3d","With 3D",p=>p.has3d],["feat","Featured",p=>p.featured],["no3d","No 3D",p=>!p.has3d],["nocat","No category",p=>!p.categories.length],
  ...CATS.map(([k,l])=>["c:"+k,l,p=>p.categories.includes(k)])];
 let all=[],f="all",q="",open=new Set();
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -40,17 +40,18 @@ function draw(){
  const fn=F.find(x=>x[0]===f)[2],s=q.toLowerCase();
  document.getElementById("list").innerHTML=all.filter(fn).filter(p=>!s||(p.code+" "+p.title).toLowerCase().includes(s)).map(p=>`<div class="row ${open.has(p.handle)?"open":""}" data-h="${p.handle}">
   <div class="top" data-toggle><img class="th" src="${esc(img(p.thumb))}" alt=""><div class="grow"><b>${esc(p.code)} · ${esc(p.title)}</b><small>${p.models.length} model(s)</small></div>
-  <span class="tag ${p.has3d?"on":""}">${p.has3d?"3D":"no 3D"}</span>
+  <label class="tag ${p.featured?"on":""}" title="Shown first on the 3D rail (needs a 3D model)"><input type="checkbox" data-feat ${p.featured?"checked":""} ${p.has3d?"":"disabled"}> ★ Featured</label> <span class="tag ${p.has3d?"on":""}">${p.has3d?"3D":"no 3D"}</span>
   <div class="cats">${CATS.map(([k,l])=>`<label><input type="checkbox" data-cat="${k}" ${p.categories.includes(k)?"checked":""}> ${l.split(" ")[0]}</label>`).join("")}</div></div>
   <div class="body">${open.has(p.handle)?body(p):""}</div></div>`).join("")||"<p>Nothing found.</p>"}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){f=b.dataset.f;draw();return}
- if(e.target.closest(".cats")||e.target.closest("input"))return;const t=e.target.closest("[data-toggle]");if(t){const h=t.closest(".row").dataset.h;open.has(h)?open.delete(h):open.add(h);draw()}});
+ if(e.target.closest(".cats")||e.target.closest("input")||e.target.closest("label"))return;const t=e.target.closest("[data-toggle]");if(t){const h=t.closest(".row").dataset.h;open.has(h)?open.delete(h):open.add(h);draw()}});
 async function post(u,o){const r=await fetch("/dashboard/api/"+u,{method:"POST",body:JSON.stringify(o)});const j=await r.json();if(!r.ok){toast(j.error||"Error");return false}return true}
 document.addEventListener("click",async e=>{const row=e.target.closest(".row");if(!row)return;const h=row.dataset.h;
  if(e.target.closest("[data-add]")){if(await post("add-model",{handle:h,color:row.querySelector("#addc").value,label:row.querySelector("#addl").value})){await load();toast("Model added: now upload its pictures")}}
  const rm=e.target.closest("[data-rm]");if(rm&&confirm("Remove this 3D model and its pictures?")){if(await post("remove-model",{handle:h,index:rm.dataset.rm})){await load();toast("Removed")}}});
 document.getElementById("q").oninput=e=>{q=e.target.value;draw()};
 document.addEventListener("change",async e=>{const el=e.target,h=el.closest(".row")?.dataset.h||el.dataset.h;
+ if(el.matches("[data-feat]")){const r=await fetch("/dashboard/api/featured",{method:"POST",body:JSON.stringify({handle:h,featured:el.checked})});const j=await r.json();if(!r.ok){toast(j.error);el.checked=false;return}all.find(x=>x.handle===h).featured=j.featured;toast(j.featured?"Featured: shown first":"Not featured");draw();return}
  if(el.dataset.cat){const p=all.find(x=>x.handle===h);const cats=[...el.closest(".cats").querySelectorAll("input:checked")].map(x=>x.dataset.cat);
   const r=await fetch("/dashboard/api/categories",{method:"POST",body:JSON.stringify({handle:h,categories:cats})});p.categories=(await r.json()).categories;toast("Saved");draw()}
  else if(el.type==="file"&&el.files[0]){toast("Uploading…");

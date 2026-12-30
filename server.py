@@ -46,6 +46,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         try:
             if u.path == "/dashboard/api/categories":
                 d = json.loads(raw); return self._json({"categories": dash.set_categories(d["handle"], d["categories"])})
+            if u.path == "/dashboard/api/featured":
+                d = json.loads(raw); return self._json({"featured": dash.set_featured(d["handle"], d["featured"])})
             if u.path == "/dashboard/api/add-model":
                 d = json.loads(raw); dash.add_model(d["handle"], d.get("color"), d.get("label")); return self._json({"ok": True})
             if u.path == "/dashboard/api/remove-model":

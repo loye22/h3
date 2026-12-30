@@ -4,7 +4,7 @@ export default {
   "H3 Collection · Noua colecție": "H3 Collection · Новата колекция",
   "H3 Collection: piese în 3D, poze pe model și video, cu cumpărare directă.": "H3 Collection: 3D модели на дрехите, снимки върху модел и видео, с директно пазаруване.",
   "Meniu": "Меню", "Categorii": "Категории", "Caută": "Търсене", "Coșul tău": "Твоята количка", "Coș": "Количка",
-  "Toată colecția": "Цялата колекция", "Jachete": "Якета", "Cămăși": "Ризи", "Pantaloni": "Панталони",
+  "Toată colecția": "Цялата колекция", "Jachete": "Якета", "Cămăși": "Ризи", "Pantaloni": "Панталони", "Compleuri": "Комплекти",
   "Noua colecție": "Новата колекция", "Oprește sunetul": "Изключи звука", "Pornește sunetul": "Включи звука",
   "Glisează și atinge o piesă": "Плъзни и докосни дреха", "Produs": "Продукт", "Închide": "Затвори",
   "Pe model": "Върху модел", "Anterior": "Предишен", "Următor": "Следващ", "Poză pe model, pe produs": "Снимка върху модел, по продукт",

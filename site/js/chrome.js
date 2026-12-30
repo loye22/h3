@@ -8,6 +8,7 @@ export const CATEGORIES = [
   { id: "jachete", label: "Jachete" },
   { id: "camasi", label: "Cămăși" },
   { id: "pantaloni", label: "Pantaloni" },
+  { id: "compleuri", label: "Compleuri" },
 ];
 const labelOf = (id) => t(CATEGORIES.find((c) => c.id === id)?.label);
 const labelsOf = (id) => { const l = CATEGORIES.find((c) => c.id === id)?.label; return `${l} ${t(l)}`; }; // search finds a category by its Romanian or its translated name
@@ -15,7 +16,8 @@ const art = (p) => p.models[0]?.front || p.photo?.src || p.image || "";
 
 export function initChrome({ products, onCategory, openProduct, sound }) {
   let cat = "all";
-  const in3d = (id) => products.filter((p) => p.models.length && (id === "all" || p.categories.includes(id)));
+  /* the pieces with a 3D model; the ones marked "Featured" in the dashboard come first (the rail always opens on the first one) */
+  const in3d = (id) => products.filter((p) => p.models.length && (id === "all" || p.categories.includes(id))).sort((a, b) => !!b.featured - !!a.featured);
 
   /* ---------- overlays (same markup/classes as the original) ---------- */
   function mount(cls, html, { leaving = false, onClose } = {}) {
@@ -128,6 +130,7 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
     jachete: "jacheta jachete jaqueta jaquette jacket jackets blazer sacou kabat kabatok jakna yake yaketa",
     camasi: "camasa camasi chemise shirt shirts ing ingek riza rizi",
     pantaloni: "pantalon pantaloni pantalons pants trousers nadrag nadragok",
+    compleuri: "compleu compleuri complet ensemble ensembles set sets suit suits two-piece szett szettek egyuttes komplekt komplekti kostyum",
   };
   const words = (s) => fold(s).split(/[^a-z0-9]+/).filter(Boolean);
   const hay = (p) => words([p.title, p.code, p.handle, p.sizes.join(" "), p.colors.map((c) => c.label).join(" "), p.categories.map((id) => `${labelsOf(id)} ${SYNONYMS[id] || ""}`).join(" ")].join(" "));

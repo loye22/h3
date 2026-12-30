@@ -4,7 +4,7 @@ export default {
   "H3 Collection · Noua colecție": "H3 Collection · Az új kollekció",
   "H3 Collection: piese în 3D, poze pe model și video, cu cumpărare directă.": "H3 Collection: 3D-s darabok, modellfotók és videók, közvetlen vásárlással.",
   "Meniu": "Menü", "Categorii": "Kategóriák", "Caută": "Keresés", "Coșul tău": "Kosarad", "Coș": "Kosár",
-  "Toată colecția": "Teljes kollekció", "Jachete": "Kabátok", "Cămăși": "Ingek", "Pantaloni": "Nadrágok",
+  "Toată colecția": "Teljes kollekció", "Jachete": "Kabátok", "Cămăși": "Ingek", "Pantaloni": "Nadrágok", "Compleuri": "Szettek",
   "Noua colecție": "Új kollekció", "Oprește sunetul": "Hang kikapcsolása", "Pornește sunetul": "Hang bekapcsolása",
   "Glisează și atinge o piesă": "Húzd, és érints meg egy darabot", "Produs": "Termék", "Închide": "Bezárás",
   "Pe model": "Modellen", "Anterior": "Előző", "Următor": "Következő", "Poză pe model, pe produs": "Modellfotó termékenként",

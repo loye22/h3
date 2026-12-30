@@ -6,7 +6,7 @@ from PIL import Image
 
 SITE = Path(__file__).resolve().parent.parent / "site"
 DATA = SITE / "data" / "products.json"
-CATS = ["jachete", "camasi", "pantaloni"]
+CATS = ["jachete", "camasi", "pantaloni", "compleuri"]
 VIEWS = ("front", "side", "back")
 
 
@@ -48,7 +48,7 @@ def products():
     out = []
     for p in _load()["products"]:
         out.append({"handle": p["handle"], "code": p["code"], "title": p["title"], "categories": p.get("categories", []),
-                    "has3d": bool(p["models"]), "colors": [{"key": c["key"], "label": c["label"]} for c in p["colors"]],
+                    "has3d": bool(p["models"]), "featured": bool(p.get("featured")), "colors": [{"key": c["key"], "label": c["label"]} for c in p["colors"]],
                     "models": [{k: m.get(k) for k in ("label", "color", *VIEWS)} for m in p["models"]],
                     "photos": p.get("photos") or [], "thumb": next((m.get("front") for m in p["models"] if m.get("front")), None) or p.get("image")})
     return out
@@ -116,3 +116,12 @@ def remove_model(handle, index):
         _drop(m.get(v))
     p["apex"] = _apex(p["models"][0].get("side") or p["models"][0].get("front")) if p["models"] else None
     _save(d)
+
+
+def set_featured(handle, on):
+    d = _load(); p = _find(d, handle)
+    if on and not any(m.get("front") or m.get("side") for m in p["models"]):
+        raise ValueError("Featured needs a 3D model first (add its pictures)")
+    p["featured"] = bool(on)
+    _save(d)
+    return p["featured"]
