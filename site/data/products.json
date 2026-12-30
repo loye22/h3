@@ -236,7 +236,27 @@
    "apex": 0.073,
    "railColors": [],
    "lookOrder": null,
-   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385"
+   "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-04-15_at_12.42.22_PM.jpg?v=1791893385",
+   "photos": [
+    {
+     "color": "white",
+     "src": "media/H112/model_white-87e7e7f5.webp",
+     "w": 569,
+     "h": 1792
+    },
+    {
+     "color": "black",
+     "src": "media/H112/model_black-8fe1ab12.webp",
+     "w": 569,
+     "h": 1792
+    },
+    {
+     "color": "beige",
+     "src": "media/H112/model_beige-76643067.webp",
+     "w": 569,
+     "h": 1792
+    }
+   ]
   },
   {
    "handle": "compleu-h3002",
