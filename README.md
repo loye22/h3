@@ -95,7 +95,25 @@ In "Pe model" and on the product page, choosing a colour now switches the 3D pie
   `python tools/product_links.py --base https://new.h3collection.ro --utm "utm_source=facebook&utm_medium=paid_social&utm_campaign=NAME"`
   writes `product-links.csv` with the link of every product and colour.
 
-## Update v2026.12.20-2
+## Update v2026.12.30-2
 * **Phones, more zoom**: the piece in focus is about 28% bigger than before (hanger width `clamp(260px, 82vw, 340px)`, was 250 px on a 390 px screen).
   Its two neighbours hang in profile (90°) close enough to stay fully on screen, so people see there is more on each side (`nearStep()` in `site/js/rail.js`).
   To zoom more or less, change the numbers in `hangerWidth()` at the top of `rail.js`.
+
+## Update v2026.12.30-2: cookie banner (GDPR / ePrivacy / Legea 506/2004)
+* Banner on the first visit: **Accept all / Reject all / Settings**, all three identical in size and style. Settings dialog with categories
+  (Strict necessary, Statistics, Marketing): off by default, nothing optional loads before a choice. Choice kept 12 months, then asked again.
+  Changing or withdrawing is always possible: footer link "Setări cookie-uri". Withdrawing a consent removes the tool's cookies and reloads the page.
+* Cookie policy page at `/cookies/` in Romanian, Hungarian and Bulgarian, with the table of what is stored. The banner and the page follow the site language.
+* **Before going live, fill in `site/js/consent-config.js`**: company name, CUI, registration number, address and privacy e-mail (until then the policy shows
+  yellow "to complete" marks), and check `privacyUrl`.
+* Today the site sets **no cookies** and loads nothing from third parties; it only keeps cart, language, sound and the consent choice in the browser's local storage.
+  To run Facebook ads, put your Pixel ID in `metaPixelId` (and `ga4Id` for Google Analytics): they then load only after the visitor accepts that category.
+
+## Update v2026.12.30-2: the boss's list
+
+- **Prices** now show on the product page, in "Pe model", in search and in the cart (with subtotal). They come live from Shopify; to bake them into the data run `python tools/enrich_checkout.py` then `python tools/build.py` (Django: "Sync from Shopify" in the dashboard).
+- **H38 duplicate**: H38 now hangs once on the top rail (before, white and beige hung as two hangers). To split a product by colour again, set `RAIL_COLORS` in `tools/build.py` (Django: tick "Own hanger" on 2+ colours).
+- **Search** rewritten: finds "55" or "H55", ignores accents, forgives one typo (pantlon), understands chemise / jaquette / pantalon, shirt / jacket, ing / kabát / nadrág, and shows the price.
+- **Categories**: Django dashboard list has three tick boxes per product (Cămăși / Jachete / Pantaloni) and filters "With 3D", "No category", and one per category. Static site: edit `data/categories.json`.
+- **Pictures** (H37 / H93 front showing the back, H34 negru, H112 zip): the front and back files of those pieces are identical, so they need the right picture. Django dashboard > product > "3D pictures": every colour/piece has its own Front / Side / Back boxes.

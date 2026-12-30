@@ -2,11 +2,14 @@
 import { fold } from "./util.js";
 
 export const SHOP = "https://www.h3collection.ro";
-/** Labels orders coming from this site (Shopify order page, cart attributes). Nothing is stored on the device. */
-const TAG = "attributes[source]=new-site";
 const norm = (s) => fold(s).replace(/[^a-z0-9]+/g, "");
 const COLOR_ALIAS = { bej: "beige" }; // Shopify says BEJ, the product sheet says beige
 const aliases = (c) => [c, COLOR_ALIAS[c], ...Object.keys(COLOR_ALIAS).filter((k) => COLOR_ALIAS[k] === c)].filter(Boolean);
+
+/* ---------- prices (live from the shop; Shopify's .js sends cents, products.json sends "249.00") ---------- */
+const cents = (x) => { const n = typeof x === "number" ? x / 100 : parseFloat(x); return Number.isFinite(n) && n > 0 ? n : null; };
+const RON = new Intl.NumberFormat("ro-RO", { style: "currency", currency: "RON", minimumFractionDigits: 0, maximumFractionDigits: 2 });
+export const money = (n) => (n == null ? "" : RON.format(n).replace(/\u00a0/g, " "));
 
 export const variantFor = (p, size, color) => p.variants.find((v) => v.size === size && v.color === color);
 
@@ -37,8 +40,9 @@ function mergeLive(p, js) {
     if (!m) continue;
     v.id = String(m.id);
     v.available = !!m.available;
-    v.cart = `${SHOP}/cart/${m.id}:1?${TAG}`;
-    v.checkout = `${SHOP}/cart/${m.id}:1?checkout&${TAG}`;
+    v.price = cents(m.price); v.compare = cents(m.compare_at_price); // RON, from the live shop data
+    v.cart = `${SHOP}/cart/${m.id}:1`;
+    v.checkout = `${SHOP}/cart/${m.id}:1?checkout`;
   }
 }
 
@@ -48,6 +52,17 @@ export function loadLive(p) {
     live.set(p.handle, fetchProduct(p.handle).then((js) => { if (js?.variants) mergeLive(p, js); return !!js?.variants; }));
   }
   return live.get(p.handle);
+}
+
+/** { price, compare, from } for the current choice: the exact variant, or the cheapest one of that colour ("from"). null while prices are unknown. */
+export function priceFor(p, size, color) {
+  const v = size && variantFor(p, size, color);
+  if (v?.price) return { price: v.price, compare: v.compare > v.price ? v.compare : null, from: false };
+  const pool = p.variants.filter((x) => x.price && (!color || x.color === color));
+  const list = pool.length ? pool : p.variants.filter((x) => x.price);
+  if (!list.length) return null;
+  const lo = list.reduce((a, b) => (b.price < a.price ? b : a));
+  return { price: lo.price, compare: lo.compare > lo.price ? lo.compare : null, from: new Set(list.map((x) => x.price)).size > 1 };
 }
 
 /** What the buy area should show for the current choice. */
@@ -70,12 +85,13 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(lines)); } c
 
 export const cart = {
   get lines() { return lines; },
+  get total() { return lines.every((l) => l.price) ? lines.reduce((n, l) => n + l.price * l.qty, 0) : null; },
   get count() { return lines.reduce((n, l) => n + l.qty, 0); },
   subscribe: (f) => (listeners.add(f), () => listeners.delete(f)),
   add(p, v, img) {
     const line = lines.find((l) => l.id === v.id);
     if (line) line.qty = Math.min(9, line.qty + 1);
-    else lines.push({ id: v.id, handle: p.handle, title: p.title, size: v.size, color: v.color, qty: 1, img });
+    else lines.push({ id: v.id, handle: p.handle, title: p.title, size: v.size, color: v.color, qty: 1, img, price: v.price || null });
     save();
   },
   setQty(id, qty) { const l = lines.find((x) => x.id === id); if (l) { l.qty = Math.max(1, Math.min(9, qty)); save(); } },
@@ -87,5 +103,5 @@ export const cart = {
     return () => { lines.splice(Math.min(at, lines.length), 0, line); save(); }; // undo
   },
   /** one permalink for the whole cart: /cart/ID:QTY,ID:QTY[?checkout] */
-  link(checkout = false) { return `${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}?${checkout ? "checkout&" : ""}${TAG}`; },
+  link(checkout = false) { return `${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}${checkout ? "?checkout" : ""}`; },
 };

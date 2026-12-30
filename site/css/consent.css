@@ -1,0 +1,83 @@
+/* Cookie banner, settings dialog and cookie policy page (js/consent.js). Uses the site's colours. */
+.cc, .cc-modal { font-family: inherit; color: var(--dl-ink, #171512); }
+.cc h2, .cc-modal h2 { font: 400 22px/1.2 var(--dl-display, Georgia, serif); margin: 0 0 8px; letter-spacing: 0; }
+.cc p, .cc-modal p { font-size: 13.5px; line-height: 1.55; margin: 0; color: var(--dl-muted, #6b6358); }
+.cc a, .cc-modal a { color: var(--dl-price, #7d5f27); text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---- first layer: a card in the corner, the page stays usable behind it (no cookie wall) ---- */
+.cc { position: fixed; z-index: 60; left: 20px; bottom: 20px; width: min(460px, calc(100vw - 40px)); padding: 22px 22px 20px;
+  background: #fffdf9; border: 1px solid var(--dl-line, #17151229); border-radius: 14px; box-shadow: 0 24px 60px -20px #46321966, 0 2px 6px #4632191a;
+  opacity: 0; transform: translateY(18px); transition: opacity .45s ease, transform .5s cubic-bezier(.2,.8,.2,1); }
+.cc.is-in { opacity: 1; transform: none; }
+.cc p { margin-bottom: 16px; }
+
+/* the three choices are the same size and style on purpose: refusing is as easy as accepting */
+.cc-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.cc-btn { font: inherit; font-size: 13px; font-weight: 500; letter-spacing: .01em; min-height: 44px; padding: 10px 8px; border-radius: 8px; cursor: pointer;
+  color: var(--dl-ink, #171512); background: transparent; border: 1px solid var(--dl-ink, #171512); transition: background .2s, color .2s; }
+.cc-btn:hover, .cc-btn:focus-visible { background: var(--dl-ink, #171512); color: #fffdf9; }
+.cc-btn:focus-visible, .cc-switch input:focus-visible + i, .cc-x:focus-visible, .cc-modal summary:focus-visible { outline: 2px solid var(--dl-price, #7d5f27); outline-offset: 2px; }
+
+/* ---- settings dialog ---- */
+.cc-modal { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 16px; opacity: 0; transition: opacity .3s; }
+.cc-modal.is-in { opacity: 1; }
+.cc-scrim { position: absolute; inset: 0; background: #28201866; backdrop-filter: blur(3px); }
+.cc-panel { position: relative; width: min(640px, 100%); max-height: min(88vh, 860px); overflow: auto; padding: 28px 28px 22px; background: #fffdf9; border-radius: 16px;
+  box-shadow: 0 40px 90px -30px #000a; outline: none; }
+.cc-intro { margin-bottom: 18px !important; }
+.cc-x { position: absolute; top: 12px; right: 14px; width: 40px; height: 40px; border: 0; background: none; font-size: 26px; line-height: 1; cursor: pointer; color: var(--dl-ink, #171512); border-radius: 50%; }
+.cc-x:hover { background: #1715120d; }
+.cc-cat { border-top: 1px solid var(--dl-line-soft, #17151214); padding: 14px 0; }
+.cc-cat-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+.cc-cat h3 { font-size: 15px; font-weight: 600; margin: 0; }
+.cc-always { font-size: 12px; color: var(--dl-price, #7d5f27); font-weight: 500; }
+.cc-switch { position: relative; width: 44px; height: 26px; flex: none; }
+.cc-switch input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
+.cc-switch i { position: absolute; inset: 0; border-radius: 26px; background: #cfc6b6; transition: background .2s; }
+.cc-switch i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform .2s; box-shadow: 0 1px 3px #0003; }
+.cc-switch input:checked + i { background: var(--dl-ink, #171512); }
+.cc-switch input:checked + i::after { transform: translateX(18px); }
+.cc-modal details { margin-top: 8px; font-size: 12.5px; }
+.cc-modal summary { cursor: pointer; color: var(--dl-price, #7d5f27); font-size: 12.5px; padding: 4px 0; }
+.cc-scroll { overflow: auto; margin-top: 6px; }
+.cc-modal table, .cc-doc table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 520px; }
+.cc-modal th, .cc-modal td, .cc-doc th, .cc-doc td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--dl-line-soft, #17151214); vertical-align: top; }
+.cc-modal th, .cc-doc th { font-weight: 600; color: var(--dl-muted, #6b6358); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; }
+.cc-modal code, .cc-doc code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; background: #1715120d; padding: 1px 5px; border-radius: 4px; }
+.cc-none { font-size: 12.5px !important; font-style: italic; }
+.cc-panel .cc-btns { margin-top: 18px; }
+body.cc-open { overflow: hidden; }
+
+/* ---- footer links (index.html) ---- */
+.sh-legal { display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; margin-top: 12px; font-size: 12px; }
+.sh-legal a, .sh-legal button { background: none; border: 0; padding: 4px 0; font: inherit; color: inherit; opacity: .6; cursor: pointer; text-decoration: none; letter-spacing: .04em; }
+.sh-legal a:hover, .sh-legal button:hover { opacity: 1; text-decoration: underline; }
+
+/* ---- cookie policy page (/cookies/) ---- */
+.cc-doc-head { display: flex; align-items: center; justify-content: space-between; padding: 18px clamp(18px, 5vw, 56px); border-bottom: 1px solid var(--dl-line-soft, #17151214); }
+.cc-doc-head img { height: 44px; width: auto; display: block; }
+.cc-doc-head .sh-lang { margin: 0; }
+.cc-doc { max-width: 820px; margin: 0 auto; padding: 36px 20px 70px; color: var(--dl-ink, #171512); }
+.cc-doc h1 { font: 400 clamp(30px, 5vw, 44px)/1.1 var(--dl-display, Georgia, serif); margin: 0 0 6px; }
+.cc-doc h2 { font-size: 17px; font-weight: 600; margin: 30px 0 8px; }
+.cc-doc h3 { font-size: 15px; font-weight: 600; margin: 18px 0 4px; }
+.cc-doc p, .cc-doc li { font-size: 15px; line-height: 1.65; margin: 0 0 10px; }
+.cc-doc ul { padding-left: 20px; margin: 0 0 10px; }
+.cc-doc a { color: var(--dl-price, #7d5f27); }
+.cc-doc .muted { color: var(--dl-muted, #6b6358); font-size: 13px; }
+.cc-doc .cc-scroll { margin: 10px 0 16px; }
+.cc-doc .cc-btns { grid-template-columns: auto; justify-content: start; margin: 10px 0 0; }
+.cc-doc .cc-btn { padding: 10px 22px; }
+.cc-doc [hidden] { display: none !important; }
+.cc-todo { background: #fff1c2; color: #7a4b00; padding: 1px 6px; border-radius: 4px; font-size: .9em; }
+.cc-doc-foot { text-align: center; padding: 24px; font-size: 13px; border-top: 1px solid var(--dl-line-soft, #17151214); }
+.cc-doc-foot a { color: inherit; }
+
+@media (max-width: 600px) {
+  .cc { left: 0; right: 0; bottom: 0; width: auto; border-radius: 16px 16px 0 0; padding: 18px 16px calc(16px + env(safe-area-inset-bottom)); }
+  .cc h2 { font-size: 20px; }
+  .cc-btn { font-size: 12.5px; padding: 8px 4px; }
+  .cc-panel { padding: 24px 18px 18px; max-height: 92vh; }
+  .cc-modal { place-items: end center; padding: 0; } .cc-panel { border-radius: 16px 16px 0 0; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .cc, .cc-modal { transition: none; } }

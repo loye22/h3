@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHOP = os.environ.get("H3_SHOP", "https://www.h3collection.ro")
-COLUMNS = ["Handle", "Title", "Size", "Color", "SKU", "Variant ID", "Available", "Cart Link", "Checkout Link"]
+COLUMNS = ["Handle", "Title", "Size", "Color", "SKU", "Variant ID", "Available", "Cart Link", "Checkout Link", "Price", "Compare At Price"]
 SIZE_NAMES = {"size", "marime", "marimea"}
 
 
@@ -111,7 +111,8 @@ def main():
                 vid = v["id"]
                 w.writerow([handle, r["Title"], r["Size"], r["Color"], r["SKU"], vid,
                             str(bool(v.get("available"))).lower(),
-                            f"{SHOP}/cart/{vid}:1", f"{SHOP}/cart/{vid}:1?checkout"])
+                            f"{SHOP}/cart/{vid}:1", f"{SHOP}/cart/{vid}:1?checkout",
+                            v.get("price") or "", v.get("compare_at_price") or ""])
                 written += 1
     if written:
         os.replace(tmp_path, out_path)  # never leave a half-written / empty file behind

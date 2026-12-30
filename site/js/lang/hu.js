@@ -1,17 +1,5 @@
 // Magyar fordítás. A kulcs a román eredeti szöveg.
 export default {
-  "Cookie-uri": "Sütik",
-  "Cookie-uri și stocare locală": "Sütik és helyi tárolás",
-  "Acest site nu folosește cookie-uri de analiză sau publicitate. Păstrează în browserul tău doar următoarele, necesare pentru ce ceri:": "Ez az oldal nem használ elemzési vagy hirdetési sütiket. A böngésződben csak az alábbiakat tárolja, amelyek az általad kért funkciókhoz szükségesek:",
-  "produsele din coș": "a kosárban lévő termékek",
-  "limba aleasă": "a választott nyelv",
-  "sunet pornit sau oprit": "hang be- vagy kikapcsolva",
-  "faptul că ai închis această informare": "hogy bezártad ezt a tájékoztatót",
-  "Rămân până le ștergi din setările browserului.": "Addig maradnak meg, amíg a böngésző beállításaiban nem törlöd őket.",
-  "Pozele și stocul se încarcă de la Shopify, care primește astfel adresa ta IP. La plată treci în magazinul H3, unde se aplică politicile și setările de cookie-uri de acolo.": "A képek és a készlet a Shopifytól töltődnek be, amely így megkapja az IP-címedet. Fizetéskor a H3 webáruházba lépsz át, ahol az ottani szabályzatok és sütibeállítások érvényesek.",
-  "Folosim doar stocarea necesară pentru coș și preferințe. Fără urmărire sau publicitate.": "Csak a kosárhoz és a beállításokhoz szükséges tárolást használjuk. Nincs követés vagy reklám.",
-  "Detalii": "Részletek",
-  "Am înțeles": "Rendben",
   // oldal és menü
   "H3 Collection · Noua colecție": "H3 Collection · Az új kollekció",
   "H3 Collection: piese în 3D, poze pe model și video, cu cumpărare directă.": "H3 Collection: 3D-s darabok, modellfotók és videók, közvetlen vásárlással.",
@@ -56,4 +44,31 @@ export default {
   // keresés
   "Caută: jachetă, negru, L…": "Keresés: kabát, nadrág, L…", "Nimic pentru «{q}». Încearcă: ": "Nincs találat erre: «{q}». Próbáld: ",
   "Compleu": "Szett", "Jachetă": "Kabát", "Cămașă": "Ing", "Negru": "Fekete",
+
+  // süti-banner és beállítások
+  "Respectăm confidențialitatea ta": "Tiszteletben tartjuk a magánszférádat",
+  "Folosim stocarea strict necesară ca site-ul și coșul să funcționeze. Doar cu acordul tău am putea folosi și module pentru statistici și marketing (de exemplu pentru a măsura reclamele). Poți accepta, refuza sau alege. Îți poți schimba decizia oricând din „Setări cookie-uri”, în josul paginii.":
+    "Csak a feltétlenül szükséges tárolást használjuk, hogy az oldal és a kosár működjön. Kizárólag a te hozzájárulásoddal használhatnánk statisztikai és marketing eszközöket is (például a hirdetések méréséhez). Elfogadhatod, elutasíthatod vagy kiválaszthatod, mit engedsz. Döntésedet bármikor megváltoztathatod az oldal alján található „Süti-beállítások” hivatkozásra kattintva.",
+  "Politica de cookie-uri": "Süti-tájékoztató", "Politica de confidențialitate": "Adatvédelmi tájékoztató", "Setări cookie-uri": "Süti-beállítások",
+  "Acceptă toate": "Mindet elfogadom", "Refuză toate": "Mindet elutasítom", "Setări": "Beállítások",
+  "Alege ce permiți. Totul în afară de „strict necesare” este oprit până decizi tu.": "Válaszd ki, mit engedélyezel. A „feltétlenül szükséges” kategórián kívül minden ki van kapcsolva, amíg te nem döntesz.",
+  "Salvează alegerile": "Választás mentése", "Mereu active": "Mindig aktív", "Detalii": "Részletek",
+  "Strict necesare": "Feltétlenül szükséges", "Statistici": "Statisztika", "Marketing": "Marketing",
+  "Fac site-ul să funcționeze: coșul de cumpărături, alegerea ta privind cookie-urile, limba și sunetul. Nu pot fi dezactivate și nu necesită acord.": "Az oldal működéséhez kellenek: a kosár, a süti-választásod, a nyelv és a hang. Nem kapcsolhatók ki, és nem igényelnek hozzájárulást.",
+  "Ne arată cum este folosit site-ul (de exemplu ce produse sunt vizualizate), ca să îl putem îmbunătăți. Doar cu acordul tău.": "Megmutatják, hogyan használják az oldalt (például mely termékeket nézik meg), hogy fejleszthessük. Csak a hozzájárulásoddal.",
+  "Permit măsurarea reclamelor noastre și afișarea de reclame relevante pe Facebook și Instagram. Doar cu acordul tău.": "Lehetővé teszik hirdetéseink mérését és releváns hirdetések megjelenítését a Facebookon és az Instagramon. Csak a hozzájárulásoddal.",
+  "În prezent nu folosim niciun modul în această categorie.": "Jelenleg nem használunk eszközt ebben a kategóriában.",
+  "Nume": "Név", "Furnizor": "Szolgáltató", "Scop": "Cél", "Durată": "Időtartam",
+  "Ține minte produsele din coșul tău.": "Megjegyzi a kosaradban lévő termékeket.",
+  "Ține minte alegerea ta privind cookie-urile.": "Megjegyzi a süti-választásodat.",
+  "Ține minte limba aleasă de tine (doar dacă apeși RO / HU / BG).": "Megjegyzi a választott nyelvet (csak ha rányomsz az RO / HU / BG gombra).",
+  "Ține minte dacă ai oprit sunetul (doar dacă apeși butonul de sunet).": "Megjegyzi, ha kikapcsoltad a hangot (csak ha megnyomod a hang gombot).",
+  "Până când le ștergi": "Amíg nem törlöd", "12 luni": "12 hónap", "2 ani": "2 év", "90 de zile": "90 nap",
+  "Recunoaște un vizitator ca să numere vizitele și produsele vizualizate.": "Felismer egy látogatót, hogy megszámolja a látogatásokat és a megnézett termékeket.",
+  "Reține starea sesiunii de statistici.": "Megjegyzi a statisztikai munkamenet állapotát.",
+  "Măsoară reclamele și arată reclame relevante pe Facebook și Instagram.": "Méri a hirdetéseket, és releváns hirdetéseket mutat a Facebookon és az Instagramon.",
+  "Leagă o vizită de reclama pe care ai apăsat.": "Összekapcsolja a látogatást a hirdetéssel, amelyre kattintottál.",
+  "de la": "Ettől:",
+  "Subtotal": "Részösszeg",
+  "Transportul se vede la finalizare.": "A szállítási díj a fizetésnél jelenik meg.",
 };

@@ -152,3 +152,10 @@ span.lk-all[aria-disabled=true]{background:none;color:var(--dl-muted);border:1px
 /* touch screens: the piece in the middle turns to the front by itself (js/rail.js), so no hover pill and a live crossfade */
 .dl-stage.dl-touch .dl-card{transition:none}
 .dl-stage.dl-touch .dl-item .dl-pill{display:none}
+
+/* prices */
+.pd-price,.lk-price{margin:6px 0 0;color:var(--dl-price);font-size:21px;font-variant-numeric:tabular-nums;min-height:1.4em}
+.pd-price b,.lk-price b{font-weight:500}.pd-price small,.lk-price small{font-size:13px;color:var(--dl-muted)}
+.pd-price s,.lk-price s{color:var(--dl-muted);font-size:14px;margin-left:6px}
+.lk-price{font-size:18px;margin-top:2px}
+.sh-hit-price b{font-weight:500}.sh-hit-price em{font-style:normal;font-size:11px;color:var(--dl-muted);letter-spacing:.12em}

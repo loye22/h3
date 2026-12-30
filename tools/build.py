@@ -16,7 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 # Home page settings (they used to be typed into the JavaScript; the page now reads them from products.json)
-RAIL_COLORS = {"H55": ["carouri-maro", "carouri-negre"], "H38": ["white", "beige"]}   # colours that hang separately on the top rail
+RAIL_COLORS = {"H55": ["carouri-maro", "carouri-negre"]}   # colours that hang separately on the top rail
 LOOK_FIRST = {"H55": 1}                                                               # order in "Pe model" (1 = first)
 
 SIZES = ["XS", "S", "M", "L", "XL", "2XL"]
@@ -277,6 +277,8 @@ def main():
                 "available": (link.get("Available", "").lower() == "true") if link else None,
                 "checkout": link.get("Checkout Link") or None,
                 "cart": link.get("Cart Link") or None,
+                "price": float(link["Price"]) if link.get("Price") else None,              # RON, from enrich_checkout.py
+                "compare": float(link["Compare At Price"]) if link.get("Compare At Price") else None,
             })
 
         # products with no folder in --media keep their current media, so an update only needs the changed folders

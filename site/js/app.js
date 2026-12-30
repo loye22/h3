@@ -1,12 +1,11 @@
 /* H3 Collection – storefront entry: loads products.json and wires the sections together. */
 import { $, esc, reduceMotion, pad, wrapN, cdn } from "./util.js";
-import { variantFor, loadLive, buyState, cart } from "./shop.js";
+import { variantFor, loadLive, buyState, cart, priceFor, money } from "./shop.js";
 import { createRail } from "./rail.js";
 import { initChrome } from "./chrome.js";
 import { sound } from "./sound.js";
 import { flyToCart, preloadBag } from "./fly.js";
 import { t } from "./i18n.js";
-import "./cookies.js";
 
 (() => {
   "use strict";
@@ -19,7 +18,7 @@ import "./cookies.js";
   fetch("/data/products.json")
     .then((r) => r.json())
     .then((d) => {
-      products = d.products.map((p) => ({ ...p, url: `${p.url}?utm_source=new-site`, models: [...p.models].sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
+      products = d.products.map((p) => ({ ...p, models: [...p.models].sort((a, b) => (a.label === "Sus" ? -1 : 0) - (b.label === "Sus" ? -1 : 0)) }));
       const foot = $(".sh-foot").cloneNode(true);
       foot.addEventListener("click", (e) => { if (e.target.closest("a[href^='#']")) closeProduct(); });
       overlay().append(foot);
@@ -50,6 +49,12 @@ import "./cookies.js";
       .filter((x) => x.o > 0.4 && x.r.width > 40)
       .sort((a, b) => b.o - a.o || b.r.width * b.r.height - a.r.width * a.r.height)[0];
     return [stage, shown?.i];
+  }
+  /** "249 RON" (struck-through old price, "de la" when sizes differ in price); empty until the live prices arrive */
+  function priceHtml(p, st) {
+    const x = priceFor(p, st.size, st.color);
+    if (!x) return "";
+    return `${x.from ? `<small>${t("de la")}</small> ` : ""}<b>${money(x.price)}</b>${x.compare ? ` <s>${money(x.compare)}</s>` : ""}`;
   }
   function paintActions(el, p, st, kind) {
     const main = kind === "pd" ? "pd-buy" : "lk-all";
@@ -158,7 +163,7 @@ import "./cookies.js";
         <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div></div>
       </div>
       <div class="pd-info">
-        <p class="pd-code">${esc(p.code)}</p><h2>${esc(p.title)}</h2>
+        <p class="pd-code">${esc(p.code)}</p><h2>${esc(p.title)}</h2><p class="pd-price" id="pd-price"></p>
         <div class="pd-flags">
           <span class="pd-flag ${flat ? "" : "on"}">${t("Model 3D")}</span>
           <span class="pd-flag ${p.photo ? "on" : ""}">${t("Poză pe model")}</span>
@@ -194,6 +199,7 @@ import "./cookies.js";
         st.model = +k; show3d(p.models[st.model]); draw();
       });
       radios($("#pd-sizes"), p.sizes.map((s) => ({ key: s, label: s, off: variantFor(p, s, st.color)?.available === false })), st.size, (k) => { st.size = k; draw(); });
+      $("#pd-price").innerHTML = priceHtml(p, st);
       paintActions($("#pd-actions"), p, st, "pd");
     };
     show3d(p.models[st.model]);
@@ -317,7 +323,7 @@ import "./cookies.js";
       sheet.className = "lk-sheet lk-in lk-drop";
       sheet.style.setProperty("--dir", dir);
       sheet.innerHTML = `
-        <div class="lk-title"><p class="lk-eyebrow">${t("În această ținută")}</p><h3>${esc(p.title)}</h3></div>
+        <div class="lk-title"><p class="lk-eyebrow">${t("În această ținută")}</p><h3>${esc(p.title)}</h3><p class="lk-price"></p></div>
         <ul class="lk-items">${pieces.map((m, k) =>
           `<li class="lk-picked" style="--k:${k};grid-column:${cols[k]}"><button type="button" class="lk-art" aria-label="${esc(t("Vezi în 3D: {title}", { title: p.title }))}">` +
           `<img class="dl-art" src="${esc(m.front || m.side)}" style="--ap:${m.apex ?? 0.07}" alt="" draggable="false" decoding="async"></button></li>`).join("")}</ul>
@@ -339,6 +345,7 @@ import "./cookies.js";
           refresh();
         });
         radios($('[data-role="size"]', sheet), p.sizes.map((z) => ({ key: z, label: z, off: variantFor(p, z, s.color)?.available === false })), s.size, (k) => { s.size = k; refresh(); });
+        $(".lk-price", sheet).innerHTML = priceHtml(p, s);
         paintActions($(".lk-actions", sheet), p, s, "lk");
       };
       refresh();

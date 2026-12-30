@@ -1,6 +1,6 @@
 /* Header behaviour in the original design: category filter, search, cart panel, mobile menu, sound toggle. */
 import { $, $$, esc, fold, reduceMotion } from "./util.js";
-import { cart } from "./shop.js";
+import { cart, money } from "./shop.js";
 import { hold } from "./fly.js";
 import { t } from "./i18n.js";
 
@@ -81,7 +81,7 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
       const rows = cart.lines;
       const lines = rows.map((l) => `<li>
         <button type="button" class="sh-line-art" data-open="${esc(l.handle)}" aria-label="${esc(l.title)}">${l.img ? `<img src="${esc(l.img)}" alt="">` : ""}</button>
-        <div class="sh-line-text"><b>${esc(l.title)}</b><small>${esc(l.size)} · ${esc(l.color)}</small>
+        <div class="sh-line-text"><b>${esc(l.title)}</b><small>${esc(l.size)} · ${esc(l.color)}${l.price ? ` · ${money(l.price)}` : ""}</small>
           <div class="sh-qty" role="group" aria-label="${t("Cantitate")}">
             <button type="button" data-q="${esc(l.id)}" data-d="-1" aria-label="−1"${l.qty <= 1 ? " disabled" : ""}>−</button><output aria-live="polite">${l.qty}</output>
             <button type="button" data-q="${esc(l.id)}" data-d="1" aria-label="+1"${l.qty >= 9 ? " disabled" : ""}>+</button></div></div>
@@ -91,7 +91,8 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
         (rows.length
           ? `<ul class="sh-lines">${lines}</ul><footer class="sh-bag-foot">
               <p class="sh-total"><span>${t("Produse")}</span><b>${cart.count}</b></p>
-              <p class="sh-note">${t("Prețul și transportul se văd la finalizare.")}</p>
+              ${cart.total ? `<p class="sh-total"><span>${t("Subtotal")}</span><b>${money(cart.total)}</b></p>` : ""}
+              <p class="sh-note">${t(cart.total ? "Transportul se vede la finalizare." : "Prețul și transportul se văd la finalizare.")}</p>
               <a class="sh-btn sh-btn-gold" href="${esc(cart.link(true))}" target="_blank" rel="noopener">${t("Finalizează comanda")}</a>
               <a class="sh-link" href="${esc(cart.link(false))}" target="_blank" rel="noopener">${t("Vezi coșul în magazin")}</a>
               <p class="sh-secure">${t("◈ Plată securizată prin Shopify")}</p></footer>`
@@ -122,8 +123,45 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
   }
 
   /* ---------- search ---------- */
-  const hay = (p) => fold([p.title, p.code, p.handle, p.sizes.join(" "), p.colors.map((c) => c.label).join(" "), p.categories.map(labelsOf).join(" ")].join(" "));
-  const stem = (t) => (t.length >= 6 ? t.slice(0, -1) : t); // pantaloni ~ pantalon, jachete ~ jacheta
+  /* Words people type for each section, in every language of the site (all folded: no accents, lower case). */
+  const SYNONYMS = {
+    jachete: "jacheta jachete jaqueta jaquette jacket jackets blazer sacou kabat kabatok jakna yake yaketa",
+    camasi: "camasa camasi chemise shirt shirts ing ingek riza rizi",
+    pantaloni: "pantalon pantaloni pantalons pants trousers nadrag nadragok",
+  };
+  const words = (s) => fold(s).split(/[^a-z0-9]+/).filter(Boolean);
+  const hay = (p) => words([p.title, p.code, p.handle, p.sizes.join(" "), p.colors.map((c) => c.label).join(" "), p.categories.map((id) => `${labelsOf(id)} ${SYNONYMS[id] || ""}`).join(" ")].join(" "));
+  const near = (a, b) => { // one typo allowed (insert, delete, replace, swap) for words of 4+ letters
+    if (a === b) return true;
+    if (a.length < 4 || Math.abs(a.length - b.length) > 1) return false;
+    let i = 0; while (i < a.length && a[i] === b[i]) i++;
+    if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+    const [s, l] = a.length < b.length ? [a, b] : [b, a];
+    return s.slice(i) === l.slice(i + 1);
+  };
+  /** how well one typed word fits a product: 0 = no, higher = better (exact word > beginning of a word > singular/plural > typo) */
+  const fit = (tok, ws) => {
+    let best = 0;
+    for (const w of ws) {
+      if (w === tok || (tok.length <= 3 && w === "h" + tok)) return 4; // "55" finds H55
+      if (w.startsWith(tok)) best = Math.max(best, 3);
+      else if (tok.length >= 4 && (tok.startsWith(w) && tok.length - w.length <= 2)) best = Math.max(best, 2.5); // pantalon / pantaloni
+      else if (tok.length >= 5 && w.slice(0, 5) === tok.slice(0, 5)) best = Math.max(best, 2);                  // jacheta / jachete
+      else if (near(tok, w)) best = Math.max(best, 1);
+    }
+    return best;
+  };
+  const cheapest = (p) => { const v = p.variants.map((x) => x.price).filter(Boolean); return v.length ? Math.min(...v) : null; };
+  function searchProducts(q) {
+    const toks = words(q);
+    if (!toks.length) return products;
+    return products.map((p) => {
+      const ws = hay(p), fits = toks.map((t) => fit(t, ws));
+      if (fits.some((f) => !f)) return null;                    // every typed word must match something
+      const code = fold(p.code), codeHit = toks.some((t) => t === code || "h" + t === code); // "55" finds H55
+      return { p, score: fits.reduce((a, b) => a + b, 0) + (codeHit ? 5 : 0) + (p.models.length ? 0.5 : 0) };
+    }).filter(Boolean).sort((a, b) => b.score - a.score).map((x) => x.p);
+  }
   function openSearch() {
     if ($(".sh-search")) return;
     const chips = ["Pantaloni", "Compleu", "Jachetă", "Cămașă", "Negru"];
@@ -144,12 +182,11 @@ export function initChrome({ products, onCategory, openProduct, sound }) {
       }
       box.innerHTML = `<ul id="sh-hits" role="listbox" class="sh-hits">${hits.map((p, i) => `<li id="sh-hit-${i}" role="option" aria-selected="${i === sel}" data-i="${i}">
         <span class="sh-hit-art">${art(p) ? `<img src="${esc(art(p))}" alt="" loading="lazy">` : ""}</span>
-        <span class="sh-hit-text"><b>${esc(p.title)}</b><small>${esc(p.categories.map(labelOf).join(" · ") || p.code)}</small></span>
-        <span class="sh-hit-price">${p.models.length ? "3D" : ""}</span></li>`).join("")}</ul>`;
+        <span class="sh-hit-text"><b>${esc(p.title)}</b><small>${esc([p.code, ...p.categories.map(labelOf)].join(" · "))}</small></span>
+        <span class="sh-hit-price">${cheapest(p) ? `<b>${money(cheapest(p))}</b>` : ""}${p.models.length ? "<em>3D</em>" : ""}</span></li>`).join("")}</ul>`;
     };
     const run = () => {
-      const toks = fold(input.value).split(/\s+/).filter(Boolean);
-      hits = toks.length ? products.filter((p) => toks.every((t) => hay(p).includes(stem(t)))) : products;
+      hits = searchProducts(input.value);
       sel = 0; paint();
     };
     const choose = (i) => {
