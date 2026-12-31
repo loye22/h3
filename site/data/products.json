@@ -3595,7 +3595,9 @@
    "handle": "compleu-h45",
    "title": "THE VENTO SET H45",
    "code": "H45",
-   "categories": [],
+   "categories": [
+    "compleuri"
+   ],
    "url": "https://www.h3collection.ro/products/compleu-h45",
    "sizes": [
     "XS",
@@ -3967,21 +3969,66 @@
     {
      "label": "Black",
      "color": "black",
-     "front": null,
-     "side": null,
-     "back": null,
-     "apex": null,
-     "apexSide": null
+     "front": "media/H45/black_front-1abba457.webp",
+     "side": "media/H45/black_side-0d04fb5c.webp",
+     "back": "media/H45/black_back-bdcb1e97.webp",
+     "apex": 0.048,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Beige",
+     "color": "beige",
+     "front": "media/H45/beige_front-2e20270d.webp",
+     "side": "media/H45/beige_side-705bc8fc.webp",
+     "back": "media/H45/beige_back-ec1c3baa.webp",
+     "apex": 0.048,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Burgundy",
+     "color": "burgundy",
+     "front": "media/H45/burgundy_front-ee8a32e2.webp",
+     "side": "media/H45/burgundy_side-84b51e14.webp",
+     "back": "media/H45/burgundy_back-322fe032.webp",
+     "apex": 0.048,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Green",
+     "color": "green",
+     "front": "media/H45/green_front-40811d2d.webp",
+     "side": "media/H45/green_side-1145762d.webp",
+     "back": "media/H45/green_back-7945dee7.webp",
+     "apex": 0.048,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Navy",
+     "color": "navy",
+     "front": "media/H45/navy_front-516d59fa.webp",
+     "side": "media/H45/navy_side-1798a55d.webp",
+     "back": "media/H45/navy_back-f0233aa4.webp",
+     "apex": 0.048,
+     "apexSide": 0.048
+    },
+    {
+     "label": "Gray",
+     "color": "gray",
+     "front": "media/H45/gray_front-ba40ac2a.webp",
+     "side": "media/H45/gray_side-ea4140aa.webp",
+     "back": "media/H45/gray_back-f3610831.webp",
+     "apex": 0.048,
+     "apexSide": 0.048
     }
    ],
    "photo": null,
    "video": null,
    "poster": null,
-   "apex": null,
+   "apex": 0.048,
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000037347246b591a31b487dd369.png?v=1791892400",
-   "featured": false
+   "featured": true
   },
   {
    "handle": "camasa-din-suede-h46",
@@ -4389,7 +4436,9 @@
    "handle": "compleu-h48",
    "title": "THE ARCTIC FLOW SET H48",
    "code": "H48",
-   "categories": [],
+   "categories": [
+    "compleuri"
+   ],
    "url": "https://www.h3collection.ro/products/compleu-h48",
    "sizes": [
     "XS",
@@ -4698,11 +4747,57 @@
      "cart": "https://www.h3collection.ro/cart/56028337471836:1"
     }
    ],
-   "models": [],
+   "models": [
+    {
+     "label": "Ivory",
+     "color": "ivory",
+     "front": "media/H48/ivory_front-bf379420.webp",
+     "side": "media/H48/ivory_side-959877f2.webp",
+     "back": "media/H48/ivory_back-a7956c43.webp",
+     "apex": 0.065,
+     "apexSide": 0.064
+    },
+    {
+     "label": "Negru",
+     "color": "negru",
+     "front": "media/H48/negru_front-e44604f1.webp",
+     "side": "media/H48/negru_side-d096e5d2.webp",
+     "back": "media/H48/negru_back-be696382.webp",
+     "apex": 0.065,
+     "apexSide": 0.064
+    },
+    {
+     "label": "Green",
+     "color": "green",
+     "front": "media/H48/green_front-7b6b77f6.webp",
+     "side": "media/H48/green_side-8f63be04.webp",
+     "back": "media/H48/green_back-ba717e2d.webp",
+     "apex": 0.065,
+     "apexSide": 0.064
+    },
+    {
+     "label": "Blue",
+     "color": "blue",
+     "front": "media/H48/blue_front-5faa84ae.webp",
+     "side": "media/H48/blue_side-244fa38e.webp",
+     "back": "media/H48/blue_back-5f10af3c.webp",
+     "apex": 0.065,
+     "apexSide": 0.064
+    },
+    {
+     "label": "Mint",
+     "color": "mint",
+     "front": "media/H48/mint_front-cdc13840.webp",
+     "side": "media/H48/mint_side-3e1dd320.webp",
+     "back": "media/H48/mint_back-741ef780.webp",
+     "apex": 0.065,
+     "apexSide": 0.064
+    }
+   ],
    "photo": null,
    "video": null,
    "poster": null,
-   "apex": null,
+   "apex": 0.064,
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/file_0000000022f0720ab8c392039decde91_1.png?v=1791892134",
@@ -6324,11 +6419,30 @@
      "cart": "https://www.h3collection.ro/cart/57652048298332:1"
     }
    ],
-   "models": [],
+   "models": [
+    {
+     "label": "Black",
+     "color": "black",
+     "front": "media/H61/black_front-028ca4c0.webp",
+     "side": "media/H61/black_side-2bc4626d.webp",
+     "back": "media/H61/black_back-1671a5d0.webp",
+     "apex": 0.052,
+     "apexSide": 0.053
+    },
+    {
+     "label": "White",
+     "color": "white",
+     "front": "media/H61/white_front-5e18119d.webp",
+     "side": "media/H61/white_side-12cbcb77.webp",
+     "back": "media/H61/white_back-24c463d6.webp",
+     "apex": 0.052,
+     "apexSide": 0.053
+    }
+   ],
    "photo": null,
    "video": null,
    "poster": null,
-   "apex": null,
+   "apex": 0.053,
    "railColors": [],
    "lookOrder": null,
    "image": "https://cdn.shopify.com/s/files/1/0937/7274/3004/files/WhatsApp_Image_2026-05-27_at_2.53.23_PM_1.jpg?v=1791891773",
