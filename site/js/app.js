@@ -164,7 +164,7 @@ import { t } from "./i18n.js";
     host.innerHTML = `
       <div class="pd-media">
         <div class="pd-thumbs" id="pd-thumbs" role="tablist"></div>
-        <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div><div class="pd-vid" id="pd-vid" hidden></div></div>
+        <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div><div class="pd-vid" id="pd-vid" hidden></div><span class="pd-360" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20.5 4v4.5H16"/></svg><b>360°</b></span></div>
       </div>
       <div class="pd-info">
         <p class="pd-code">${esc(p.code)}</p><h2>${esc(p.title)}</h2><p class="pd-price" id="pd-price"></p>
@@ -202,6 +202,7 @@ import { t } from "./i18n.js";
     };
     const setTab = (tab) => {
       st.tab = tab;
+      $(".pd-stage").dataset.tab = tab === "3d" ? "3d" : "other";   // the 360° badge only shows on the turnable view
       const video = tab === "video";
       $("#pd-view").hidden = $("#pd-turn").hidden = video;
       vid.hidden = !video;

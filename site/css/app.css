@@ -194,3 +194,17 @@ span.lk-all[aria-disabled=true]{background:none;color:var(--dl-muted);border:1px
 .pd-turn .pd-arrow{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;font-size:20px;line-height:1;display:grid;place-items:center;flex:none}
 @media (max-width:420px){.pd-turn{gap:8px}.pd-turn .pd-seg button{padding:0 13px}.pd-turn .pd-arrow{width:40px;height:40px;min-height:40px}}
 @media (max-width:760px){.pd-thumbs{display:flex;gap:10px;justify-content:safe center}}
+
+/* 360° badge: tells people the piece can be turned (drag it) */
+.pd-stage{position:relative}
+.pd-360{position:absolute;top:12px;right:12px;display:none;align-items:center;gap:5px;padding:6px 11px 6px 8px;border-radius:999px;background:#fffc;border:1px solid var(--dl-line);color:var(--dl-ink);font-size:12px;letter-spacing:.08em;pointer-events:none;z-index:3;backdrop-filter:blur(4px)}
+.pd-360 b{font-weight:500}
+.pd-stage[data-tab="3d"] .pd-360{display:inline-flex}
+.pd-stage[data-tab="3d"] .pd-360 svg{animation:pd360 4s ease-in-out 1}
+@keyframes pd360{0%{transform:rotate(0)}60%,100%{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.pd-stage[data-tab="3d"] .pd-360 svg{animation:none}}
+/* pictures are never cut: shown whole on a clean background */
+.pd-view{background:transparent}
+.pd-view .pd-flat{object-fit:contain;object-position:50% 50%;border-radius:0}
+.pd-vid{background:transparent}
+.pd-vid video{object-fit:contain}
