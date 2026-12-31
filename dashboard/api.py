@@ -50,7 +50,7 @@ def products():
         out.append({"handle": p["handle"], "code": p["code"], "title": p["title"], "categories": p.get("categories", []),
                     "has3d": bool(p["models"]), "featured": bool(p.get("featured")), "colors": [{"key": c["key"], "label": c["label"]} for c in p["colors"]],
                     "models": [{k: m.get(k) for k in ("label", "color", *VIEWS)} for m in p["models"]],
-                    "photos": p.get("photos") or [], "thumb": next((m.get("front") for m in p["models"] if m.get("front")), None) or p.get("image")})
+                    "photos": p.get("photos") or [], "video": p.get("video"), "poster": p.get("poster"), "thumb": next((m.get("front") for m in p["models"] if m.get("front")), None) or p.get("image")})
     return out
 
 
@@ -59,6 +59,34 @@ def set_categories(handle, cats):
     p["categories"] = [c for c in CATS if c in cats]
     _save(d)
     return p["categories"]
+
+
+def upload_video(handle, kind, raw, filename=""):
+    """kind 'video' (mp4/webm, saved as is) or 'poster' (the still picture shown before the video plays, saved as WebP)."""
+    d = _load(); p = _find(d, handle)
+    folder = SITE / "media" / p["code"]; folder.mkdir(parents=True, exist_ok=True)
+    tag = secrets.token_hex(4)
+    if kind == "video":
+        ext = ".webm" if filename.lower().endswith(".webm") else ".mp4"
+        rel = f"media/{p['code']}/video-{tag}{ext}"
+        (SITE / rel).write_bytes(raw)
+        _drop(p.get("video")); p["video"] = rel
+    elif kind == "poster":
+        im = Image.open(BytesIO(raw)).convert("RGB")
+        rel = f"media/{p['code']}/poster-{tag}.jpg"
+        im.save(SITE / rel, "JPEG", quality=85)
+        _drop(p.get("poster")); p["poster"] = rel
+    else:
+        raise ValueError("Bad kind")
+    _save(d)
+    return rel
+
+
+def remove_video(handle):
+    d = _load(); p = _find(d, handle)
+    for k in ("video", "poster"):
+        _drop(p.get(k)); p[k] = None
+    _save(d)
 
 
 def upload(handle, model, view, raw):

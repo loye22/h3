@@ -56,7 +56,8 @@ import { t } from "./i18n.js";
   function priceHtml(p, st) {
     const x = priceFor(p, st.size, st.color);
     if (!x) return "";
-    return `${x.from ? `<small>${t("de la")}</small> ` : ""}<b>${money(x.price)}</b>${x.compare ? ` <s>${money(x.compare)}</s>` : ""}`;
+    const off = x.compare ? Math.round((1 - x.price / x.compare) * 100) : 0;
+    return `${x.from ? `<small>${t("de la")}</small> ` : ""}<b>${money(x.price)}</b>${x.compare ? ` <s>${money(x.compare)}</s>` : ""}${off >= 1 ? ` <i class="pd-off">-${off}%</i>` : ""}`;
   }
   function paintActions(el, p, st, kind) {
     const main = kind === "pd" ? "pd-buy" : "lk-all";
@@ -124,6 +125,7 @@ import { t } from "./i18n.js";
 
   function closeProduct(via) {
     overlay().hidden = true; document.body.style.overflow = ""; document.body.classList.remove("pd-open");
+    $("#pd-vid video")?.pause();
     document.title = pageTitle;
     if (via !== "popstate" && hasProductInUrl()) {   // closed with the X / Esc: take the product out of the address
       if (history.state?.pushed) history.back();     // we added that entry ourselves: go back to the page we came from
@@ -161,8 +163,8 @@ import { t } from "./i18n.js";
 
     host.innerHTML = `
       <div class="pd-media">
-        ${p.photo ? `<div class="pd-thumbs" role="tablist"><button type="button" class="pd-thumb" id="th-3d" role="tab" aria-selected="true"><img src="${esc(p.models[0]?.front || p.models[0]?.side)}" alt=""><span>360°</span></button><button type="button" class="pd-thumb" id="th-photo" role="tab" aria-selected="false"><img id="th-photo-img" src="${esc(photoFor(p, st.color).src)}" alt=""><span>${t("Pe model")}</span></button></div>` : ""}
-        <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div></div>
+        <div class="pd-thumbs" id="pd-thumbs" role="tablist"></div>
+        <div class="pd-stage"><div class="pd-view" id="pd-view"></div><div class="pd-turn" id="pd-turn"></div><div class="pd-vid" id="pd-vid" hidden></div></div>
       </div>
       <div class="pd-info">
         <p class="pd-code">${esc(p.code)}</p><h2>${esc(p.title)}</h2><p class="pd-price" id="pd-price"></p>
@@ -178,13 +180,42 @@ import { t } from "./i18n.js";
         <a class="pd-link" href="${esc(p.url)}" target="_blank" rel="noopener">${t("Vezi produsul în magazin →")}</a>
       </div>`;
     const viewer = createViewer($("#pd-view"), $("#pd-turn"));
-    const th3 = $("#th-3d"), thp = $("#th-photo");
-    const tabs = (photo) => { if (thp) { th3.setAttribute("aria-selected", String(!photo)); thp.setAttribute("aria-selected", String(photo)); } };
-    const show3d = (m) => { if (flat) return viewer.photo(cdn(shopImage(p, st.color), 1100), true); stacked ? viewer.setStack(p.models) : viewer.set(m); tabs(false); };
-    if (thp) {
-      thp.onclick = () => { viewer.photo(photoFor(p, st.color).src); tabs(true); };
-      th3.onclick = () => show3d(p.models[st.model]);
-    }
+    const vid = $("#pd-vid");
+    /* what the stage can show: the 360° view, pictures of the real piece, the video */
+    const base = (u) => String(u || "").split("?")[0].replace(/^https?:/, "");
+    const reals = () => {   // the model photo from the dashboard, else the shop picture of this colour; then the other shop pictures
+      const mp = photoFor(p, st.color);
+      const list = [mp ? { src: mp.src, thumb: mp.src, label: t("Pe model"), model: true } : { src: cdn(shopImage(p, st.color), 1100), thumb: cdn(shopImage(p, st.color), 200), label: t("Foto") }];
+      const seen = new Set([base(mp ? "" : shopImage(p, st.color))]);
+      (p.shopImages || []).forEach((u) => { if (!seen.has(base(u))) { seen.add(base(u)); list.push({ src: cdn(u, 1100), thumb: cdn(u, 200), label: String(list.length + 1) }); } });
+      return list;
+    };
+    const videoOf = () => (p.video ? { src: p.video, poster: p.poster } : p.shopVideo || null);
+    st.tab = flat ? "p0" : "3d";
+    const drawThumbs = () => {
+      const R = reals(), V = videoOf();
+      $("#pd-thumbs").innerHTML =
+        (flat ? "" : `<button type="button" class="pd-thumb" data-tab="3d" role="tab" aria-selected="${st.tab === "3d"}"><img src="${esc(p.models[0]?.front || p.models[0]?.side || "")}" alt=""><span>360°</span></button>`) +
+        R.map((x, i) => `<button type="button" class="pd-thumb" data-tab="p${i}" role="tab" aria-selected="${st.tab === "p" + i}"><img src="${esc(x.thumb)}" alt="" loading="lazy"><span>${esc(x.label)}</span></button>`).join("") +
+        (V ? `<button type="button" class="pd-thumb is-video" data-tab="video" role="tab" aria-selected="${st.tab === "video"}" aria-label="${t("Video")}">${V.poster ? `<img src="${esc(V.poster)}" alt="">` : `<video src="${esc(V.src)}#t=0.1" muted playsinline preload="metadata"></video>`}<span>${t("Video")}</span></button>` : "");
+      const on = $("#pd-thumbs [aria-selected=true]"); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest", inline: "nearest" });
+    };
+    const setTab = (tab) => {
+      st.tab = tab;
+      const video = tab === "video";
+      $("#pd-view").hidden = $("#pd-turn").hidden = video;
+      vid.hidden = !video;
+      if (!video) { vid.querySelector("video")?.pause(); vid.innerHTML = ""; }
+      if (video) {
+        const V = videoOf();
+        vid.innerHTML = `<video src="${esc(V.src)}" ${V.poster ? `poster="${esc(V.poster)}"` : ""} muted loop playsinline controls autoplay></video>`;
+        vid.querySelector("video").play().catch(() => {});
+      } else if (tab === "3d") { stacked ? viewer.setStack(p.models) : viewer.set(p.models[st.model]); }
+      else { const x = reals()[+tab.slice(1)] || reals()[0]; viewer.photo(x.src, !x.model); }
+      drawThumbs();
+    };
+    const show3d = (m) => { if (m) st.model = Math.max(0, p.models.indexOf(m)); setTab(flat ? "p0" : "3d"); };
+    $("#pd-thumbs").onclick = (e) => { const b = e.target.closest("[data-tab]"); if (b) setTab(b.dataset.tab); };
     const draw = () => {
       if ($("#pd-colors")) radios($("#pd-colors"), p.colors, st.color, (k) => {
         st.color = k; st.size = null;
@@ -192,9 +223,10 @@ import { t } from "./i18n.js";
         const mi = p.models.findIndex((m) => m.color === k);
         const changed = mi >= 0 && mi !== st.model;
         if (mi >= 0) st.model = mi;
-        if (thp) { $("#th-photo-img").src = photoFor(p, k).src; if (thp.getAttribute("aria-selected") === "true") { viewer.photo(photoFor(p, k).src); draw(); return; } }
-        if (flat) show3d();
-        else if (changed) show3d(p.models[mi]);
+        if (st.tab === "video") { drawThumbs(); draw(); return; }   // watching the video: a colour change does not interrupt it
+        if (st.tab.startsWith("p") || flat) setTab("p0");            // the picture of the new colour
+        else if (changed) setTab("3d");
+        else drawThumbs();
         draw();
       });
       if ($("#pd-pieces")) radios($("#pd-pieces"), p.models.map((m, i) => ({ key: String(i), label: m.label })), String(st.model), (k) => {
@@ -208,24 +240,11 @@ import { t } from "./i18n.js";
     host.dataset.handle = p.handle;
     draw();
     renderExtra(p);
-    loadLive(p).then(() => { if (host.dataset.handle === p.handle) draw(); }); // live stock from Shopify, when reachable
+    loadLive(p).then(() => { if (host.dataset.handle === p.handle) { draw(); drawThumbs(); } }); // live stock from Shopify, when reachable
   }
 
-  /* video of the product, shown under the product view (autoplays while visible) */
-  let extraIO = null;
-  function renderExtra(p) {
-    const box = $("#pd-extra");
-    extraIO?.disconnect();
-    if (!p.video) { box.innerHTML = ""; return; }
-    box.innerHTML = `<section class="sh-worn" aria-label="${t("Video")}">
-      <div class="sh-section-head"><div><h2>${t("Video")}</h2><p>${t("Vezi cum cade piesa în mișcare.")}</p></div></div>
-      <div class="sh-worn-row"><div class="sh-worn-card is-video"><video src="${esc(p.video)}" poster="${esc(p.poster)}" muted loop playsinline preload="metadata"></video>
-      <span class="sh-worn-text"><b>${esc(p.title)}</b><span>${esc(p.code)}</span></span></div></div></section>`;
-    const v = $("video", box); v.muted = true;
-    extraIO = new IntersectionObserver((es) => es.forEach((e) => (e.isIntersecting ? v.play().catch(() => {}) : v.pause())), { threshold: 0.35 });
-    extraIO.observe(v);
-    v.parentElement.onclick = () => (v.paused ? v.play() : v.pause());
-  }
+  /* the video lives in the product gallery now (thumbnail next to 360° and "Pe model"); this only clears the old block */
+  function renderExtra() { $("#pd-extra").innerHTML = ""; }
 
   function createViewer(box, turnBar) {
     let imgs = [], angle = 0, tween = null, drag = null, raf = 0;
@@ -237,7 +256,7 @@ import { t } from "./i18n.js";
         img.style.transform = `rotateY(${(0.45 * wrap360(a - FACE[g])).toFixed(2)}deg)${g === 3 ? " scaleX(-1)" : ""}`;
       });
       const face = Math.round(a / 90) % 4;
-      turnBar.querySelectorAll("button").forEach((btn, i) => btn.setAttribute("aria-pressed", String((face === 3 ? 1 : face) === i)));
+      turnBar.querySelectorAll(".pd-seg button").forEach((btn, i) => btn.setAttribute("aria-pressed", String((face === 3 ? 1 : face) === i)));
     };
     const loop = () => {
       raf = 0;
@@ -258,8 +277,9 @@ import { t } from "./i18n.js";
       return [front, side, back, side].map((s, g) => `<img src="${esc(s)}" data-g="${g}" alt="" draggable="false">`).join("");
     };
     const bar = () => {
-      turnBar.innerHTML = ["Față", "Profil", "Spate"].map((w) => `<button type="button" aria-pressed="false">${t(w)}</button>`).join("");
-      [...turnBar.children].forEach((btn, i) => (btn.onclick = () => go(FACE[i])));
+      turnBar.innerHTML = `<button type="button" class="pd-arrow" data-d="-1" aria-label="${t("Înapoi")}">‹</button><span class="pd-seg">${["Față", "Profil", "Spate"].map((w) => `<button type="button" aria-pressed="false">${t(w)}</button>`).join("")}</span><button type="button" class="pd-arrow" data-d="1" aria-label="${t("Înainte")}">›</button>`;
+      [...turnBar.querySelectorAll(".pd-seg button")].forEach((btn, i) => (btn.onclick = () => go(FACE[i])));
+      turnBar.querySelectorAll(".pd-arrow").forEach((btn) => (btn.onclick = () => go(90 * Math.round(angle / 90) + 90 * +btn.dataset.d)));   // one quarter turn to either side
       draw();
     };
     return {

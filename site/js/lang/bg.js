@@ -71,4 +71,6 @@ export default {
   "de la": "от",
   "Subtotal": "Междинна сума",
   "Transportul se vede la finalizare.": "Доставката се вижда при плащането.",
+  "Înapoi": "Назад",
+  "Înainte": "Напред",
 };

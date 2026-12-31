@@ -29,6 +29,11 @@ async function fetchProduct(handle) {
 
 /** id -> Variant ID, option1/option2 -> Size/Color (order read from the option names), available -> stock. */
 function mergeLive(p, js) {
+  const abs = (u) => (String(u).startsWith("//") ? "https:" + u : u);
+  p.shopImages = (js.images || []).map((x) => abs(typeof x === "string" ? x : x.src)).filter(Boolean);   // every picture of the product in the shop
+  const vm = (js.media || []).find((m) => m.media_type === "video");                                    // a video uploaded to Shopify, if any
+  const vsrc = vm && (vm.sources || []).filter((x) => /mp4/i.test(x.format || x.mime_type || "")).sort((a, b) => (b.height || 0) - (a.height || 0)).find((x) => (x.height || 0) <= 1080) || vm?.sources?.[0];
+  p.shopVideo = vsrc ? { src: abs(vsrc.url), poster: vm.preview_image?.src ? abs(vm.preview_image.src) : "" } : null;
   const names = (js.options || []).map((o) => norm(typeof o === "string" ? o : o.name));
   const sizeAt = Math.max(0, names.findIndex((n) => /^(size|marime|marimea)$/.test(n)));
   const opt = (v, i) => norm(v[`option${i + 1}`]);

@@ -154,7 +154,9 @@ export function initChrome({ products, onCategory, openProduct, sound, menu = {}
     }
     return best;
   };
-  const cheapest = (p) => { const v = p.variants.map((x) => x.price).filter(Boolean); return v.length ? Math.min(...v) : null; };
+  const deal = (p) => { const v = p.variants.filter((x) => x.price); return v.length ? v.reduce((a, b) => (b.price < a.price ? b : a)) : null; }; // the cheapest variant: price + old price
+  const cheapest = (p) => deal(p)?.price ?? null;
+  const dealHtml = (p) => { const d = deal(p); if (!d) return ""; const off = d.compare > d.price ? Math.round((1 - d.price / d.compare) * 100) : 0; return `<b>${money(d.price)}</b>${off >= 1 ? ` <s>${money(d.compare)}</s><i class="pd-off">-${off}%</i>` : ""}`; };
   function searchProducts(q) {
     const toks = words(q);
     if (!toks.length) return products;
@@ -186,7 +188,7 @@ export function initChrome({ products, onCategory, openProduct, sound, menu = {}
       box.innerHTML = `<ul id="sh-hits" role="listbox" class="sh-hits">${hits.map((p, i) => `<li id="sh-hit-${i}" role="option" aria-selected="${i === sel}" data-i="${i}">
         <span class="sh-hit-art">${art(p) ? `<img src="${esc(art(p))}" alt="" loading="lazy">` : ""}</span>
         <span class="sh-hit-text"><b>${esc(p.title)}</b><small>${esc([p.code, ...p.categories.map(labelOf)].join(" · "))}</small></span>
-        <span class="sh-hit-price">${cheapest(p) ? `<b>${money(cheapest(p))}</b>` : ""}${p.models.length ? "<em>3D</em>" : ""}</span></li>`).join("")}</ul>`;
+        <span class="sh-hit-price">${dealHtml(p)}${p.models.length ? "<em>3D</em>" : ""}</span></li>`).join("")}</ul>`;
     };
     const run = () => {
       hits = searchProducts(input.value);

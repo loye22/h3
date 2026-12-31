@@ -71,4 +71,6 @@ export default {
   "de la": "Ettől:",
   "Subtotal": "Részösszeg",
   "Transportul se vede la finalizare.": "A szállítási díj a fizetésnél jelenik meg.",
+  "Înapoi": "Vissza",
+  "Înainte": "Előre",
 };

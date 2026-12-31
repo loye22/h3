@@ -54,6 +54,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 d = json.loads(raw); dash.add_model(d["handle"], d.get("color"), d.get("label")); return self._json({"ok": True})
             if u.path == "/dashboard/api/remove-model":
                 d = json.loads(raw); dash.remove_model(d["handle"], d["index"]); return self._json({"ok": True})
+            if u.path == "/dashboard/api/video":
+                return self._json({"src": dash.upload_video(q["handle"], q.get("kind", "video"), raw, q.get("name", ""))})
+            if u.path == "/dashboard/api/remove-video":
+                d = json.loads(raw); dash.remove_video(d["handle"]); return self._json({"ok": True})
             if u.path == "/dashboard/api/image":
                 return self._json({"src": dash.upload(q["handle"], q["model"], q.get("view", ""), raw)})
         except Exception as e:
