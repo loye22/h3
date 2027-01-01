@@ -46,8 +46,8 @@ function mergeLive(p, js) {
     v.id = String(m.id);
     v.available = !!m.available;
     v.price = cents(m.price); v.compare = cents(m.compare_at_price); // RON, from the live shop data
-    v.cart = `${SHOP}/cart/${m.id}:1`;
-    v.checkout = `${SHOP}/cart/${m.id}:1?checkout`;
+    v.cart = tagged(`${SHOP}/cart/${m.id}:1`);
+    v.checkout = tagged(`${SHOP}/cart/${m.id}:1?checkout`);
   }
 }
 
@@ -81,6 +81,16 @@ export function buyState(p, size, color) {
   return { kind: "store", variant: v }; // stock not known yet: send the shopper to the product page
 }
 
+/* ---------- order tag: every link to Shopify says the order came from this site ----------
+   In Shopify: the order shows "Site: new.h3collection.ro" under additional details, and (when the visitor has no other campaign tag)
+   Analytics > Marketing shows the source "h3-new". */
+const SITE_TAG = "new.h3collection.ro";
+function tagged(url) {
+  const add = [`attributes[Site]=${SITE_TAG}`];
+  if (!/[?&]utm_source=/.test(location.search)) add.push("utm_source=h3-new", "utm_medium=site");   // keep a Facebook ad / e-mail tag if the visitor came with one
+  return url + (url.includes("?") ? "&" : "?") + add.join("&");
+}
+
 /* ---------- cart (kept in the browser; checkout happens on Shopify via a cart permalink) ---------- */
 const KEY = "h3-cart-v1";
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
@@ -108,5 +118,5 @@ export const cart = {
     return () => { lines.splice(Math.min(at, lines.length), 0, line); save(); }; // undo
   },
   /** one permalink for the whole cart: /cart/ID:QTY,ID:QTY[?checkout] */
-  link(checkout = false) { return `${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}${checkout ? "?checkout" : ""}`; },
+  link(checkout = false) { return tagged(`${SHOP}/cart/${lines.map((l) => `${l.id}:${l.qty}`).join(",")}${checkout ? "?checkout" : ""}`); },
 };

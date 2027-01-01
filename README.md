@@ -122,25 +122,28 @@ In "Pe model" and on the product page, choosing a colour now switches the 3D pie
 Run `python server.py` (or start-windows.bat) and open **http://localhost:8000/dashboard/**.
 Tick Cămăși / Jachete / Pantaloni per product, filter "With 3D", and replace Front / Side / Back (and the model photo) for each model separately. Changes are saved straight into `site/data/products.json` and `site/media/`. It only works on your own computer; the `dashboard/` folder is not part of `site/`, so it is never published. After editing, upload `site/` again.
 
-## Update v2026.12.31-5: Compleuri + Featured
+## Update v2027.01.01-1: Compleuri + Featured
 
 - **New category "Compleuri"** (sets): menu, "Noua colecție" index, search (compleu, set, ensemble, szett, комплект...) and the dashboard. Hungarian: Szettek, Bulgarian: Комплекти. Products whose name starts with "Compleu" were put in it; change it per product in the dashboard.
 - **Featured (★)**: tick it on a product (it needs a 3D model) and it is always the first piece on the 3D rail, on desktop and mobile. People can still scroll through the others. Several featured products come first, in the normal order. Use the "Featured" filter in the dashboard to see them.
 
-- **Mobile menu pictures** (v2026.12.31-5): in the dashboard, open "Mobile menu pictures" and choose which piece's picture each filter (All, Jachete, Camasi, Pantaloni, Compleuri) shows in the phone menu. "Automatic" = the first piece.
+- **Mobile menu pictures** (v2027.01.01-1): in the dashboard, open "Mobile menu pictures" and choose which piece's picture each filter (All, Jachete, Camasi, Pantaloni, Compleuri) shows in the phone menu. "Automatic" = the first piece.
 
-## Update v2026.12.31-5: gallery + discounts
+## Update v2027.01.01-1: gallery + discounts
 
 - **Product gallery**: when a product has a photo on a model and/or a video, small pictures appear next to the 360° view (on phones, above it): 360° / Pe model / Video. Tap one to switch; the video plays right there (and stops when you switch or close). The old separate "Video" block below the product is gone.
 - **Discount**: when Shopify has a "compare at" price, the product page, "Pe model" and search show the new price, the old price struck through and a red badge like -23%.
 - **Dashboard (static)**: each product has a Video box (mp4/webm) with an optional cover picture, and an × to remove it.
 
-## Update v2026.12.31-5: real photos for every product
+## Update v2027.01.01-1: real photos for every product
 Every product now shows pictures of the real piece next to the 360° view: the on-model photo from the dashboard if there is one, otherwise the Shopify picture of the chosen colour ("Foto"), then the other Shopify pictures of the product (read live from the shop), then the video. Products without 3D show the photos only. On phones the thumbnails scroll sideways. A video uploaded to Shopify is used when the product has no video of its own.
 
-## Update v2026.12.31-5: phone layout
+## Update v2027.01.01-1: phone layout
 On phones the 3D view, its controls (round arrows + pill Față / Profil / Spate) and the thumbnails fit on one screen, and the product info comes up as a rounded sheet from the bottom. The arrows turn the piece a quarter turn (also on desktop).
 
-## Update v2026.12.31-5
+## Update v2027.01.01-1
 - A **360° badge** (turning arrow + "360°") sits on the top right of the 3D view, on desktop and phones. It disappears when the photo or video is shown.
 - **Pictures and videos are shown whole** (no cropping) on phones and desktop, on the clean page background instead of a grey card.
+
+## Update v2027.01.01-1: order tag
+Every link to Shopify checkout/cart now carries `attributes[Site]=new.h3collection.ro` (shows on the order under "Additional details") and, when the visitor has no other campaign tag, `utm_source=h3-new&utm_medium=site` (Shopify Analytics > Marketing). Orders from Facebook ads keep their own tag; only the Site attribute is added.
